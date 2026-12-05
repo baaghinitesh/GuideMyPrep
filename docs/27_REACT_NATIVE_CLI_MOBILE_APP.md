@@ -89,7 +89,7 @@ mobile-cli/
 | Role | Identifier | Password | Description |
 |---|---|---|---|
 | **Master Admin** | `admin@guidemyprep.com` | `[REDACTED — CONFIGURED VIA ENV]` | Full unrestricted executive operations |
-| **Senior Faculty** | `arjun.dey@guidemyprep.edu.in` | `[REDACTED — CONFIGURED VIA ENV]` | Roll-call, teaching logs & DPP worksheets |
+| **Senior Faculty** | `nitesh.jha@guidemyprep.edu.in` | `[REDACTED — CONFIGURED VIA ENV]` | Roll-call, teaching logs & DPP worksheets |
 | **Student & Parent** | `rahul.sen@student.guidemyprep.edu.in` | `[REDACTED — CONFIGURED VIA ENV]` | Timetable, attendance, OMR diagnostics & fee ledger |
 | **Counselor** | `counselor@guidemyprep.edu.in` | `[REDACTED — CONFIGURED VIA ENV]` | Inbound CRM inquiries & applicant pipeline |
 
