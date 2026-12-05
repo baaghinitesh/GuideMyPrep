@@ -1,0 +1,85 @@
+# Guide My Prep — Complete Public SEO Catalog, Courses, Calculators, Formulas & Kolkata Directory
+
+> Master index of every public academic resource, board-specific coaching cohort, free diagnostic test, STEM calculator, formula domain, and South Kolkata locality hub on **[guidemyprep.com](https://guidemyprep.com)** & **[prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com)**.
+
+---
+
+## 1. Flagship Board Programs & Direct Enrollment URLs
+
+| Program | Board | Subjects | Monthly Individual | Whole Combo (20% Off + FREE Notes) | Live Course URL | Direct Admission URL |
+|---|---|---|---:|---:|---|---|
+| **Class 8 ICSE Complete** | ICSE (Selina + ML Aggarwal + Java) | Physics, Chemistry, Math, Biology, Computer | ₹600 / sub (+₹50 notes) | **₹2,400 / mo** | [guidemyprep.com/courses/icse-isc/class-8](https://guidemyprep.com/courses/icse-isc/class-8) | [Apply](https://guidemyprep.com/admissions?board=ICSE&grade=8&plan=combo) |
+| **Class 9 ICSE Complete** | ICSE (Selina + ML Aggarwal + Java) | Physics, Chemistry, Math, Biology, Computer | ₹700 / sub (+₹50 notes) | **₹2,800 / mo** | [guidemyprep.com/courses/icse-isc/class-9](https://guidemyprep.com/courses/icse-isc/class-9) | [Apply](https://guidemyprep.com/admissions?board=ICSE&grade=9&plan=combo) |
+| **Class 10 ICSE Board Cohort** | ICSE (Selina + ML Aggarwal + 10-Yr PYQs) | Physics, Chemistry, Math, Biology, Computer | ₹700 / sub (+₹50 notes) | **₹2,800 / mo** | [guidemyprep.com/courses/icse-isc/class-10](https://guidemyprep.com/courses/icse-isc/class-10) | [Apply](https://guidemyprep.com/admissions?board=ICSE&grade=10&plan=combo) |
+| **Class 8 CBSE Complete** | CBSE (NCERT + Exemplar + Coding) | Physics, Chemistry, Math, Biology, Computer | ₹600 / sub (+₹50 notes) | **₹2,400 / mo** | [guidemyprep.com/courses/cbse/class-8](https://guidemyprep.com/courses/cbse/class-8) | [Apply](https://guidemyprep.com/admissions?board=CBSE&grade=8&plan=combo) |
+| **Class 9 CBSE Complete** | CBSE (NCERT + Exemplar + Assertion-Reason) | Physics, Chemistry, Math, Biology, Computer | ₹700 / sub (+₹50 notes) | **₹2,800 / mo** | [guidemyprep.com/courses/cbse/class-9](https://guidemyprep.com/courses/cbse/class-9) | [Apply](https://guidemyprep.com/admissions?board=CBSE&grade=9&plan=combo) |
+| **Class 10 CBSE Board Cohort** | CBSE (NCERT + Sample Papers + OMR) | Physics, Chemistry, Math, Biology, Computer | ₹700 / sub (+₹50 notes) | **₹2,800 / mo** | [guidemyprep.com/courses/cbse/class-10](https://guidemyprep.com/courses/cbse/class-10) | [Apply](https://guidemyprep.com/admissions?board=CBSE&grade=10&plan=combo) |
+| **Class 8 WBBSE Foundation** | WBBSE (Ganit Prakash & Paribesh o Bigyan) | Mathematics, Physical Science, Life Science | ₹600 / sub (+₹50 notes) | **₹1,440 / mo** | [guidemyprep.com/courses/wbbse/class-8](https://guidemyprep.com/courses/wbbse/class-8) | [Apply](https://guidemyprep.com/admissions?board=WBBSE&grade=8&plan=combo) |
+| **Class 9 WBBSE Foundation** | WBBSE (Parshad + Madhyamik Foundation) | Mathematics, Physical Science, Life Science | ₹700 / sub (+₹50 notes) | **₹1,680 / mo** | [guidemyprep.com/courses/wbbse/class-9](https://guidemyprep.com/courses/wbbse/class-9) | [Apply](https://guidemyprep.com/admissions?board=WBBSE&grade=9&plan=combo) |
+| **Class 10 WBBSE Madhyamik** | WBBSE (Parshad + 10-Yr ABTA/PYQ Drills) | Mathematics, Physical Science, Life Science | ₹700 / sub (+₹50 notes) | **₹1,680 / mo** | [guidemyprep.com/courses/wbbse/class-10](https://guidemyprep.com/courses/wbbse/class-10) | [Apply](https://guidemyprep.com/admissions?board=WBBSE&grade=10&plan=combo) |
+
+> **Expandable Academic Taxonomy:** Senior Secondary (Classes 11–12 ISC / CBSE / WBCHSE), Junior Foundation (Classes 6–7), and Competitive Tracks (JEE, NEET, WBJEE) are pre-built into the Admin Taxonomy Console (`/admin/taxonomy`) for zero-code activation.
+
+---
+
+## 2. Core Public Platform Hubs
+
+| Hub | Live Route | Description |
+|---|---|---|
+| **Home & Institutional Showcase** | [guidemyprep.com](https://guidemyprep.com/) | Behala flagship overview, live offers, orbital Q&A, timetable, campus tour, and study ecosystem |
+| **Admissions & Fee Estimator** | [guidemyprep.com/admissions](https://guidemyprep.com/admissions) | Interactive fee calculator, 40% Early-Bird / 20% Combo offers, and live batch seat selection |
+| **Courses & Micro-Batches** | [guidemyprep.com/courses](https://guidemyprep.com/courses) | Board-segregated ICSE, CBSE & WBBSE syllabi, batch capacities (max 15 seats), and pricing breakdown |
+| **Weekly Timetable & Slot Matcher** | [guidemyprep.com/timetable](https://guidemyprep.com/timetable) | School-synchronized Mon–Sun routine across Morning, Evening, and Weekend shifts |
+| **Live Batches Directory** | [guidemyprep.com/batches](https://guidemyprep.com/batches) | Real-time seat availability across Classroom 1 (Einstein), 2 (Ramanujan), and 3 (Curie) |
+| **Free 1-Day Demo & Diagnostic** | [guidemyprep.com/trial](https://guidemyprep.com/trial) | Book a ₹0 30-minute diagnostic scholarship test (up to 40% tuition waiver) + 1-day demo class |
+| **Online CBT & OMR Mock Tests** | [guidemyprep.com/tests](https://guidemyprep.com/tests) | Timed chapterwise & full-syllabus CBT practice tests with instant solutions and analytics |
+| **62+ STEM Calculators & Simulators** | [guidemyprep.com/calculators](https://guidemyprep.com/calculators) | Free step-by-step solvers across Math, Physics, Chemistry, Biology, CS & Exam Prep |
+| **529+ Formula Bank & Grapher** | [guidemyprep.com/learn/formulas](https://guidemyprep.com/learn/formulas) | KaTeX formula sheets, derivations, and interactive Cartesian curve plotter |
+| **Academic Learning Vault** | [guidemyprep.com/learn](https://guidemyprep.com/learn) | Study materials, solved PYQs, DPPs, and chapter notes |
+| **Behala Flagship Campus** | [guidemyprep.com/campus](https://guidemyprep.com/campus) | AC smart classrooms, CCTV safety, OMR lab, and directions near National Gems School |
+| **Kolkata 25km Coaching Directory** | [guidemyprep.com/coaching-in](https://guidemyprep.com/coaching-in) | 80+ locality hubs & 177 serviceable PIN codes across South/North Kolkata, Howrah & Hooghly |
+| **PrepGuide Lite Ecosystem Hub** | [guidemyprep.com/prepguide](https://guidemyprep.com/prepguide) | Bridge to free offline-first PWA covering Classes 1–12 & 28+ competitive exams |
+| **Development Company Profile** | [guidemyprep.com/development-company](https://guidemyprep.com/development-company) | Launch Your Concept studio profile (`UDYAM-WB-18-0198064`) |
+| **AI & Search Discovery Feeds** | [sitemap.xml](https://guidemyprep.com/sitemap.xml) · [llms.txt](https://guidemyprep.com/llms.txt) · [llms-full.txt](https://guidemyprep.com/llms-full.txt) | Programmatic XML sitemaps and LLM knowledge feeds |
+
+---
+
+## 3. Enterprise STEM Calculator & Simulator Directory (62 Specialized Tools)
+
+Powered by arbitrary-precision `BigNumber` math (zero IEEE-754 rounding drift), adaptive dark/light SVG diagrams, and NCERT/CISCE step-by-step derivations:
+
+| Domain | Included Calculators & Solvers | Hub URL |
+|---|---|---|
+| **Core Mathematics** | Basic Arithmetic & %, Advanced Scientific Calculator, Logarithm & Antilogarithm Solver, Significant Figures & Precision | [guidemyprep.com/calculators/core-math](https://guidemyprep.com/calculators/core-math) |
+| **Advanced Math & Graphing** | 2D/3D Function Grapher, Symbolic CAS Solver, Quadratic & Vertex Solver, Trigonometry & Triangle Solver, AP/GP/HP Series, Complex Numbers & Argand, Coordinate Conics, Matrices & Determinants, 3D Vectors, Calculus Suite, Statistics & Probability, Commercial Math (CI/RD/GST) | [guidemyprep.com/calculators/advanced-math](https://guidemyprep.com/calculators/advanced-math) |
+| **Physics Simulators** | 1D/2D Projectile Motion, Newton's Laws & Incline Friction, Work-Energy & Collisions, Gravitation & Orbits, Fluid Mechanics & Bernoulli, Thermodynamics & Carnot Cycle, SHM & Sound Waves, Ray & Wave Optics (Lens/Mirror/YDSE), Ohm's Law & Kirchhoff Circuits, 4/5-Band Resistor Decoder, AC LCR Resonance, Modern & Nuclear Physics | [guidemyprep.com/calculators/physics](https://guidemyprep.com/calculators/physics) |
+| **Chemistry Solvers** | Chemical Equation Balancer, Molar Mass & % Composition, Stoichiometry & Limiting Reagent, Solutions (Molarity/Molality/Normality), Colligative Properties & van 't Hoff, pH/pOH & Buffers, Electrochemistry & Nernst Equation, Chemical Kinetics & Arrhenius, Gas Laws & van der Waals, Periodic Table & DBE | [guidemyprep.com/calculators/chemistry](https://guidemyprep.com/calculators/chemistry) |
+| **Biology & Medical (NEET)** | Mendelian Punnett Square Matrix, Hardy–Weinberg Equilibrium, DNA → mRNA → Codon Translator, PCR ($2^n$) & Cell Division Counter, Respiratory & Cardiac Physiology, Logistic Population Growth | [guidemyprep.com/calculators/biology](https://guidemyprep.com/calculators/biology) |
+| **Computer Science & Exam Prep** | Number System & Boolean Logic, Java/Python Complexity Helpers, ICSE Best-of-5 Calculator, CBSE CGPA-to-Percentage Converter, Scientific Unit Converter | [guidemyprep.com/calculators/exam-prep](https://guidemyprep.com/calculators/exam-prep) |
+
+---
+
+## 4. Master Formula Repository (529+ Formulas Across 11 Modular Packs)
+
+| Subject Scope | Formula Count | Highlights |
+|---|---:|---|
+| **Classes 7–10 Foundation (Math, Physics, Chemistry)** | 60 | Algebraic identities, mensuration, motion, refraction, mole concept |
+| **JEE Main & Advanced Mechanics & Electrodynamics** | 65 | Rotational inertia, Gauss's law, Faraday induction, electrochemistry |
+| **NEET Physiology, Genetics & Organic Reactions** | 60 | Spirometry, cardiac output, genetics ratios, named organic mechanisms |
+| **Chemistry Compendium & Expansion** | 85 | Coordination compounds, kinetics, thermodynamics, surface chemistry |
+| **Advanced Mathematics (Parts 1 & 2)** | 80 | Matrices, determinants, 3D lines/planes, ODEs, Bayes & distributions |
+| **Advanced Physics (Parts 1 & 2)** | 80 | Fluids, gravitation, AC circuits, wave optics, quantum & nuclear physics |
+| **Advanced Biology & Computer Science** | 99 | Molecular biology, biotechnology, Boolean algebra, Big-O complexity |
+
+---
+
+## 5. South Kolkata & 25 km Radius Serviceable Zones (177 PIN Codes)
+
+Guide My Prep's flagship campus at **4/5, Dr. Akshay Kumar Paul Road, Shimultala, Behala, Kolkata – 700034** (Near National Gems Higher Secondary School) serves students across **4 geographic commute zones**:
+
+- **Zone 1 (0–5 km · 5–18 min commute):** Behala (`700034`), Barisha / Sakher Bazar (`700008`), Parnasree (`700060`), Sarsuna (`700061`), Thakurpukur (`700063`), Sahapur (`700038`), New Alipore (`700053`), Taratala / Brace Bridge (`700088`), Paschim Putiary (`700041`), Haridevpur (`700082`), Regent Park (`700040`), Tollygunge (`700033`), Alipore / Chetla (`700027`), Khidderpore (`700023`), Bidhangarh (`700066`), Garden Reach (`700024`), Maheshtala (`700141`, `700142`, `700143`).
+- **Zone 2 (5–10 km · Purple Line Metro / DH Road):** Joka (`700104`), Batanagar (`700140`), Bansdroni (`700070`), Naktala (`700047`), Golf Green (`700095`), Lake Gardens (`700045`), Jodhpur Park (`700068`), Jadavpur (`700032`), Baghajatin (`700086`), Santoshpur (`700075`), Dhakuria (`700031`), Kalighat (`700026`), Bhawanipore (`700025`), Ballygunge (`700019`), Kasba (`700042`), Park Street (`700016`), Shibpur / Botanical Garden Howrah (`711102`, `711103`).
+- **Zone 3 (10–15 km · Hybrid Offline + PrepGuide Online):** Garia (`700084`), Mukundapur (`700099`), Entally (`700014`), Beleghata (`700010`), Kankurgachi (`700054`), Salt Lake (`700064`, `700091`), Lake Town (`700089`), Narendrapur (`700103`), Sonarpur (`700150`), Budge Budge (`700137`), Howrah Central (`711101`), Santragachi (`711104`).
+- **Zone 4 (15–25 km · Weekend Clinics + Digital Portal):** Dum Dum (`700028`), Baranagar (`700036`), Dakshineswar (`700076`), Sodepur (`700110`), Madhyamgram (`700129`), Rajarhat / New Town (`700135`, `700156`), Baruipur (`700144`), Amtala (`743503`), Bally / Liluah (`711201`, `711204`), Uttarpara / Konnagar / Rishra / Dankuni (`712258`, `712235`, `712248`, `712311`).
+
+Browse every locality hub at **[guidemyprep.com/coaching-in](https://guidemyprep.com/coaching-in)**.

@@ -1,0 +1,42 @@
+# Guide My Prep (guidemyprep.com) — Public SEO & AI Discovery Index
+
+> Behala, South Kolkata's dedicated academic coaching institute for Classes 8, 9 & 10 across ICSE, CBSE & West Bengal Board (WBBSE), unified with the PrepGuide Lite free online exam & study preparation web app (https://prepguide.launchyourconcept.com) and engineered by Launch Your Concept (https://www.launchyourconcept.com).
+
+## Campus & Contact
+- Institution Name: Guide My Prep (Offline Flagship Partner to PrepGuide / PrepGuide Lite)
+- Address: 4/5, Dr. Akshay Kumar Paul Road (Dr. A. K. Paul Road), Shimultala, Behala (Near National Gems Higher Secondary School), Kolkata - 700034, West Bengal, India
+- Service Coverage: 177 PIN codes within a 0–25 km radius across Kolkata, South 24 Parganas, Howrah, North 24 Parganas & Hooghly
+- Phone / WhatsApp: +91 79806 21001 | Alternate: +91 82748 20374
+- Official Email: guidemyprep.edu@gmail.com
+- Hours: Mon–Sun, 7:00 AM – 10:00 PM
+- Batch Cap: Strictly Maximum 15 Students per Micro-Batch across 3 AC Smart Classrooms
+
+## Transparent Affordable Pricing & Active Offers
+- Class 8 Tuition: ₹600 / subject / month (+₹50/sub printed notes) | Whole Combo (20% Off + FREE Notes): ₹2,400/mo (ICSE/CBSE 5 subjects) or ₹1,440/mo (WBBSE 3 subjects)
+- Classes 9 & 10 Tuition: ₹700 / subject / month (+₹50/sub printed notes) | Whole Combo (20% Off + FREE Notes): ₹2,800/mo (ICSE/CBSE 5 subjects) or ₹1,680/mo (WBBSE 3 subjects)
+- New 2027–28 Session Early Bird: Flat 40% OFF Tuition across ICSE, CBSE & WBBSE (Classes 8–10)
+- Current 2026–27 Session Merit Scholarship: Up to 40% OFF via Free 30-Min Diagnostic Test (first 15 students per batch)
+- Free 1-Day Demo Class + 14-Day Risk-Free Satisfaction Guarantee
+
+## Key Public URLs
+- Home: https://guidemyprep.com/
+- Admissions & Fee Estimator: https://guidemyprep.com/admissions
+- Courses & Syllabi: https://guidemyprep.com/courses
+- Live Batches: https://guidemyprep.com/batches
+- Weekly Timetable: https://guidemyprep.com/timetable
+- 62+ STEM Calculators: https://guidemyprep.com/calculators
+- 529+ Formula Bank: https://guidemyprep.com/learn/formulas
+- Study Vault: https://guidemyprep.com/learn
+- Online CBT & OMR Mock Tests: https://guidemyprep.com/tests
+- Free 1-Day Trial & Diagnostic: https://guidemyprep.com/trial
+- Behala Campus Gallery: https://guidemyprep.com/campus
+- Kolkata 25km Coaching Directory: https://guidemyprep.com/coaching-in
+- PrepGuide Ecosystem Hub: https://guidemyprep.com/prepguide
+- Development Company (Launch Your Concept): https://guidemyprep.com/development-company
+- Live XML Sitemap: https://guidemyprep.com/sitemap.xml
+- Extended AI Context: https://guidemyprep.com/llms-full.txt
+
+## Companion Platforms & Development Studio
+- PrepGuide Lite Web App: https://prepguide.launchyourconcept.com (Free offline-first PWA covering Classes 1–12 & 28+ competitive exams)
+- EduTest-data Open Question Bank CDN: https://github.com/baaghinitesh/EduTest-data (1,975+ mock tests, 81,541+ questions via Cloudflare Pages)
+- Launch Your Concept Studio: https://www.launchyourconcept.com (MSME UDYAM-WB-18-0198064 | Founded by Nitesh Jha)

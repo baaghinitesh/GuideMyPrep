@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Allow: /docs/
+Allow: /assets/
+Allow: /llms.txt
+
+# Live Production Sitemap on guidemyprep.com
+Sitemap: https://guidemyprep.com/sitemap.xml
