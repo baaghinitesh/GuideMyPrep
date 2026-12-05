@@ -90,8 +90,9 @@
       <strong><a href="https://guidemyprep.com">Guide My Prep — Behala Flagship Institute</a></strong><br/>
       • <strong>Campus Address:</strong> 4/5, Dr. Akshay Kumar Paul Road (Dr. A. K. Paul Road), Shimultala, Behala (Besides National Gems Higher Secondary School), Kolkata – 700034<br/>
       • <strong>Active Cohorts:</strong> <strong>Classes 8, 9 &amp; 10</strong> across <strong>ICSE · CBSE · WBBSE</strong> (<em>Classes 6–7, 11–12 ISC/CBSE/WBCHSE &amp; JEE/NEET expandable via Admin Taxonomy</em>)<br/>
+      • <strong>Dedicated Faculty:</strong> <strong>Prof. Nitesh Jha</strong> (Mathematics &amp; Physics) · <strong>Prof. Isika Sukul</strong> (Biology, Life Science &amp; WBBSE Physical Science) · <strong>Prof. Kritika Rajbhar</strong> (Chemistry &amp; WBBSE Cl 10 Physical Science)<br/>
       • <strong>Subjects:</strong> <strong>ICSE &amp; CBSE:</strong> Physics, Chemistry, Mathematics, Biology (PCMB) &amp; Computer · <strong>WBBSE:</strong> Mathematics, Physical Science &amp; Life Science<br/>
-      • <strong>Hours:</strong> Monday – Sunday, 7:00 AM – 10:00 PM (Morning WBBSE + Evening/Weekend ICSE &amp; CBSE)<br/>
+      • <strong>Hours:</strong> Monday – Sunday, 7:00 AM – 10:00 PM (Morning WBBSE + Evening/Weekend ICSE &amp; CBSE + Weekend Test &amp; Extra Class)<br/>
       • <strong>Phone / WhatsApp:</strong> <a href="tel:+917980621001">+91 79806 21001</a> · <a href="tel:+918274820374">+91 82748 20374</a> · <strong>Email:</strong> <a href="mailto:guidemyprep.edu@gmail.com">guidemyprep.edu@gmail.com</a>
     </td>
   </tr>

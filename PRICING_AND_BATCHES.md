@@ -69,37 +69,52 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 
 ### 4.1 ICSE & CBSE Cohorts (5 Sessions / Week)
 
-| Class | Day | Time Slot | Subject | Duration |
-|---|---|---|---|---|
-| **Class 8 (ICSE & CBSE)** | Wednesday | 5:00 PM – 6:30 PM | Chemistry | 1.5 hrs |
-| **Class 8 (ICSE & CBSE)** | Wednesday | 6:30 PM – 8:00 PM | Biology | 1.5 hrs |
-| **Class 8 (ICSE & CBSE)** | Wednesday | 8:00 PM – 10:00 PM | Computer Applications | 2.0 hrs |
-| **Class 8 (ICSE & CBSE)** | Sunday | 6:00 PM – 7:30 PM | Mathematics | 1.5 hrs |
-| **Class 8 (ICSE & CBSE)** | Sunday | 7:30 PM – 9:00 PM | Physics | 1.5 hrs |
-| **Class 9 (ICSE & CBSE)** | Monday | 5:00 PM – 6:30 PM | Chemistry | 1.5 hrs |
-| **Class 9 (ICSE & CBSE)** | Monday | 6:30 PM – 8:00 PM | Biology | 1.5 hrs |
-| **Class 9 (ICSE & CBSE)** | Tuesday | 5:00 PM – 6:30 PM | Mathematics | 1.5 hrs |
-| **Class 9 (ICSE & CBSE)** | Tuesday | 6:30 PM – 8:00 PM | Physics | 1.5 hrs |
-| **Class 9 (ICSE & CBSE)** | Tuesday | 8:00 PM – 10:00 PM | Computer Applications | 2.0 hrs |
-| **Class 10 (ICSE & CBSE)** | Monday | 8:00 PM – 10:00 PM | Computer Applications | 2.0 hrs |
-| **Class 10 (ICSE & CBSE)** | Friday | 5:00 PM – 6:30 PM | Chemistry | 1.5 hrs |
-| **Class 10 (ICSE & CBSE)** | Friday | 6:30 PM – 8:00 PM | Biology | 1.5 hrs |
-| **Class 10 (ICSE & CBSE)** | Saturday | 4:30 PM – 6:00 PM | Physics | 1.5 hrs |
-| **Class 10 (ICSE & CBSE)** | Saturday | 6:00 PM – 7:30 PM | Mathematics | 1.5 hrs |
+| Class | Day | Time Slot | Subject | Professor | Duration |
+|---|---|---|---|---|---|
+| **Class 8 (ICSE & CBSE)** | Wednesday | 5:00 PM – 6:30 PM | Chemistry | Prof. Kritika Rajbhar | 1.5 hrs |
+| **Class 8 (ICSE & CBSE)** | Wednesday | 6:30 PM – 8:00 PM | Biology | Prof. Isika Sukul | 1.5 hrs |
+| **Class 8 (ICSE & CBSE)** | Wednesday | 8:00 PM – 10:00 PM | Computer Applications | Computer Faculty | 2.0 hrs |
+| **Class 8 (ICSE & CBSE)** | Sunday | 6:00 PM – 7:30 PM | Mathematics | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 8 (ICSE & CBSE)** | Sunday | 7:30 PM – 9:00 PM | Physics | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 9 (ICSE & CBSE)** | Monday | 5:00 PM – 6:30 PM | Chemistry | Prof. Kritika Rajbhar | 1.5 hrs |
+| **Class 9 (ICSE & CBSE)** | Monday | 6:30 PM – 8:00 PM | Biology | Prof. Isika Sukul | 1.5 hrs |
+| **Class 9 (ICSE & CBSE)** | Tuesday | 5:00 PM – 6:30 PM | Mathematics | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 9 (ICSE & CBSE)** | Tuesday | 6:30 PM – 8:00 PM | Physics | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 9 (ICSE & CBSE)** | Tuesday | 8:00 PM – 10:00 PM | Computer Applications | Computer Faculty | 2.0 hrs |
+| **Class 10 (ICSE & CBSE)** | Monday | 8:00 PM – 10:00 PM | Computer Applications | Computer Faculty | 2.0 hrs |
+| **Class 10 (ICSE & CBSE)** | Friday | 5:00 PM – 6:30 PM | Chemistry | Prof. Kritika Rajbhar | 1.5 hrs |
+| **Class 10 (ICSE & CBSE)** | Friday | 6:30 PM – 8:00 PM | Biology | Prof. Isika Sukul | 1.5 hrs |
+| **Class 10 (ICSE & CBSE)** | Saturday | 4:30 PM – 6:00 PM | Physics | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 10 (ICSE & CBSE)** | Saturday | 6:00 PM – 7:30 PM | Mathematics | Prof. Nitesh Jha | 1.5 hrs |
 
 ### 4.2 West Bengal Board (WBBSE) Cohorts (3 Sessions / Week)
 
-| Class | Day | Time Slot | Subject | Duration |
-|---|---|---|---|---|
-| **Class 8 (WBBSE)** | Wednesday | 7:00 AM – 9:00 AM | Mathematics | 2.0 hrs |
-| **Class 8 (WBBSE)** | Friday | 8:00 PM – 10:00 PM | Physical Science | 2.0 hrs |
-| **Class 8 (WBBSE)** | Sunday | 4:30 PM – 6:00 PM | Life Science / Biology | 1.5 hrs |
-| **Class 9 (WBBSE)** | Tuesday | 7:00 AM – 9:00 AM | Mathematics | 2.0 hrs |
-| **Class 9 (WBBSE)** | Friday | 7:00 AM – 9:00 AM | Physical Science | 2.0 hrs |
-| **Class 9 (WBBSE)** | Sunday | 3:00 PM – 4:30 PM | Life Science / Biology | 1.5 hrs |
-| **Class 10 (WBBSE Madhyamik)** | Monday | 7:00 AM – 9:00 AM | Mathematics | 2.0 hrs |
-| **Class 10 (WBBSE Madhyamik)** | Thursday | 7:00 AM – 9:00 AM | Physical Science | 2.0 hrs |
-| **Class 10 (WBBSE Madhyamik)** | Saturday | 7:30 PM – 9:00 PM | Life Science / Biology | 1.5 hrs |
+| Class | Day | Time Slot | Subject | Professor | Duration |
+|---|---|---|---|---|---|
+| **Class 8 (WBBSE)** | Wednesday | 7:00 AM – 9:00 AM | Mathematics | Prof. Nitesh Jha | 2.0 hrs |
+| **Class 8 (WBBSE)** | Thursday | 7:00 AM – 9:00 AM | Physical Science | Prof. Isika Sukul | 2.0 hrs |
+| **Class 8 (WBBSE)** | Sunday | 4:30 PM – 6:00 PM | Biology / Life Science | Prof. Isika Sukul | 1.5 hrs |
+| **Class 9 (WBBSE)** | Tuesday | 7:00 AM – 9:00 AM | Mathematics | Prof. Nitesh Jha | 2.0 hrs |
+| **Class 9 (WBBSE)** | Friday | 7:00 AM – 9:00 AM | Physical Science | Prof. Isika Sukul | 2.0 hrs |
+| **Class 9 (WBBSE)** | Sunday | 3:00 PM – 4:30 PM | Biology / Life Science | Prof. Isika Sukul | 1.5 hrs |
+| **Class 10 (WBBSE Madhyamik)** | Monday | 7:00 AM – 9:00 AM | Mathematics | Prof. Nitesh Jha | 2.0 hrs |
+| **Class 10 (WBBSE Madhyamik)** | Friday | 8:00 PM – 10:00 PM | Physical Science | Prof. Kritika Rajbhar | 2.0 hrs |
+| **Class 10 (WBBSE Madhyamik)** | Saturday | 7:30 PM – 9:00 PM | Biology / Life Science | Prof. Isika Sukul | 1.5 hrs |
+
+### 4.3 Weekend Test & Extra Class Slots (All Cohorts)
+
+- **Saturday:** `1:30 – 3:00 PM` & `3:00 – 4:30 PM` — **Test & Extra Class**
+- **Sunday:** `6:30 – 8:00 AM`, `11:00 AM – 12:00 PM`, `12:00 – 1:30 PM`, & `1:30 – 3:00 PM` — **Test & Extra Class**
+
+---
+
+## 5. Dedicated Faculty Team
+
+| Professor | Subjects & Board Coverage | Weekly Teaching Schedule |
+|---|---|---|
+| **Prof. Nitesh Jha** | Mathematics (WBBSE, ICSE, CBSE) & Physics (ICSE, CBSE) | Mon–Wed 7–9 AM (WBBSE Math) · Tue 5–8 PM (Cl 9) · Sat 4:30–7:30 PM (Cl 10) · Sun 6–9 PM (Cl 8) |
+| **Prof. Isika Sukul** | Biology / Life Science (All Boards) & Physical Science (WBBSE Cl 8–9) | Thu & Fri 7–9 AM (WBBSE Phy Sci) · Mon/Wed/Fri 6:30–8 PM (Bio) · Sat 7:30–9 PM & Sun 3–6 PM (WBBSE Bio) |
+| **Prof. Kritika Rajbhar** | Chemistry (ICSE, CBSE Cl 8–10) & Physical Science (WBBSE Cl 10) | Mon 5–6:30 PM (Cl 9 Chem) · Wed 5–6:30 PM (Cl 8 Chem) · Fri 5–6:30 PM (Cl 10 Chem) · Fri 8–10 PM (Cl 10 WBBSE) |
 
 ---
 
