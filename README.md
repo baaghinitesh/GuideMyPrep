@@ -19,7 +19,7 @@
 
 <p>
   <strong>Focused Classes 8, 9 &amp; 10 Micro-Batch Coaching (ICSE · CBSE · WBBSE) in Behala, South Kolkata + Enterprise Digital Study Portal</strong><br/>
-  Strictly <strong>15 Students per AC Smart Classroom</strong> · <strong>Daily DPPs</strong> · <strong>Bi-Weekly OMR Testing</strong> · <strong>62+ STEM Calculators</strong> · <strong>529+ KaTeX Formulas</strong><br/>
+  <strong>25-Seat Focused AC Smart Classrooms</strong> · <strong>Daily DPPs</strong> · <strong>Bi-Weekly OMR Testing</strong> · <strong>62+ STEM Calculators</strong> · <strong>529+ KaTeX Formulas</strong><br/>
   Powered by <a href="https://prepguide.launchyourconcept.com"><strong>PrepGuide Lite</strong></a> · Engineered &amp; Maintained by <a href="https://www.launchyourconcept.com"><strong>Launch Your Concept</strong></a> (<code>UDYAM-WB-18-0198064</code>)
 </p>
 
@@ -177,7 +177,7 @@ Located at **4/5, Dr. Akshay Kumar Paul Road, Shimultala, Behala** (right beside
     </td>
     <td width="34%" align="center">
       <img src="./assets/campus/inside-classroom-with-student.png" alt="Inside Guide My Prep Smart Classroom" width="260" /><br/>
-      <sub>Live Micro-Batch Session (Max 15 Desks)</sub>
+      <sub>Live Micro-Batch Session (Focused 25-Seat Cohort)</sub>
     </td>
   </tr>
   <tr>

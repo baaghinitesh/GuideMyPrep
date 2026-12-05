@@ -4,7 +4,7 @@
 
 <img src="./assets/logos/guide-my-prep-logo.png" alt="Guide My Prep Logo" width="280" />
 
-<h3>Transparent Month-to-Month Coaching Fees · Zero Compulsory Annual Lock-In · Max 15 Students per Batch</h3>
+<h3>Transparent Month-to-Month Coaching Fees · Zero Compulsory Annual Lock-In · 25-Seat Focused Cohorts</h3>
 
 <p>
   <strong>Campus:</strong> 4/5, Dr. Akshay Kumar Paul Road (Dr. A. K. Paul Road), Shimultala, Behala (Near National Gems School), Kolkata – 700034<br/>
@@ -20,7 +20,7 @@
 
 Traditional Kolkata coaching centers crowd 60–100+ students into a room, demand compulsory ₹25,000–₹45,000 lump-sum annual fees upfront, and charge extra for notes and doubt classes. **Guide My Prep** flips this model:
 
-- **Strict 15-Student Micro-Batch Cap:** Every classroom (Einstein Hall, Ramanujan Lab, Curie Studio) seats a maximum of **15 students** — guaranteeing individual attention.
+- **Structured Micro-Batch Cap:** Classrooms default to **25 seats** (Admin-configurable per room or batch) — guaranteeing individual attention without mega-batch crowding.
 - **Board-Segregated Batches:** ICSE, CBSE, and WBBSE students are taught separately to match exact board textbooks (*CISCE Selina Concise & ML Aggarwal*, *NCERT + Exemplar*, *WBBSE Ganit Prakash & Paribesh o Bigyan*).
 - **Month-to-Month Billing:** Zero annual lock-in, zero registration fee, and zero hidden OMR testing fees.
 - **Live In-Class Doubt Resolution:** Doubts are cleared inside every lecture so students leave with **zero homework backlog**.
