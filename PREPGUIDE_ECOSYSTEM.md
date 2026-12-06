@@ -18,9 +18,9 @@ The **PrepGuide Ecosystem** connects nationwide free digital test preparation wi
 
 | Pillar | Platform | Role in Ecosystem | Live URL |
 |---|---|---|---|
-| **1. Free Online Practice & Creation** | **PrepGuide Lite** | 100% free public test creator, tabbed topic-wise mock exam runner, digital notes studio, formula sheets, smart search (`⌘K`), and real-time leaderboards for **Classes 1–12** & **28+ Competitive Exams**. | [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) |
-| **2. Open Question Bank & CDN** | **EduTest-data** | Public GitHub repository + **Cloudflare Pages Global CDN** serving **1,975+ mock tests**, **81,541+ MCQ/MSQ questions**, and **4× daily AI-generated papers** across **81 curricula**. | [prepguidedata.launchyourconcept.com](https://prepguidedata.launchyourconcept.com) · [GitHub](https://github.com/baaghinitesh/EduTest-data) |
-| **3. Offline Flagship Coaching + LMS** | **Guide My Prep** | Behala, Kolkata physical coaching center (Classes 8–10 ICSE, CBSE, WBBSE) + 4-portal enterprise LMS, 550+ Formula Vault, 62 STEM Calculators, optical OMR scanner, and React Native mobile app. | [guidemyprep.com](https://guidemyprep.com) |
+| **1. Free Test Creation & Study Notes** | **PrepGuide & PrepGuide Lite** | 100% free public platform with **3,000+ ready-made tests already live & added daily**, custom student/teacher test creator, study notes studio, formula sheets, smart search (`⌘K`), and leaderboards for **Classes 1–12** & **28+ Competitive Exams**. | [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) |
+| **2. Open Question Bank & CDN** | **EduTest-data** | Public GitHub repository + **Cloudflare Pages Global CDN** serving **3,000+ mock tests**, study notes, and **4× daily automated updates** across **81+ curricula**. | [prepguidedata.launchyourconcept.com](https://prepguidedata.launchyourconcept.com) · [GitHub](https://github.com/baaghinitesh/EduTest-data) |
+| **3. Offline Coaching Center + LMS** | **Guide My Prep** | Single Behala Chowrasta coaching campus near National Gems School (Room 1 · Classes 8–10 ICSE, CBSE, WBBSE) + 4-portal enterprise LMS, 550+ Formula Vault, 62 STEM Calculators, OMR diagnostics, and React Native mobile app. | [guidemyprep.com](https://guidemyprep.com) |
 | **4. Engineering & Maintenance** | **Launch Your Concept** | Full-stack product architecture, Next.js/MERN/React Native engineering, Cloudflare D1/R2 & Neon Postgres scaling, pSEO automation, and continuous maintenance. | [www.launchyourconcept.com](https://www.launchyourconcept.com) |
 
 ---
@@ -55,7 +55,7 @@ The **PrepGuide Ecosystem** connects nationwide free digital test preparation wi
 - **Smart Text-to-Question Parser:** Educators paste raw text with `Topic:` / `Section:` headers for instant bulk test generation.
 - **Offline PWA + IndexedDB:** Resilient exam attempts survive dropped internet connections and resume cleanly.
 - **Lazy-Loaded KaTeX Math Engine:** High-speed inline and block LaTeX equations without heavy initial bundle bloat.
-- **Command Search (`⌘K`) & `/search`:** Sub-30ms hybrid in-memory search across 61,900+ indexed questions, topic hubs, and mock tests.
+- **Command Search (`⌘K`) & `/search`:** Sub-30ms hybrid in-memory search across **3,000+ live mock tests**, topic hubs, and study notes (new tests added daily).
 - **Crawler SSR & 53+ Custom OG Cards:** `vercel.json` bot rewrites serve pre-rendered HTML + Schema.org JSON-LD (`Quiz`, `FAQPage`, `Course`, `SearchResultsPage`) and `/sitemap.xml` with image tags.
 
 ---

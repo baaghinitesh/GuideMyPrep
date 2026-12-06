@@ -26,19 +26,19 @@
 
 | Hub | Live Route | Description |
 |---|---|---|
-| **Home & Institutional Showcase** | [guidemyprep.com](https://guidemyprep.com/) | Behala flagship overview, live offers, orbital Q&A, timetable, campus tour, and study ecosystem |
+| **Home & Institutional Showcase** | [guidemyprep.com](https://guidemyprep.com/) | Behala Chowrasta campus overview, live offers, orbital Q&A, timetable, campus tour, and study ecosystem |
 | **Admissions & Fee Estimator** | [guidemyprep.com/admissions](https://guidemyprep.com/admissions) | Interactive fee calculator, 40% Early-Bird / 20% Combo offers, and live batch seat selection |
-| **Courses & Micro-Batches** | [guidemyprep.com/courses](https://guidemyprep.com/courses) | Board-segregated ICSE, CBSE & WBBSE syllabi, batch capacities (max 15 seats), and pricing breakdown |
+| **Courses & Micro-Batches** | [guidemyprep.com/courses](https://guidemyprep.com/courses) | Board-segregated ICSE, CBSE & WBBSE syllabi, batch capacities (25 seats default, Admin-configurable), and pricing breakdown |
 | **Weekly Timetable & Slot Matcher** | [guidemyprep.com/timetable](https://guidemyprep.com/timetable) | School-synchronized Mon–Sun routine across Morning, Evening, and Weekend shifts |
-| **Live Batches Directory** | [guidemyprep.com/batches](https://guidemyprep.com/batches) | Real-time seat availability across Classroom 1 (Einstein), 2 (Ramanujan), and 3 (Curie) |
+| **Live Batches Directory** | [guidemyprep.com/batches](https://guidemyprep.com/batches) | Real-time seat availability in Room 1 (Main Smart Classroom, expandable by Admin) |
 | **Free 1-Day Demo & Diagnostic** | [guidemyprep.com/trial](https://guidemyprep.com/trial) | Book a ₹0 30-minute diagnostic scholarship test (up to 40% tuition waiver) + 1-day demo class |
 | **Online CBT & OMR Mock Tests** | [guidemyprep.com/tests](https://guidemyprep.com/tests) | Timed chapterwise & full-syllabus CBT practice tests with instant solutions and analytics |
 | **62+ STEM Calculators & Simulators** | [guidemyprep.com/calculators](https://guidemyprep.com/calculators) | Free step-by-step solvers across Math, Physics, Chemistry, Biology, CS & Exam Prep |
 | **529+ Formula Bank & Grapher** | [guidemyprep.com/learn/formulas](https://guidemyprep.com/learn/formulas) | KaTeX formula sheets, derivations, and interactive Cartesian curve plotter |
 | **Academic Learning Vault** | [guidemyprep.com/learn](https://guidemyprep.com/learn) | Study materials, solved PYQs, DPPs, and chapter notes |
-| **Behala Flagship Campus** | [guidemyprep.com/campus](https://guidemyprep.com/campus) | AC smart classrooms, CCTV safety, OMR lab, and directions near National Gems School |
+| **Behala Chowrasta Campus** | [guidemyprep.com/campus](https://guidemyprep.com/campus) | Single offline campus at Behala Chowrasta with AC Smart Classroom Room 1 near National Gems School |
 | **Kolkata 25km Coaching Directory** | [guidemyprep.com/coaching-in](https://guidemyprep.com/coaching-in) | 80+ locality hubs & 177 serviceable PIN codes across South/North Kolkata, Howrah & Hooghly |
-| **PrepGuide Lite Ecosystem Hub** | [guidemyprep.com/prepguide](https://guidemyprep.com/prepguide) | Bridge to free offline-first PWA covering Classes 1–12 & 28+ competitive exams |
+| **PrepGuide Free Test & Notes Hub** | [guidemyprep.com/prepguide](https://guidemyprep.com/prepguide) | Free platform with 3,000+ live tests added daily, custom test creator & study notes |
 | **Development Company Profile** | [guidemyprep.com/development-company](https://guidemyprep.com/development-company) | Launch Your Concept studio profile (`UDYAM-WB-18-0198064`) |
 | **AI & Search Discovery Feeds** | [sitemap.xml](https://guidemyprep.com/sitemap.xml) · [llms.txt](https://guidemyprep.com/llms.txt) · [llms-full.txt](https://guidemyprep.com/llms-full.txt) | Programmatic XML sitemaps and LLM knowledge feeds |
 

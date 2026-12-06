@@ -39,10 +39,10 @@ Managed via `AboutPageCmsEditor.tsx` in the Admin Console and rendered dynamical
 - Visual timeline detailing the founding values and modern adaptation of ancient Gurukul mentorship.
 
 ### 2. Modern Pedagogical Framework
-- Interactive modular cards detailing the Super-15 small-batch methodology, diagnostic testing cycles, and individual mentoring desks.
+- Interactive modular cards detailing the focused small-batch methodology (default 25 seats, Admin-configurable), diagnostic testing cycles, and live in-class doubt resolution.
 
 ### 3. Campus Infrastructure Showcase
-- High-resolution photographic cards displaying Classroom 1 (Einstein Hall), Classroom 2 (Ramanujan Lab), and Classroom 3 (Curie Studio).
+- Authentic photographic cards displaying the Behala Chowrasta entrance near National Gems School and Air-Conditioned Smart Classroom (`Room 1 — Main Smart Classroom`, expandable as new rooms open).
 
 ---
 

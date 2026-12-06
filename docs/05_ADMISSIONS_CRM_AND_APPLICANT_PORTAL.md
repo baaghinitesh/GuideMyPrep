@@ -65,7 +65,7 @@ sequenceDiagram
 ### Conversion Guarantee
 - Generates an official sequential student registration ID (`GuideMyPrep-STUDENT-xxx`).
 - Provisions portal authentication credentials (`student@guidemyprep.edu.in` / DOB password).
-- Immediately binds the student into the designated 15-seat batch roster.
+- Immediately binds the student into the designated batch roster (respecting the Admin-configured room capacity, default 25 seats).
 - Marks the CRM lead stage to `admitted` with timestamp attribution.
 
 ---

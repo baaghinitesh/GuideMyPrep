@@ -161,37 +161,37 @@
 
 ---
 
-## 3. Behala Flagship Campus, Facilities & Real Photos
+## 3. Behala Chowrasta Campus, Facilities & Real Photos
 
-Located at **4/5, Dr. Akshay Kumar Paul Road, Shimultala, Behala** (right beside **National Gems Higher Secondary School**), the campus houses **3 Air-Conditioned Smart Classrooms** (**Einstein Hall**, **Ramanujan Lab**, **Curie Studio** — 15 seats each, 166-student operating model), 100% CCTV monitoring, and an optical OMR testing lab serving **177 PIN codes across a 25 km radius** ([guidemyprep.com/campus](https://guidemyprep.com/campus) · [guidemyprep.com/coaching-in](https://guidemyprep.com/coaching-in)).
+Located at **4/5, Dr. Akshay Kumar Paul Road, Shimultala, Behala Chowrasta** (right near **National Gems School**), Guide My Prep currently operates **1 campus with 1 Air-Conditioned Smart Classroom (`Room 1`)** (default **25-student capacity**, fully customizable & expandable by Admin as new rooms and campuses launch), OMR testing workflows, and in-class doubt resolution serving **177 PIN codes across a 25 km radius** ([guidemyprep.com/campus](https://guidemyprep.com/campus) · [guidemyprep.com/coaching-in](https://guidemyprep.com/coaching-in)).
 
 <table>
   <tr>
     <td width="33%" align="center">
       <img src="./assets/campus/outside-institute-gate.jpeg" alt="Guide My Prep Main Gate" width="260" /><br/>
-      <sub>Main Gate · Dr. A. K. Paul Road, Behala</sub>
+      <sub>Main Gate · Dr. A. K. Paul Road, Behala Chowrasta</sub>
     </td>
     <td width="33%" align="center">
       <img src="./assets/campus/insitute-beside-national-gems-school-path.png" alt="Path Beside National Gems School" width="260" /><br/>
-      <sub>Beside National Gems Higher Secondary School</sub>
+      <sub>Near National Gems School · Kolkata 700034</sub>
     </td>
     <td width="34%" align="center">
       <img src="./assets/campus/inside-classroom-with-student.png" alt="Inside Guide My Prep Smart Classroom" width="260" /><br/>
-      <sub>Live Micro-Batch Session (Focused 25-Seat Cohort)</sub>
+      <sub>Room 1 · Live Focused Batch Session</sub>
     </td>
   </tr>
   <tr>
     <td width="33%" align="center">
-      <img src="./assets/campus/class-room1.jpeg" alt="AC Classroom 1 Einstein Hall" width="260" /><br/>
-      <sub>Classroom 1 · Einstein Hall (AC)</sub>
+      <img src="./assets/campus/class-room1.jpeg" alt="Behala Chowrasta AC Smart Classroom Room 1" width="260" /><br/>
+      <sub>Room 1 · Main Air-Conditioned Classroom</sub>
     </td>
     <td width="33%" align="center">
-      <img src="./assets/campus/class-room2.jpeg" alt="AC Classroom 2 Ramanujan Lab" width="260" /><br/>
-      <sub>Classroom 2 · Ramanujan Lab (AC)</sub>
+      <img src="./assets/campus/class-room2.jpeg" alt="Clear Whiteboard and Seating View" width="260" /><br/>
+      <sub>Whiteboard &amp; Ergonomic Bench Seating View</sub>
     </td>
     <td width="34%" align="center">
-      <img src="./assets/campus/class-room3.jpeg" alt="AC Classroom 3 Curie Studio" width="260" /><br/>
-      <sub>Classroom 3 · Curie Studio (AC)</sub>
+      <img src="./assets/campus/class-room3.jpeg" alt="Behala Campus Classroom Interior" width="260" /><br/>
+      <sub>Behala Campus · Focused Learning Environment</sub>
     </td>
   </tr>
 </table>
@@ -326,7 +326,7 @@ Guide My Prep eliminates fragmented portals by organizing every workflow into **
 - **529+ Master Formula Bank & Scientific Coordinate Plotter ([guidemyprep.com/learn/formulas](https://guidemyprep.com/learn/formulas)):** Interactive Cartesian graphing ($y=f(x)$), calculus area shading ($\int_a^b f(x)\,dx$), tangent slope telemetry, and KaTeX equation copy ([docs/37_MASTER_FORMULA_REPOSITORY_AND_SCIENTIFIC_GRAPHING.md](./docs/37_MASTER_FORMULA_REPOSITORY_AND_SCIENTIFIC_GRAPHING.md)).
 - **OpenCV.js WebAssembly OMR Scanner & Psychometrics:** Classical Test Theory item difficulty ($p_i$), discrimination ($D_i$), point-biserial correlation ($r_{pbis}$), Cronbach's alpha ($\alpha$), and ABC Early Warning Student Risk scoring ([docs/04_PLAN2_ENTERPRISE_SYSTEMS_AND_ALGORITHMS.md](./docs/04_PLAN2_ENTERPRISE_SYSTEMS_AND_ALGORITHMS.md)).
 - **Anti-Cheat Offline-First CBT Runner:** Monotonic NTP clock sync, IndexedDB tick persistence, NTA color palette, and sub-millisecond Neon Postgres score ingestion ([docs/25_ANTI_CHEAT_EXAM_DELIVERY_AND_OFFLINE_CBT_RUNNER.md](./docs/25_ANTI_CHEAT_EXAM_DELIVERY_AND_OFFLINE_CBT_RUNNER.md)).
-- **CSP Timetable Conflict Resolver:** Backtracking solver across Einstein Hall, Ramanujan Lab, and Curie Studio preventing faculty/room overlaps ([docs/06_TIMETABLE_MATRIX_AND_CSP_SOLVER.md](./docs/06_TIMETABLE_MATRIX_AND_CSP_SOLVER.md)).
+- **CSP Timetable Conflict Resolver:** Flexible backtracking & Admin room/capacity manager across configured classrooms (currently **Room 1 — Main Smart Classroom**, 25 seats default, expandable anytime by Admin) preventing faculty/room overlaps ([docs/06_TIMETABLE_MATRIX_AND_CSP_SOLVER.md](./docs/06_TIMETABLE_MATRIX_AND_CSP_SOLVER.md)).
 
 ---
 
@@ -342,8 +342,8 @@ Guide My Prep eliminates fragmented portals by organizing every workflow into **
       </a>
     </td>
     <td>
-      <strong><a href="https://prepguide.launchyourconcept.com">PrepGuide Lite</a></strong> is our 100% free public test creator, notes editor, and offline-first PWA serving <strong>Classes 1–12 across 7 boards</strong> and <strong>28+ competitive exams</strong> (JEE Main/Adv, NEET UG/PG, AIIMS NORCET, UPSC, SSC, IBPS, SBI, RRB, CAT, GATE, CLAT, NDA, CDS, CUET).<br/>
-      • <strong>Open CDN Engine (<a href="https://github.com/baaghinitesh/EduTest-data">EduTest-data</a>):</strong> <strong>1,975+ Mock Tests</strong> &amp; <strong>81,541+ Questions</strong> distributed globally via Cloudflare Pages (<code>prepguidedata.launchyourconcept.com</code>) with 4× daily GitHub Actions AI updates and sub-30ms <code>⌘K</code> search.
+      <strong><a href="https://prepguide.launchyourconcept.com">PrepGuide Lite</a></strong> is our 100% free public test creation &amp; study notes platform with <strong>3,000+ ready-made tests already live and fresh sets added daily</strong>, letting students &amp; teachers create custom tests, study notes, and practice offline across <strong>Classes 1–12</strong> and <strong>28+ competitive exams</strong> (JEE, NEET, NORCET, UPSC, SSC, Banking, CAT, GATE, CUET).<br/>
+      • <strong>Open CDN Engine (<a href="https://github.com/baaghinitesh/EduTest-data">EduTest-data</a>):</strong> <strong>3,000+ Mock Tests &amp; Question Banks</strong> distributed globally via Cloudflare Pages (<code>prepguidedata.launchyourconcept.com</code>) with 4× daily automated updates and sub-30ms <code>⌘K</code> search.
     </td>
   </tr>
 </table>

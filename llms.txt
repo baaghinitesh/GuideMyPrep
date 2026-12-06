@@ -9,7 +9,7 @@
 - Phone / WhatsApp: +91 79806 21001 | Alternate: +91 82748 20374
 - Official Email: guidemyprep.edu@gmail.com
 - Hours: Mon–Sun, 7:00 AM – 10:00 PM
-- Batch Cap: Strictly Maximum 15 Students per Micro-Batch across 3 AC Smart Classrooms
+- Campus & Rooms: Single offline campus at Behala Chowrasta near National Gems School with 1 AC Smart Classroom (Room 1, default 25 seats, Admin-configurable & expandable as new rooms and campuses launch)
 
 ## Transparent Affordable Pricing & Active Offers
 - Class 8 Tuition: ₹600 / subject / month (+₹50/sub printed notes) | Whole Combo (20% Off + FREE Notes): ₹2,400/mo (ICSE/CBSE 5 subjects) or ₹1,440/mo (WBBSE 3 subjects)
@@ -37,6 +37,6 @@
 - Extended AI Context: https://guidemyprep.com/llms-full.txt
 
 ## Companion Platforms & Development Studio
-- PrepGuide Lite Web App: https://prepguide.launchyourconcept.com (Free offline-first PWA covering Classes 1–12 & 28+ competitive exams)
-- EduTest-data Open Question Bank CDN: https://github.com/baaghinitesh/EduTest-data (1,975+ mock tests, 81,541+ questions via Cloudflare Pages)
+- PrepGuide Lite Web App: https://prepguide.launchyourconcept.com (100% free test creation & study notes PWA with 3,000+ ready-made tests live & added daily across Classes 1–12 & 28+ competitive exams)
+- EduTest-data Open Question Bank CDN: https://github.com/baaghinitesh/EduTest-data (3,000+ mock tests & question banks distributed globally via Cloudflare Pages)
 - Launch Your Concept Studio: https://www.launchyourconcept.com (MSME UDYAM-WB-18-0198064 | Founded by Nitesh Jha)

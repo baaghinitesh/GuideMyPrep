@@ -4,15 +4,18 @@
 
 ## 1. Academic Scheduling Matrix
 
-The academic operations of Guide My Prep center upon 3 dedicated classrooms and non-overlapping active micro-batches across Classes 8, 9 & 10 (ICSE, CBSE, WBBSE), with full capacity to schedule Class 11/12 cohorts directly from Admin Console:
+The academic operations of Guide My Prep currently schedule all weekday and weekend Classes 8, 9 & 10 (ICSE, CBSE, WBBSE) cohorts across our active **Room 1 (Main Smart Classroom, Behala Chowrasta)** without overlaps, while supporting Admin-expandable classrooms and Class 11/12 tracks:
 
 ```text
-           Classroom 1 (WBBSE)            Classroom 2 (ICSE)             Classroom 3 (CBSE)
-Morning    [Cl 8 WBBSE (M/W/F)]           —                              [Cl 8 CBSE (T/Th/S)]
-Afternoon  —                              [Cl 9 ICSE (T/Th/S)]           [Cl 10 CBSE (M/W/F)]
-Evening 1  —                              [Cl 8 ICSE (M/W/F)]            [Cl 9 CBSE (T/Th/S)]
-Evening 2  [Cl 9 WBBSE (M/W/F)]           [Cl 10 ICSE (T/Th/S)]          —
-Weekend AM [Cl 10 WBBSE (Sat/Sun)]        [Available for Class 11/12]    [Available for Doubt Clinics]
+Monday–Friday Shifts (Room 1 · Behala Chowrasta):
+  7:00–9:00 AM     WBBSE Cl 10 Math (Mon) | Cl 9 Math (Tue) | Cl 8 Math (Wed) | Cl 8 Phy Sci (Thu) | Cl 9 Phy Sci (Fri)
+  5:00–6:30 PM     ICSE+CBSE Cl 9 Chem (Mon) | Cl 9 Math (Tue) | Cl 8 Chem (Wed) | Reserve Sarat Sir (Thu) | Cl 10 Chem (Fri)
+  6:30–8:00 PM     ICSE+CBSE Cl 9 Bio (Mon)  | Cl 9 Phy (Tue)  | Cl 8 Bio (Wed)  | Reserve Sarat Sir (Thu) | Cl 10 Bio (Fri)
+  8:00–10:00 PM    ICSE+CBSE Cl 10 Comp (Mon)| Cl 9 Comp (Tue) | Cl 8 Comp (Wed) | Reserve Sarat Sir (Thu) | WBBSE Cl 10 Phy Sci (Fri)
+
+Saturday & Sunday Shifts (Room 1 · Behala Chowrasta):
+  Morning–Afternoon: Test & Extra Class blocks, Reserve (Sarat Sir), Abriti Class
+  Late Afternoon–Eve: Cl 10 ICSE+CBSE Phy/Math, Cl 10 WBBSE Bio, Cl 9/8 WBBSE Bio, Cl 8 ICSE+CBSE Math/Phy
 ```
 
 ---

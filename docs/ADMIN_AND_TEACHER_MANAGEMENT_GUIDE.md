@@ -27,8 +27,8 @@ This table maps every single user-facing section of the website directly to its 
 | **2** | **Main Hero & Mentorship Dialogue** | Homepage Fold 2 (Orbital dialogue) | `Admin → CMS Tab → Hero Fold & Title` | Admin |
 | **3** | **Quick Category Bar** | Below Hero fold | `Admin → Batches Tab` | Admin |
 | **4** | **Exam Categories & Tracks (SS4)** | Homepage Section 4 & `/courses/[slug]` | `Admin → CMS Tab → Academic Programs (SS4)` | Admin |
-| **5** | **Thakurpukur Flagship Campus** | Homepage Section 5 & `/campus` | `Admin → CMS Tab → Flagship Campus` | Admin |
-| **6** | **Institutional Trust Numbers (4 Cards)** | Homepage Section 6 (15 Seats, 98.4%) | `Admin → CMS Tab → Homepage Stats` | Admin |
+| **5** | **Behala Chowrasta Campus** | Homepage Section 5 & `/campus` | `Admin → CMS Tab → Behala Campus` | Admin |
+| **6** | **Institutional Trust Numbers (4 Cards)** | Homepage Section 6 (25 Seats Default, etc.) | `Admin → CMS Tab → Homepage Stats` | Admin |
 | **7** | **Toppers Hall of Fame (SS3)** | Homepage Section 7 & `/results` Archive | `Admin → CMS Tab → Toppers (SS3)` OR `/results` Quick Edit | Admin & Faculty |
 | **8** | **Official Notices & Circulars** | Homepage Section 8 | `Admin → Announcements Tab` | Admin |
 | **9** | **Digital Student App Showcase** | Homepage Section 9 | `Admin → CMS Tab → App Showcase` | Admin |
@@ -78,7 +78,7 @@ When logged in as an **Admin** or authorized **Faculty member**, every manageabl
 
 ### 4.3 Updating Helplines & WhatsApp Numbers
 1. Navigate to `Admin Console → CMS Tab → Numbers & Helplines`.
-2. Edit Admissions Hotline, Student WhatsApp Helpline, Faculty Emergency WhatsApp, or Thakurpukur Campus physical address.
+2. Edit Admissions Hotline, Student WhatsApp Helpline, Faculty Emergency WhatsApp, or Behala Chowrasta Campus physical address.
 3. Saving updates numbers synchronously across the Header Top Bar, Footer Directory, Floating Speed Dial, and `/contact` page.
 
 ---

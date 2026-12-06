@@ -10,8 +10,8 @@ The **Guide My Prep** was founded to deliver rigorous, personalized academic coa
 
 ## 2. Market Positioning & Academic Scope
 
-Unlike mass coaching factories with 100+ students per lecture hall, Guide My Prep positions itself as a **Super-15 Academic Sanctuary**:
-- **Strict Cap of 15 Students per Micro-Batch:** Guarantees direct faculty interaction, customized doubt resolution, and personalized diagnostic tracking.
+Unlike mass coaching factories with 100+ students per lecture hall, Guide My Prep operates an **intimate focused coaching model**:
+- **Default 25 Students per Classroom (Admin-Configurable):** Guarantees direct faculty interaction, live in-class doubt resolution, and personalized diagnostic tracking, with capacity adjustable anytime from Admin Console.
 - **Target Geographic Hub:** South Kolkata catchment area (Behala, New Alipore, Tollygunge, Jadavpur), serving students from premier institutions (e.g., M.P. Birla Foundation, Vivekananda Mission School, South Point, Lakshmipat Singhania).
 - **Curriculum Coverage (Current Active Enrollment vs. Expandable Catalog):**
   - **Active Right-Now Scope (Classes 8, 9 & 10):**
@@ -24,25 +24,14 @@ Unlike mass coaching factories with 100+ students per lecture hall, Guide My Pre
 ## 3. Physical Infrastructure & Capacity Economics
 
 ### Classroom Inventory
-The campus operates 3 specialized smart classrooms equipped with interactive projection, digitized roll-call telemetry, and laboratory apparatus:
+Guide My Prep currently operates **1 campus at Behala Chowrasta (near National Gems School)** with **1 Air-Conditioned Smart Classroom (`Room 1 — Main Smart Classroom`)**, while Admin retains dynamic control to add new rooms and campuses as the center expands:
 
-| Room Identifier | Seat Capacity | Optimized Purpose | Standard Weekly Utilization |
+| Room Identifier | Default Capacity | Optimized Purpose | Availability |
 |---|---|---|---|
-| **Classroom 1 (Einstein Hall)** | 15 Seats | Senior Secondary Physics & Mathematics | 24 Hours / Week |
-| **Classroom 2 (Ramanujan Lab)** | 15 Seats | Foundation Mathematics & Chemistry | 24 Hours / Week |
-| **Classroom 3 (Curie Studio)** | 15 Seats | Biology, Commerce & Diagnostic Testing | 20 Hours / Week |
+| **Room 1 (Main Smart Classroom)** | 25 Seats *(Admin-Configurable)* | All weekday & weekend ICSE, CBSE & WBBSE batches | Mon–Sun, 7:00 AM – 10:00 PM |
 
-### The 166-Seat Institutional Capacity Model
-Across all operational batches and days (Monday through Saturday evening slots + Sunday intensive workshops), the active student enrollment target is **166 active students**:
-
-```text
-Classroom 1:  5 Batches × 15 Seats =  75 Max Seats
-Classroom 2:  4 Batches × 15 Seats =  60 Max Seats
-Classroom 3:  3 Batches × 15 Seats =  45 Max Seats
---------------------------------------------------
-Total Physical Capacity:             180 Maximum Seats
-Target Operating Occupancy (92%):    166 Active Students
-```
+### Dynamic Expandable Room & Campus Model
+Administrators can add rooms (`Room 2`, `Room 3`, new campuses/wings) and adjust per-room or bulk seat capacities anytime directly inside `Admin Console → Manage Classrooms & Capacity`.
 
 ---
 

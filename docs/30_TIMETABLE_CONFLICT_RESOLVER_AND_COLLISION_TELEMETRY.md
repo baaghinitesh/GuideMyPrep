@@ -4,9 +4,9 @@
 
 ## 1. Overview & Problem Statement
 
-In academic coaching institutes like Guide My Prep with high classroom utilization (Rooms 1–3) and shared faculty across ICSE, CBSE, and WBBSE batches:
+In academic coaching institutes like Guide My Prep with structured timetable slots across Admin-configured classrooms (currently **Room 1 — Main Smart Classroom**, expandable as new rooms & campuses launch) and shared faculty across ICSE, CBSE, and WBBSE batches:
 1. **Room Double-Booking:** Two batches scheduled simultaneously in the same physical room causes immediate operational chaos.
-2. **Faculty Over-Allocation:** An instructor assigned to teach Physics in Classroom 1 cannot simultaneously conduct a Foundation Mathematics class in Classroom 2.
+2. **Faculty Over-Allocation:** An instructor assigned to teach Physics in one room cannot simultaneously conduct another class at the exact same slot.
 3. **Capacity Overflow:** Over-enrolling students beyond room desk capacity breaches safety and pedagogical standards.
 
 The **Guide My Prep Timetable Conflict Resolver & Collision Telemetry Engine** provides real-time client-side collision detection, visual matrix telemetry, 1-click alternative suggestions, and automated Backtracking CSP schedule resolution.
@@ -40,7 +40,7 @@ $$\text{Overlap}(A, B) \iff (\text{start}_A < \text{end}_B) \land (\text{end}_A 
 ### 2.2 Key Solver Functions
 - `findScheduleConflicts(candidate, existingBatches)`: Evaluates a prospective or edited batch against all active batches. Returns a structured conflict report with overlap details and alternative recommendations.
 - `detectAllScheduleCollisions(batches)`: Scans the entire active institute schedule, returning a map of all colliding batch pairs grouped by room and slot.
-- `getRecommendedAlternatives(candidate, existingBatches)`: Identifies alternative rooms (Rooms 1, 2, or 3) and time slots with zero collisions and sufficient desk capacity.
+- `getRecommendedAlternatives(candidate, existingBatches)`: Identifies alternative configured rooms and time slots with zero collisions and sufficient desk capacity.
 
 ---
 
@@ -77,8 +77,8 @@ When multiple batches occupy the same matrix cell (same room and time slot):
 Located in [`next-client/components/admin/ConflictResolverBanner.tsx`](https://guidemyprep.com):
 
 - Renders immediately inside modal dialogs ([`BatchFormModal.tsx`](https://guidemyprep.com)) when an administrator selects an occupied room or time slot.
-- Explains the exact nature of the collision (e.g., *"Classroom 2 is already occupied by 'Class 9 CBSE Math' on Mon, Wed, Fri"*).
-- Surfaces 1-click alternative pills (e.g. *"Switch to Classroom 3 (10 seats available)"* or *"Shift to Evening Slot (18:15 – 19:45)"*). Clicking an alternative instantly updates the form fields.
+- Explains the exact nature of the collision (e.g., *"Room 1 is already occupied by 'Class 9 (ICSE+CBSE) Chemistry' at this time"*).
+- Surfaces 1-click alternative pills (e.g. *"Shift to Next Available Time Slot"* or *"Switch to an Admin-Configured Room"*). Clicking an alternative instantly updates the form fields.
 
 ---
 
