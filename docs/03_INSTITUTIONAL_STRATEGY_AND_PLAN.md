@@ -14,10 +14,11 @@ Unlike mass coaching factories with 100+ students per lecture hall, Guide My Pre
 - **Default 25 Students per Classroom (Admin-Configurable):** Guarantees direct faculty interaction, live in-class doubt resolution, and personalized diagnostic tracking, with capacity adjustable anytime from Admin Console.
 - **Target Geographic Hub:** South Kolkata catchment area (Behala, New Alipore, Tollygunge, Jadavpur), serving students from premier institutions (e.g., M.P. Birla Foundation, Vivekananda Mission School, South Point, Lakshmipat Singhania).
 - **Curriculum Coverage (Current Active Enrollment vs. Expandable Catalog):**
-  - **Active Right-Now Scope (Classes 8, 9 & 10):**
-    - **ICSE & CBSE:** `Physics`, `Chemistry`, `Mathematics`, `Biology` (PCMB), and `Computer` ONLY.
-    - **WBBSE (West Bengal):** `Mathematics`, `Physical Science`, and `Life Science` ONLY.
-  - **Future Expandable Offerings (Admin-Activated Without Code Changes):** Senior Secondary (**Classes 11–12**, **ISC**, **WBCHSE**), Middle/Junior Foundation (**Classes 6–7**), Streams (`PCM`, `PCB`, `PCMB`, `Commerce`, `Humanities`), and Competitive Tracks (`JEE Main`, `JEE Advanced`, `NEET-UG`, `WBJEE`) are built into the schema and Admin Taxonomy Console (`isActive: false` right now) and can be launched anytime directly from `/admin/taxonomy`.
+  - **Active Right-Now Scope:**
+    - **Classes 8, 9 & 10 — ICSE & CBSE:** `Physics`, `Chemistry`, `Mathematics`, `Biology` (PCMB), and `Computer` ONLY (Combo 20% off + Early-Bird / Merit offers up to 40% off).
+    - **Classes 8, 9 & 10 — WBBSE (West Bengal):** `Mathematics`, `Physical Science`, and `Life Science` ONLY (Combo 20% off + offers up to 40% off).
+    - **Classes 11 & 12 — ISC, CBSE & WBCHSE (HS):** **ONLY Chemistry** offered, taught by **The Legendary Sarat Bhandary Sir** (Thursday Evening 5:00–10:00 PM & Saturday Morning 6:30 AM–1:30 PM) at a fixed tuition of **₹1,000 / student / month (Strictly No Offers / No Discounts)**.
+  - **Future Expandable Offerings (Admin-Activated Without Code Changes):** Middle/Junior Foundation (**Classes 6–7**), additional senior subjects, Streams (`PCM`, `PCB`, `PCMB`, `Commerce`, `Humanities`), and Competitive Tracks (`JEE Main`, `JEE Advanced`, `NEET-UG`, `WBJEE`) are built into the schema and Admin Taxonomy Console and can be launched anytime directly from `/admin/taxonomy`.
 
 ---
 
@@ -44,8 +45,8 @@ Administrators can add rooms (`Room 2`, `Room 3`, new campuses/wings) and adjust
 | **Class 8 Foundation** | ICSE / CBSE / WBBSE | ₹1,800 / month | ₹20,000 / year | Included (Active) |
 | **Class 9 Pre-Board** | ICSE / CBSE / WBBSE | ₹1,800 / month | ₹20,000 / year | Included (Active) |
 | **Class 10 Board Mastery** | ICSE / CBSE / WBBSE | ₹1,800 / month | ₹20,000 / year | Included (Active) |
-| **Class 11 Senior *(Expandable via Admin)*** | CBSE / ISC / WBCHSE | ₹3,200 / month | ₹36,000 / year | Future Launch |
-| **Class 12 Board + Entrance *(Expandable via Admin)*** | CBSE / ISC / WBCHSE | ₹3,500 / month | ₹40,000 / year | Future Launch |
+| **Class 11 Senior (Chemistry Only)** | ISC / CBSE / WBCHSE | ₹1,000 / student / mo *(Fixed · No Offers)* | ₹12,000 / year | The Legendary Sarat Bhandary Sir |
+| **Class 12 Board (Chemistry Only)** | ISC / CBSE / WBCHSE | ₹1,000 / student / mo *(Fixed · No Offers)* | ₹12,000 / year | The Legendary Sarat Bhandary Sir |
 
 ### Monthly Revenue vs. Burn Target
 - **Target Monthly Revenue:** **₹2,50,000 (₹2.5 Lakhs)**

@@ -10,6 +10,11 @@ Instead of hand-crafting thousands of static pages, Next.js 16 App Router catch-
 
 | URL Pattern | Page Intent | Resolved View Component | Schema.org Type |
 |---|---|---|---|
+| `/sarat-sir` · `/sarat-sir/[slug]` | Senior Chemistry Faculty & Local Hubs | `FacultyLocalLandingView.tsx` | `Person` + `Course` + `FAQPage` |
+| `/nitesh-jha` · `/nitesh-jha/[slug]` | CEO & Founder Entity & Local Hubs | `FacultyLocalLandingView.tsx` | `Person` + `EducationalOrganization` + `FAQPage` |
+| `/mentors` · `/mentors/[slug]` | Faculty Directory & Dossiers | `MentorsDirectoryClient.tsx` / `MentorDetailView.tsx` | `Person` + `Course` |
+| `/coaching-in/[locality]` | 177-PIN South Kolkata & 25km Local Hubs | `CoachingLocalitySections.tsx` | `EducationalOrganization` + `FAQPage` |
+| `/announcements/[slug]/[boardClass]` | Exam Booster & Notice pSEO Hubs | `AnnouncementDetailView.tsx` | `EducationEvent` + `Article` + `FAQPage` |
 | `/learn/cbse/class-12/physics` | Subject Curriculum Hub | `CurriculumHub.tsx` | `Course` / `LearningResource` |
 | `/learn/jee-main/physics/electrostatics` | Chapter Study Hub | `CurriculumHub.tsx` | `LearningResource` |
 | `/learn/jee-main/physics/coulombs-law` | Concept Theorem & Formula | `TheoremViewer.tsx` | `Article` + `MathSolver` |

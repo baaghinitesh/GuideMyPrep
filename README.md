@@ -18,14 +18,17 @@
 <h1>Guide My Prep — Flagship Behala Coaching Institute, 4-Portal LMS &amp; STEM Study Ecosystem</h1>
 
 <p>
-  <strong>Focused Classes 8, 9 &amp; 10 Micro-Batch Coaching (ICSE · CBSE · WBBSE) in Behala, South Kolkata + Enterprise Digital Study Portal</strong><br/>
-  <strong>25-Seat Focused AC Smart Classrooms</strong> · <strong>Daily DPPs</strong> · <strong>Bi-Weekly OMR Testing</strong> · <strong>62+ STEM Calculators</strong> · <strong>529+ KaTeX Formulas</strong><br/>
+  <strong>Focused Classes 8, 9 &amp; 10 Coaching (ICSE · CBSE · WBBSE) + Classes 11 &amp; 12 ONLY Chemistry by The Legendary Sarat Bhandary Sir (ISC · CBSE · WBCHSE) in Behala, South Kolkata</strong><br/>
+  <strong>25-Seat Focused AC Smart Classroom (Room 1)</strong> · <strong>Daily DPPs</strong> · <strong>Bi-Weekly OMR Testing</strong> · <strong>STEM Calculators</strong> · <strong>529+ KaTeX Formulas</strong><br/>
   Powered by <a href="https://prepguide.launchyourconcept.com"><strong>PrepGuide Lite</strong></a> · Engineered &amp; Maintained by <a href="https://www.launchyourconcept.com"><strong>Launch Your Concept</strong></a> (<code>UDYAM-WB-18-0198064</code>)
 </p>
 
 <p>
   <a href="https://guidemyprep.com">
     <img src="https://img.shields.io/badge/Live_Website-guidemyprep.com-0685AE?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website" />
+  </a>
+  <a href="https://guidemyprep.com/sarat-sir">
+    <img src="https://img.shields.io/badge/Cl_11--12_Chemistry-Sarat_Bhandary_Sir-B45309?style=for-the-badge" alt="The Legendary Sarat Bhandary Sir Chemistry" />
   </a>
   <a href="https://guidemyprep.com/admissions">
     <img src="https://img.shields.io/badge/Admissions-Flat_40%25_Early_Bird-E36414?style=for-the-badge" alt="Admissions Open" />
@@ -34,7 +37,7 @@
     <img src="https://img.shields.io/badge/Free_Practice_App-PrepGuide_Lite-10B981?style=for-the-badge" alt="PrepGuide Lite" />
   </a>
   <a href="https://guidemyprep.com/calculators">
-    <img src="https://img.shields.io/badge/STEM_Solvers-62_Calculators-2563EB?style=for-the-badge" alt="62 Calculators" />
+    <img src="https://img.shields.io/badge/STEM_Solvers-Calculators_&_Converters-2563EB?style=for-the-badge" alt="STEM Calculators" />
   </a>
   <a href="https://guidemyprep.com/learn/formulas">
     <img src="https://img.shields.io/badge/Formula_Vault-529%2B_KaTeX-7C3AED?style=for-the-badge" alt="529+ Formulas" />
@@ -56,8 +59,8 @@
 
 ## Table of Contents
 
-1. [Our Story & Three-Brand Ecosystem](#1-our-story--three-brand-ecosystem)
-2. [Affordable Pricing, Scholarships & Active Offers](#2-affordable-pricing-scholarships--active-offers)
+1. [Our Story, Leadership & Meet The Team](#1-our-story-leadership--meet-the-team)
+2. [Affordable Pricing, Scholarships & Cl 11–12 Chemistry](#2-affordable-pricing-scholarships--cl-1112-chemistry)
 3. [Behala Flagship Campus, Facilities & Real Photos](#3-behala-flagship-campus-facilities--real-photos)
 4. [Live Application Screenshots Showcase](#4-live-application-screenshots-showcase)
 5. [Strict Four-Portal Topology & Mobile App](#5-strict-four-portal-topology--mobile-app)
@@ -69,7 +72,7 @@
 
 ---
 
-## 1. Our Story & Three-Brand Ecosystem
+## 1. Our Story, Leadership & Meet The Team
 
 <div align="center">
   <img src="./assets/diagrams/partners-showcase-strip.png" alt="PrepGuide Lite, Guide My Prep & Launch Your Concept Partners" width="820" />
@@ -77,7 +80,7 @@
   <img src="./assets/diagrams/institutions-blended-model.png" alt="Guide My Prep Blended Classroom + Digital Learning Model" width="820" />
 </div>
 
-**Guide My Prep** ([guidemyprep.com](https://guidemyprep.com)) is an offline + digital coaching institution in **Behala, South Kolkata (PIN 700034)** built as a **Super-15 Academic Sanctuary**. Inspired by Swami Vivekananda's philosophy — *"Education is the manifestation of the perfection already in man"* — Guide My Prep replaces 100-student coaching factories with **strictly 15-student board-segregated micro-batches**, **live in-class doubt resolution**, **daily 15-minute DPPs**, **bi-weekly optical OMR diagnostics**, and an **all-in-one digital ecosystem**.
+**Guide My Prep** ([guidemyprep.com](https://guidemyprep.com)) is an offline + digital coaching institution in **Behala Chowrasta, South Kolkata (PIN 700034)** built as a **Focused Academic Sanctuary**. Inspired by Swami Vivekananda's philosophy — *"Education is the manifestation of the perfection already in man"* — Guide My Prep replaces 100-student coaching factories with **board-segregated focused cohorts (default 25 desks/classroom in Room 1)**, **live in-class doubt resolution**, **daily 15-minute DPPs**, **bi-weekly optical OMR diagnostics**, and an **all-in-one digital ecosystem**.
 
 <table>
   <tr>
@@ -87,48 +90,79 @@
       </a>
     </td>
     <td>
-      <strong><a href="https://guidemyprep.com">Guide My Prep — Behala Flagship Institute</a></strong><br/>
-      • <strong>Campus Address:</strong> 4/5, Dr. Akshay Kumar Paul Road (Dr. A. K. Paul Road), Shimultala, Behala (Besides National Gems Higher Secondary School), Kolkata – 700034<br/>
-      • <strong>Active Cohorts:</strong> <strong>Classes 8, 9 &amp; 10</strong> across <strong>ICSE · CBSE · WBBSE</strong> (<em>Classes 6–7, 11–12 ISC/CBSE/WBCHSE &amp; JEE/NEET expandable via Admin Taxonomy</em>)<br/>
-      • <strong>Dedicated Faculty:</strong> <strong>Prof. Nitesh Jha</strong> (Mathematics &amp; Physics) · <strong>Prof. Isika Sukul</strong> (Biology, Life Science &amp; WBBSE Physical Science) · <strong>Prof. Kritika Rajbhar</strong> (Chemistry &amp; WBBSE Cl 10 Physical Science)<br/>
-      • <strong>Subjects:</strong> <strong>ICSE &amp; CBSE:</strong> Physics, Chemistry, Mathematics, Biology (PCMB) &amp; Computer · <strong>WBBSE:</strong> Mathematics, Physical Science &amp; Life Science<br/>
-      • <strong>Hours:</strong> Monday – Sunday, 7:00 AM – 10:00 PM (Morning WBBSE + Evening/Weekend ICSE &amp; CBSE + Weekend Test &amp; Extra Class)<br/>
+      <strong><a href="https://guidemyprep.com">Guide My Prep — Behala Chowrasta Campus</a></strong><br/>
+      • <strong>Campus Address:</strong> 4/5, Dr. Akshay Kumar Paul Road (Dr. A. K. Paul Road), Shimultala, Behala Chowrasta (Beside National Gems Higher Secondary School), Kolkata – 700034<br/>
+      • <strong>Junior Foundation (Classes 8, 9 &amp; 10):</strong> <strong>ICSE &amp; CBSE</strong> (Physics, Chemistry, Mathematics, Biology &amp; Computer) · <strong>WBBSE</strong> (Mathematics, Physical Science &amp; Life Science)<br/>
+      • <strong>Senior Secondary (Classes 11 &amp; 12 ONLY Chemistry):</strong> <strong>ISC, CBSE &amp; WBCHSE (HS)</strong> taught by <strong>The Legendary Sarat Bhandary Sir</strong> (Physical, Organic &amp; Inorganic Chemistry · Fixed <code>₹1,000/mo</code> · Thu Eve &amp; Sat AM)<br/>
+      • <strong>Dedicated Leadership &amp; Faculty:</strong> <strong>The Legendary Sarat Bhandary Sir</strong> (Cl 11–12 Chemistry Expert) · <strong>Prof. Nitesh Jha</strong> (CEO &amp; Founder · Maths, Physics &amp; Computer) · <strong>Prof. Isika Sukul</strong> (Co-Founder &amp; CCMO · Biology, Life Science &amp; WBBSE Physical Science) · <strong>Prof. Kritika Rajbhar</strong> (Chemistry &amp; WBBSE Cl 10 Physical Science)<br/>
+      • <strong>Hours:</strong> Monday – Sunday, 7:00 AM – 10:00 PM (Morning WBBSE + Evening/Weekend ICSE &amp; CBSE + Thu Eve &amp; Sat AM Cl 11–12 Chemistry)<br/>
       • <strong>Phone / WhatsApp:</strong> <a href="tel:+917980621001">+91 79806 21001</a> · <a href="tel:+918274820374">+91 82748 20374</a> · <strong>Email:</strong> <a href="mailto:guidemyprep.edu@gmail.com">guidemyprep.edu@gmail.com</a>
     </td>
   </tr>
 </table>
 
+### Meet The Team — Leadership & Senior Academic Faculty
+
+> Complete faculty profiles, weekly schedules & local Behala/National Gems hubs: **[FACULTY_AND_MENTORS.md](./FACULTY_AND_MENTORS.md)** · **[guidemyprep.com/mentors](https://guidemyprep.com/mentors)** · **[guidemyprep.com/sarat-sir](https://guidemyprep.com/sarat-sir)** · **[guidemyprep.com/nitesh-jha](https://guidemyprep.com/nitesh-jha)**
+
+<div align="center">
+  <a href="https://guidemyprep.com/mentors">
+    <img src="./assets/app-screenshots/gmp-meet-the-team.png" alt="Guide My Prep Meet The Team — The Legendary Sarat Bhandary Sir, Prof. Nitesh Jha CEO, Prof. Isika Sukul Co-Founder" width="840" />
+  </a>
+  <br/><br/>
+  <a href="https://guidemyprep.com/sarat-sir">
+    <img src="./assets/app-screenshots/gmp-leadership-faculty-banner.jpg" alt="The Legendary Sarat Bhandary Sir, Prof. Nitesh Jha & Prof. Isika Sukul — Guide My Prep Behala Chowrasta" width="760" />
+  </a>
+  <br/><br/>
+  <a href="https://guidemyprep.com/sarat-sir">
+    <img src="./assets/banners/banner_hero_sarat_chemistry_desktop.jpg" alt="The Legendary Sarat Bhandary Sir — Classes 11 & 12 ONLY Chemistry in Behala Chowrasta (ISC, CBSE, WBCHSE)" width="840" />
+  </a>
+</div>
+
+| Faculty / Leader | Role & Credentials | Subjects & Board Coverage | Live Profile & Hubs |
+|---|---|---|---|
+| **The Legendary Sarat Bhandary Sir** | Expert in Chemistry (Classes 11 & 12 Only) | Physical, Organic & Inorganic Chemistry (**ISC, CBSE & WBCHSE HS**) · Fixed `₹1,000/mo` · Thu Eve & Sat AM | [guidemyprep.com/sarat-sir](https://guidemyprep.com/sarat-sir) · [Behala](https://guidemyprep.com/sarat-sir/behala) · [Beside National Gems](https://guidemyprep.com/sarat-sir/beside-national-gems-school) · [Profile](https://guidemyprep.com/mentors/sarat-bhandary-sir) |
+| **Prof. Nitesh Jha** | CEO & Founder, Guide My Prep · CS Engineer & CEO, Launch Your Concept | **Classes 8–10** Mathematics, Physics & Computer (ICSE BlueJ Java, CBSE Python, WBBSE) | [guidemyprep.com/nitesh-jha](https://guidemyprep.com/nitesh-jha) · [CEO Hub](https://guidemyprep.com/nitesh-jha/ceo-guide-my-prep) · [Profile](https://guidemyprep.com/mentors/prof-nitesh-jha) |
+| **Prof. Isika Sukul** | Co-Founder, Guide My Prep · Co-Founder & CCMO, Launch Your Concept | **Classes 8–10** Biology (ICSE/CBSE), Life Science (WBBSE 8–10) & Physical Science (WBBSE 8–9) | [guidemyprep.com/mentors/prof-isika-sukul](https://guidemyprep.com/mentors/prof-isika-sukul) |
+| **Prof. Kritika Rajbhar** | Senior Faculty — Chemistry & Physical Science | **Classes 8–10** Chemistry (ICSE/CBSE) & Physical Science (WBBSE Class 10) | [guidemyprep.com/mentors/prof-kritika-rajbhar](https://guidemyprep.com/mentors/prof-kritika-rajbhar) |
+
 ---
 
-## 2. Affordable Pricing, Scholarships & Active Offers
+## 2. Affordable Pricing, Scholarships & Cl 11–12 Chemistry
 
 > **Zero Compulsory Annual Lock-In · Zero Registration Fee · Transparent Month-to-Month Billing**  
 > Full pricing tables & complete Mon–Sun weekly schedules: **[PRICING_AND_BATCHES.md](./PRICING_AND_BATCHES.md)**
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h4>1. Single Subject Focus</h4>
+    <td width="25%" valign="top">
+      <h4>1. Single Subject (Cl 8–10)</h4>
       <strong>Class 8:</strong> <code>₹600 / mo</code> (+₹50 notes)<br/>
       <strong>Classes 9–10:</strong> <code>₹700 / mo</code> (+₹50 notes)<br/><br/>
       <sub>• Daily Practice Problem (DPP) sheets<br/>• Bi-weekly OMR chapter diagnostics<br/>• Live in-class doubt resolution</sub>
     </td>
-    <td width="33%" valign="top">
-      <h4>2. Whole Subject Combo (Popular)</h4>
+    <td width="25%" valign="top">
+      <h4>2. Whole Combo (Cl 8–10)</h4>
       <strong>ICSE / CBSE (5 Sub):</strong> <code>₹2,400/mo</code> (Cl 8) · <code>₹2,800/mo</code> (Cl 9–10)<br/>
       <strong>WBBSE (3 Sub):</strong> <code>₹1,440/mo</code> (Cl 8) · <code>₹1,680/mo</code> (Cl 9–10)<br/><br/>
-      <sub>• <strong>Flat 20% OFF</strong> combined tuition<br/>• <strong>₹0 FREE</strong> printed &amp; digital notes (Save ₹150–₹250/mo)<br/>• Save up to <strong>₹11,400 / year</strong></sub>
+      <sub>• <strong>Flat 20% OFF</strong> combined tuition<br/>• <strong>₹0 FREE</strong> printed &amp; digital notes<br/>• Save up to <strong>₹11,400 / year</strong></sub>
     </td>
-    <td width="34%" valign="top">
-      <h4>3. Early-Bird &amp; Merit Waivers</h4>
+    <td width="25%" valign="top">
+      <h4>3. Early-Bird &amp; Merit (Cl 8–10)</h4>
       <strong>2027–28 Early Bird:</strong> <code>Flat 40% OFF</code><br/>
-      <strong>2026–27 Merit Test:</strong> <code>Up to 40% OFF</code> (First 15 students)<br/><br/>
-      <sub>• ₹0 Free 30-Min Diagnostic Test (90%+: 40% off · 80%+: 30% off · 70%+: 20% off)<br/>• <strong>Free 1-Day Demo</strong> + <strong>14-Day Risk-Free Guarantee</strong></sub>
+      <strong>2026–27 Merit Test:</strong> <code>Up to 40% OFF</code><br/><br/>
+      <sub>• ₹0 Free 30-Min Diagnostic Test (90%+: 40% off · 80%+: 30% off · 70%+: 20% off)<br/>• <strong>Free 1-Day Demo</strong> + <strong>14-Day Guarantee</strong></sub>
+    </td>
+    <td width="25%" valign="top">
+      <h4>4. Cl 11–12 ONLY Chemistry</h4>
+      <strong>Sarat Bhandary Sir:</strong> <code>₹1,000 / student / mo</code><br/>
+      <strong>Boards:</strong> <code>ISC · CBSE · WBCHSE</code><br/><br/>
+      <sub>• <strong>Fixed Tuition (Strictly No Offers)</strong><br/>• Thu Eve (5:00–10:00 PM) &amp; Sat AM (6:30 AM–1:30 PM)<br/>• Physical, Organic &amp; Inorganic</sub>
     </td>
   </tr>
 </table>
 
-### Board & Course Brochure Posters
+### Board & Course Brochure Posters (Classes 8–10 & Classes 11–12 Chemistry)
 
 <table>
   <tr>
@@ -155,6 +189,32 @@
         <img src="./assets/services/free-diagnostic-test.jpg" alt="Free Diagnostic & Scholarship Test" width="190" />
       </a><br/>
       <sub><strong>₹0 Diagnostic &amp; Demo</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" align="center">
+      <a href="https://guidemyprep.com/isc/class-12">
+        <img src="./assets/services/isc-class-12.jpg" alt="ISC Class 12 Chemistry by Sarat Bhandary Sir" width="190" />
+      </a><br/>
+      <sub><strong>ISC Cl 11–12 Chemistry</strong></sub>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://guidemyprep.com/cbse/class-12">
+        <img src="./assets/services/cbse-class-12.jpg" alt="CBSE Class 12 Chemistry by Sarat Bhandary Sir" width="190" />
+      </a><br/>
+      <sub><strong>CBSE Cl 11–12 Chemistry</strong></sub>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://guidemyprep.com/wbchse/class-12">
+        <img src="./assets/services/wbchse-class-12.jpg" alt="WBCHSE HS Class 12 Chemistry by Sarat Bhandary Sir" width="190" />
+      </a><br/>
+      <sub><strong>WBCHSE Cl 11–12 Chemistry</strong></sub>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://guidemyprep.com/sarat-sir">
+        <img src="./assets/services/chemistry-class-12.jpg" alt="Sarat Bhandary Sir Class 11 & 12 Chemistry Fixed ₹1,000/mo" width="190" />
+      </a><br/>
+      <sub><strong>Sarat Sir · ₹1,000/mo Fixed</strong></sub>
     </td>
   </tr>
 </table>
@@ -309,7 +369,7 @@ Guide My Prep eliminates fragmented portals by organizing every workflow into **
 
 | Surface | Theme Identity | Key Modules |
 |---|---|---|
-| **1. Public Marketing & Study Hub** (`/`) | Clean Alabaster Light (Default) & Obsidian Dark | Course & batch explorer, admissions estimator, 62 calculators, 529+ formulas, CBT tests, 177-PIN locality hubs |
+| **1. Public Marketing & Study Hub** (`/`) | Clean Alabaster Light (Default) & Obsidian Dark | Course & batch explorer (Cl 8–10 + Cl 11–12 Chemistry), Meet The Team showcase, `/sarat-sir`, `/nitesh-jha`, `/mentors`, `/announcements`, admissions estimator, STEM calculators, 529+ formulas, CBT tests, 177-PIN locality hubs |
 | **2. Master Admin Console** (`/admin`) | Saffron & Academic Gold | 9-stage Admissions CRM Kanban, 1-click lead conversion, CSP Timetable Conflict Resolver, Fee Ledger & Receipts, Faculty HR, Taxonomy Engine, Audit Log, CMS |
 | **3. Faculty Academic Console** (`/faculty`) | Emerald | Today's shift countdown, 1-click locked roll-call attendance, DPP builder, OMR/exam batch marks, teaching workload logger, doubt desk |
 | **4. Unified Student & Parent Portal** (`/portal`) | Royal Sapphire | Consolidated student + parent view (zero separate parent login), timetable countdown, color-coded attendance calendar, fee receipts, OMR percentiles, DPP & CBT player |
@@ -394,9 +454,9 @@ flowchart LR
 ```
 
 ### SEO, GEO & AI Search Highlights
-- **Programmatic App Router Hubs:** Dynamic `/learn/[...segments]`, `/calculators/[category]/[slug]`, `/courses/[board]/[grade]`, and `/coaching-in/[locality]` across **177 serviceable PIN codes**.
-- **Schema.org Rich Results:** Automated JSON-LD factories emitting `EducationalOrganization`, `Course`, `Quiz`, `MathSolver`, `FAQPage`, `SoftwareApplication`, and `BreadcrumbList`.
-- **Dynamic OG Cards & Sitemaps:** 20 static 1200×630 OG banners ([assets/og/](./assets/og/)) + Edge `/api/og` + unified `/sitemap.xml` + AI discovery feeds ([llms.txt](./llms.txt), [guidemyprep.com/llms-full.txt](https://guidemyprep.com/llms-full.txt)).
+- **Programmatic App Router Hubs:** Dynamic `/learn/[...segments]`, `/calculators/[category]/[slug]`, `/courses/[board]/[grade]`, `/sarat-sir/[slug]`, `/nitesh-jha/[slug]`, `/mentors/[slug]`, `/announcements/[slug]/[boardClass]`, and `/coaching-in/[locality]` across **177 serviceable PIN codes**.
+- **Schema.org Rich Results:** Automated JSON-LD factories emitting `EducationalOrganization`, `LocalBusiness`, `Person` (The Legendary Sarat Bhandary Sir & Prof. Nitesh Jha), `Course`, `EducationEvent`, `Quiz`, `MathSolver`, `FAQPage`, `SoftwareApplication`, and `BreadcrumbList`.
+- **Dynamic OG Cards, Sitemaps & Agentic Feeds:** 23 static 1200×630 OG banners ([assets/og/](./assets/og/), including `sarat-sir.jpg`, `mentors.jpg`, `nitesh-jha.jpg`, `home.jpg`) + Edge `/api/og` + 10-shard `/sitemap.xml` + AI discovery feeds ([llms.txt](./llms.txt), [llms-full.txt](./llms-full.txt), [agent-facts.json](./agent-facts.json), [guidemyprep.com/llms-full.txt](https://guidemyprep.com/llms-full.txt)).
 
 ---
 
@@ -405,8 +465,9 @@ flowchart LR
 ### Primary Guides
 | Document | Purpose |
 |---|---|
-| **[CATALOG.md](./CATALOG.md)** | Complete index of all 9 Board Programs, 62 STEM Calculators, 529+ Formulas, Public URLs & 177 Kolkata PIN Codes |
-| **[PRICING_AND_BATCHES.md](./PRICING_AND_BATCHES.md)** | Full fee schedules, 20% Combo Off, 40% Early-Bird, up to 40% Merit Scholarship & Mon–Sun Weekly Routine |
+| **[FACULTY_AND_MENTORS.md](./FACULTY_AND_MENTORS.md)** | Dedicated faculty & leadership showcase — **The Legendary Sarat Bhandary Sir (Cl 11–12 Chemistry)**, **Prof. Nitesh Jha (CEO)**, **Prof. Isika Sukul**, **Prof. Kritika Rajbhar** |
+| **[CATALOG.md](./CATALOG.md)** | Complete index of Classes 8–12 Board Programs, STEM Calculators, 529+ Formulas, Faculty Hubs & 177 Kolkata PIN Codes |
+| **[PRICING_AND_BATCHES.md](./PRICING_AND_BATCHES.md)** | Full fee schedules (including Cl 11–12 Chemistry fixed `₹1,000/mo`), 20% Combo Off, 40% Early-Bird, Merit Scholarship & Mon–Sun Routine |
 | **[PREPGUIDE_ECOSYSTEM.md](./PREPGUIDE_ECOSYSTEM.md)** | Deep-dive into PrepGuide Lite PWA, EduTest-data 4× daily AI pipeline & hybrid Cloudflare CDN |
 | **[LAUNCH_YOUR_CONCEPT.md](./LAUNCH_YOUR_CONCEPT.md)** | Deep-dive into Launch Your Concept (`UDYAM-WB-18-0198064`), team, capabilities & portfolio |
 | **[docs/README.md](./docs/README.md)** | Complete 39-document Architecture & Engineering Knowledge Base (`00`–`38` + Guides) |
@@ -414,22 +475,27 @@ flowchart LR
 ### Repository File Structure
 
 ```text
-Guide-My-prep-gh-release/
-├── README.md                          # Master Public Showcase, App Screenshots, Pricing & Architecture
-├── CATALOG.md                         # Complete SEO Catalog (Courses, 62 Calculators, 529 Formulas, 177 PINs)
-├── PRICING_AND_BATCHES.md             # Transparent Pricing Tables, Scholarships & Weekly Timetable
+Guide-My-Prep-Public/
+├── README.md                          # Master Public Showcase, Meet The Team, Screenshots, Pricing & Architecture
+├── FACULTY_AND_MENTORS.md             # Sarat Bhandary Sir (Cl 11–12 Chemistry), Prof. Nitesh Jha & Faculty Hubs
+├── CATALOG.md                         # Complete SEO Catalog (Cl 8–12 Courses, Calculators, 529+ Formulas, 177 PINs)
+├── PRICING_AND_BATCHES.md             # Transparent Pricing Tables, Cl 11–12 Fixed Fee & Weekly Timetable
 ├── PREPGUIDE_ECOSYSTEM.md             # PrepGuide Lite + EduTest-data Open CDN Architecture
 ├── LAUNCH_YOUR_CONCEPT.md             # Development Studio Profile (UDYAM-WB-18-0198064)
+├── index.html                         # Semantic GitHub Pages / SEO & Open Graph Landing Page -> guidemyprep.com
 ├── llms.txt                           # AI / LLM Discovery Context
-├── robots.txt                         # Search Engine Crawler Reference
+├── llms-full.txt                      # Extended GEO Markdown Knowledge Base
+├── agent-facts.json                   # Machine-Readable Agentic Facts JSON Graph
+├── robots.txt                         # Search Engine & AI Crawler Reference
 ├── docs/                              # Sanitized Architecture & System Specifications (42 Documents)
 └── assets/
     ├── logos/                         # Guide My Prep, PrepGuide & Launch Your Concept Logos & Icons
-    ├── app-screenshots/               # Live Production Screenshots of guidemyprep.com, launchyourconcept.com & PrepGuide Lite
+    ├── app-screenshots/               # Live Production Screenshots (incl. gmp-meet-the-team.png & faculty banner)
+    ├── faculty/                       # Studio Faculty Cutouts (Sarat Bhandary Sir, Prof. Nitesh Jha, Prof. Isika Sukul)
     ├── campus/                        # Real Behala Campus, Classrooms 1–3 & Toppers Photography
-    ├── services/                      # 11 Course & Diagnostic Brochure Posters
-    ├── og/                            # 20 Custom 1200×630 Open Graph Preview Cards
-    ├── banners/                       # Hero, Portal & Promotional Campaign Banners
+    ├── services/                      # 19 Course & Diagnostic Brochure Posters (incl. Cl 11–12 ISC/CBSE/WBCHSE Chemistry)
+    ├── og/                            # 23 Custom 1200×630 Open Graph Preview Cards (incl. sarat-sir.jpg, mentors.jpg, nitesh-jha.jpg)
+    ├── banners/                       # Hero, Sarat Sir Chemistry, Meet The Team, Portal & Promotional Campaign Banners
     ├── diagrams/                      # System Architecture, Blended Learning & Test Flow Diagrams
     └── development-company/           # Launch Your Concept Service Banners & Store Badges
 ```

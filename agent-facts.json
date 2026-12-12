@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2026.12",
+  "institution": {
+    "name": "Guide My Prep",
+    "alternateNames": [
+      "GuideMyPrep",
+      "Guide My Prep Behala",
+      "Guide My Prep Behala Chowrasta",
+      "PrepGuide",
+      "Preguide",
+      "Prep Guide",
+      "PrepGuide Lite"
+    ],
+    "canonicalUrl": "https://guidemyprep.com",
+    "publicShowcaseRepo": "https://github.com/baaghinitesh/GuideMyPrep",
+    "phone": "+91 79806 21001",
+    "alternatePhone": "+91 82748 20374",
+    "email": "guidemyprep.edu@gmail.com",
+    "hours": "Mo-Su 07:00-22:00",
+    "address": "4/5, Dr. Akshay Kumar Paul Road (Dr. A. K. Paul Road), Behala Chowrasta, Kolkata - 700034",
+    "landmark": "Beside National Gems Higher Secondary School & Behala Chowrasta, Kolkata - 700034",
+    "geo": {
+      "latitude": 22.4982,
+      "longitude": 88.3168
+    },
+    "nearbySchools": [
+      "National Gems Higher Secondary School (Senior & Junior)",
+      "M.P. Birla Foundation Higher Secondary School",
+      "Vivekananda Mission School (Joka)",
+      "Orient Day School (Behala)",
+      "Shaw Public School (Sahapur)",
+      "Meghmala Roy Education Centre"
+    ],
+    "servicePinCount": 177
+  },
+  "keyPeople": [
+    {
+      "id": "https://guidemyprep.com/mentors/prof-nitesh-jha#person",
+      "name": "Prof. Nitesh Jha",
+      "alternateNames": [
+        "Prof. Nitesh Jha",
+        "Nitesh Jha CEO",
+        "Nitesh Jha Guide My Prep",
+        "Nitesh Jha Launch Your Concept",
+        "baaghinitesh"
+      ],
+      "role": "CEO & Founder of Guide My Prep · Computer Science Engineer & CEO of Launch Your Concept",
+      "subjects": "Mathematics, Physics & Computer (Java BlueJ, Python) for Classes 8, 9 & 10 (ICSE, CBSE & WBBSE)",
+      "canonicalPages": [
+        "https://guidemyprep.com/nitesh-jha",
+        "https://guidemyprep.com/mentors/prof-nitesh-jha",
+        "https://guidemyprep.com/nitesh-jha/ceo-guide-my-prep",
+        "https://guidemyprep.com/nitesh-jha/behala"
+      ]
+    },
+    {
+      "id": "https://guidemyprep.com/mentors/sarat-bhandary-sir#person",
+      "name": "The Legendary Sarat Bhandary Sir",
+      "alternateNames": [
+        "Sarat Sir",
+        "Sarat Bhandary",
+        "Sarat Bhandary Sir",
+        "The Legendary Sarat Bhandary Sir",
+        "Sarat Sir Chemistry",
+        "Sarat Sir Behala",
+        "Sarat Sir Chowrasta",
+        "Sarat Sir Beside National Gems School",
+        "Sharat Bhandary Sir"
+      ],
+      "role": "Senior Secondary Chemistry Expert (Classes 11 & 12 — ISC, CBSE & WBCHSE)",
+      "subjects": "Classes 11 & 12 ONLY Chemistry (Physical, Organic & Inorganic Chemistry)",
+      "fixedMonthlyFeeInr": 1000,
+      "schedule": "Thursday Evening (5:00–10:00 PM) & Saturday Morning (6:30 AM–1:30 PM)",
+      "canonicalPages": [
+        "https://guidemyprep.com/sarat-sir",
+        "https://guidemyprep.com/mentors/sarat-bhandary-sir",
+        "https://guidemyprep.com/courses/senior-chemistry",
+        "https://guidemyprep.com/sarat-sir/behala",
+        "https://guidemyprep.com/sarat-sir/chowrasta",
+        "https://guidemyprep.com/sarat-sir/beside-national-gems-school"
+      ]
+    },
+    {
+      "id": "https://guidemyprep.com/mentors/prof-isika-sukul#person",
+      "name": "Prof. Isika Sukul",
+      "role": "Co-Founder, Guide My Prep · Co-Founder & CCMO, Launch Your Concept",
+      "subjects": "Biology, Life Science & WBBSE Physical Science (Classes 8–10)",
+      "canonicalPages": [
+        "https://guidemyprep.com/mentors/prof-isika-sukul"
+      ]
+    },
+    {
+      "id": "https://guidemyprep.com/mentors/prof-kritika-rajbhar#person",
+      "name": "Prof. Kritika Rajbhar",
+      "role": "Senior Faculty — Chemistry & Physical Science",
+      "subjects": "ICSE & CBSE Chemistry (Classes 8–10) & WBBSE Class 10 Physical Science",
+      "canonicalPages": [
+        "https://guidemyprep.com/mentors/prof-kritika-rajbhar"
+      ]
+    }
+  ],
+  "academicPrograms": {
+    "juniorFoundation": {
+      "grades": ["Class 8", "Class 9", "Class 10"],
+      "boards": ["ICSE", "CBSE", "WBBSE"],
+      "subjects": ["Mathematics", "Physics", "Chemistry", "Biology", "Computer", "Physical Science", "Life Science"],
+      "startingFeeInr": 500,
+      "offers": [
+        "2027-28 Early Bird: Flat 40% OFF Tuition",
+        "2026-27 Current Session: Up to 40% OFF Diagnostic Merit Waiver (First 15 students)",
+        "Whole Subject Combo: Flat 20% OFF + FREE Printed & Digital Notes"
+      ],
+      "url": "https://guidemyprep.com/courses/junior-foundation"
+    },
+    "seniorChemistry": {
+      "grades": ["Class 11", "Class 12"],
+      "boards": ["ISC", "CBSE", "WBCHSE (HS)"],
+      "subjects": ["Physical Chemistry", "Organic Chemistry", "Inorganic Chemistry (ONLY Chemistry)"],
+      "faculty": "The Legendary Sarat Bhandary Sir",
+      "fixedFeeInrPerStudentPerMonth": 1000,
+      "schedule": ["Thursday Evening 5:00-10:00 PM", "Saturday Morning 6:30 AM-1:30 PM"],
+      "url": "https://guidemyprep.com/courses/senior-chemistry"
+    }
+  },
+  "developerStudio": {
+    "name": "Launch Your Concept",
+    "registration": "UDYAM-WB-18-0198064",
+    "ceo": "Nitesh Jha (Computer Science Engineer)",
+    "website": "https://www.launchyourconcept.com/",
+    "prepGuideLiteUrl": "https://prepguide.launchyourconcept.com/"
+  },
+  "discoveryEndpoints": {
+    "sitemapXml": "https://guidemyprep.com/sitemap.xml",
+    "llmsTxt": "https://guidemyprep.com/llms.txt",
+    "llmsFullTxt": "https://guidemyprep.com/llms-full.txt",
+    "agentFactsJson": "https://guidemyprep.com/agent-facts.json"
+  }
+}

@@ -83,10 +83,10 @@ When logged in as an **Admin** or authorized **Faculty member**, every manageabl
 
 ---
 
-### 4.4 Launching New Classes (e.g. Class 11), Boards & Subjects Without Code Changes
+### 4.4 Active Classes, Boards & Launching Future Tracks Without Code Changes
 1. Navigate to **`Admin Console → Academic Taxonomy`** (`/admin/taxonomy`).
-2. **Currently Active Scope:** `Classes 8, 9 & 10` across `ICSE`, `CBSE` (`Physics, Chemistry, Mathematics, Biology, Computer`) and `WBBSE` (`Mathematics, Physical Science, Life Science`).
-3. **To open Class 11 (or Class 12 / ISC / WBCHSE / JEE / NEET / new Subjects):**
+2. **Currently Active Scope:** `Classes 8, 9 & 10` across `ICSE`, `CBSE` (`Physics, Chemistry, Mathematics, Biology, Computer`) and `WBBSE` (`Mathematics, Physical Science, Life Science`), PLUS `Classes 11 & 12` across `ISC`, `CBSE` & `WBCHSE` for **ONLY Chemistry** by **The Legendary Sarat Bhandary Sir** (`₹1,000/mo` fixed · No Offers · Thu Eve & Sat AM).
+3. **To open additional senior subjects or competitive exams (`JEE`, `NEET`, `Class 6–7`):**
    - Select `Grades & Classes`, find `Class 11` (pre-configured as inactive) and click **`Activate`**, OR click **`+ Add GRADE`** to create any new grade (`meta.numericGrade`).
    - Optionally activate or add Boards (`ISC`, `WBCHSE`), Competitive Exams (`JEE Main`, `NEET-UG`, `WBJEE`), and Subjects (`Commerce & Accounts`, etc.) with board-mapping checkboxes.
 4. **Immediate Platform Sync:** Once active, the new Class, Board, and Subject automatically populate inside Batch creation (`/admin/batches`), Course Programs (`/admin/courses`), Student enrollment, Admissions Inquiry (`/admissions`), Faculty DPPs/Curriculum, Public Learning Vault (`/learn`), and Test Series (`/tests` via `/api/quizzes/public`).

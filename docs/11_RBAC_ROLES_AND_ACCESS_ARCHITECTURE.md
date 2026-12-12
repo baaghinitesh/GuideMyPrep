@@ -10,7 +10,7 @@ Guide My Prep enforces strict separation of concerns across **4 dedicated portal
 
 | Surface | Route | Target Audience | Key Capabilities |
 |---|---|---|---|
-| **1. Public Marketing & Study Hub** | `/` · `/courses` · `/admissions` · `/learn` · `/calculators` · `/tests` | Prospective Students, Parents & Search Crawlers | Course & fee estimator, live batch routine, 550+ formulas, 62 STEM calculators, free diagnostic booking, 177-PIN Kolkata directory |
+| **1. Public Marketing & Study Hub** | `/` · `/courses` · `/admissions` · `/mentors` · `/sarat-sir` · `/nitesh-jha` · `/announcements` · `/learn` · `/calculators` · `/tests` | Prospective Students, Parents & Search Crawlers | Course & fee estimator, Meet The Team & Sarat Sir hubs, live batch routine, 529+ formulas, STEM calculators, free diagnostic booking, 177-PIN Kolkata directory |
 | **2. Master Admin Operations Console** | `/admin` | Center Directors, Admins & Academic Counselors | 9-stage Admissions CRM Kanban, 1-click Lead-to-Student conversion, CSP Timetable Conflict Resolver, Fee Ledger & Receipts, Faculty HR, Audit Trail, CMS |
 | **3. Faculty Academic Console** | `/faculty` · `/teacher` | Subject Specialists (Physics, Chemistry, Math, Biology, Computer) | Today's shift countdown, 1-click roll-call attendance lock, DPP worksheet uploader, OMR/exam batch mark entry, teaching workload log, doubt desk |
 | **4. Unified Student & Parent Portal** | `/portal` | Enrolled Students & Parents (Shared Single Login) | Batch timetable countdown, color-coded attendance calendar, transparent fee ledger & receipts, OMR percentiles & rank diagnostics, DPP submissions, online CBT player |

@@ -28,7 +28,7 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 
 ---
 
-## 2. Active Fee Structure (Classes 8, 9 & 10)
+## 2. Active Fee Structure (Classes 8–10 & Classes 11–12 Senior Chemistry)
 
 ### 2.1 Individual Subject vs. Whole-Subject Combo Pricing
 
@@ -45,6 +45,16 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 | **WBBSE Class 10** | Mathematics, Physical Science, Life Science (3) | ₹700 / sub | +₹50 / sub | ₹2,250 / mo | **₹1,680 / mo** *(Notes FREE)* | **Save ₹6,840 / yr** | **₹1,008 / mo** *(eff.)* |
 
 > **Note:** Printed material fee is **₹50/subject/month** for individual subject enrollments and **₹0 (100% FREE)** for Whole Subject Combo students (saving ₹250/mo on ICSE/CBSE or ₹150/mo on WBBSE).
+
+### 2.2 Classes 11 & 12 Senior Secondary — ONLY Chemistry (The Legendary Sarat Bhandary Sir)
+
+| Board & Class | Subject Covered | Faculty | Fixed Monthly Fee | Offer / Discount Policy | Live Course Link |
+|---|---|---|---|---|---|
+| **ISC Class 11 & 12** | Physical, Organic & Inorganic Chemistry (**ONLY Chemistry**) | **The Legendary Sarat Bhandary Sir** | **`₹1,000 / student / mo`** | **Fixed Tuition · Strictly No Offers** | [guidemyprep.com/isc](https://guidemyprep.com/isc) |
+| **CBSE Class 11 & 12** | Physical, Organic & Inorganic Chemistry (**ONLY Chemistry**) | **The Legendary Sarat Bhandary Sir** | **`₹1,000 / student / mo`** | **Fixed Tuition · Strictly No Offers** | [guidemyprep.com/cbse/class-12](https://guidemyprep.com/cbse/class-12) |
+| **WBCHSE (HS) Class 11 & 12** | Physical, Organic & Inorganic Chemistry (**ONLY Chemistry**) | **The Legendary Sarat Bhandary Sir** | **`₹1,000 / student / mo`** | **Fixed Tuition · Strictly No Offers** | [guidemyprep.com/wbchse](https://guidemyprep.com/wbchse) |
+
+*(Note: The 20% Whole Subject Combo, 40% Early-Bird, and 40% Merit Scholarship discounts apply exclusively to Classes 8–10 multi-subject cohorts.)*
 
 ---
 
@@ -101,7 +111,19 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 | **Class 10 (WBBSE Madhyamik)** | Friday | 8:00 PM – 10:00 PM | Physical Science | Prof. Kritika Rajbhar | 2.0 hrs |
 | **Class 10 (WBBSE Madhyamik)** | Saturday | 7:30 PM – 9:00 PM | Biology / Life Science | Prof. Isika Sukul | 1.5 hrs |
 
-### 4.3 Weekend Test & Extra Class Slots (All Cohorts)
+### 4.3 Classes 11 & 12 ONLY Chemistry — The Legendary Sarat Bhandary Sir (ISC, CBSE & WBCHSE)
+
+| Class | Day | Time Slot | Subject Focus | Professor | Duration |
+|---|---|---|---|---|---|
+| **Class 11 (ISC + CBSE + WBCHSE)** | Thursday | 5:00 PM – 6:30 PM | Chemistry (Physical & Core Foundations) | **The Legendary Sarat Bhandary Sir** | 1.5 hrs |
+| **Class 12 (ISC + CBSE + WBCHSE)** | Thursday | 6:30 PM – 8:00 PM | Chemistry (Electrochemistry & Solutions) | **The Legendary Sarat Bhandary Sir** | 1.5 hrs |
+| **Class 11 & 12 (ISC + CBSE + WBCHSE)** | Thursday | 8:00 PM – 10:00 PM | Chemistry Numericals & Doubt Clinic | **The Legendary Sarat Bhandary Sir** | 2.0 hrs |
+| **Class 12 (ISC + CBSE + WBCHSE)** | Saturday | 6:30 AM – 8:00 AM | Chemistry (Morning Numericals Session) | **The Legendary Sarat Bhandary Sir** | 1.5 hrs |
+| **Class 11 (ISC + CBSE + WBCHSE)** | Saturday | 8:00 AM – 11:00 AM | Chemistry (Inorganic & GOC Deep Dive) | **The Legendary Sarat Bhandary Sir** | 3.0 hrs |
+| **Class 12 (ISC + CBSE + WBCHSE)** | Saturday | 11:00 AM – 12:00 PM | Chemistry (Organic Conversions & Synthesis) | **The Legendary Sarat Bhandary Sir** | 1.0 hr |
+| **Class 11 & 12 (ISC + CBSE + WBCHSE)** | Saturday | 12:00 PM – 1:30 PM | Chemistry Board PYQs & Mechanisms Review | **The Legendary Sarat Bhandary Sir** | 1.5 hrs |
+
+### 4.4 Weekend Test & Extra Class Slots (All Cohorts)
 
 - **Saturday:** `1:30 – 3:00 PM` & `3:00 – 4:30 PM` — **Test & Extra Class**
 - **Sunday:** `6:30 – 8:00 AM`, `11:00 AM – 12:00 PM`, `12:00 – 1:30 PM`, & `1:30 – 3:00 PM` — **Test & Extra Class**
@@ -112,13 +134,14 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 
 | Professor | Subjects & Board Coverage | Weekly Teaching Schedule |
 |---|---|---|
-| **Prof. Nitesh Jha** | Mathematics (WBBSE, ICSE, CBSE) & Physics (ICSE, CBSE) | Mon–Wed 7–9 AM (WBBSE Math) · Tue 5–8 PM (Cl 9) · Sat 4:30–7:30 PM (Cl 10) · Sun 6–9 PM (Cl 8) |
+| **The Legendary Sarat Bhandary Sir** | **ONLY Chemistry** (Physical, Organic & Inorganic) — Classes 11 & 12 (**ISC, CBSE & WBCHSE**) | Thursday Evening (5:00–10:00 PM) & Saturday Morning (6:30 AM–1:30 PM) · [Sarat Sir Hub](https://guidemyprep.com/sarat-sir) |
+| **Prof. Nitesh Jha (CEO)** | Mathematics (WBBSE, ICSE, CBSE) & Physics/Computer (ICSE, CBSE) | Mon–Wed 7–9 AM (WBBSE Math) · Tue 5–8 PM (Cl 9) · Sat 4:30–7:30 PM (Cl 10) · Sun 6–9 PM (Cl 8) · [Nitesh Jha Hub](https://guidemyprep.com/nitesh-jha) |
 | **Prof. Isika Sukul** | Biology / Life Science (All Boards) & Physical Science (WBBSE Cl 8–9) | Thu & Fri 7–9 AM (WBBSE Phy Sci) · Mon/Wed/Fri 6:30–8 PM (Bio) · Sat 7:30–9 PM & Sun 3–6 PM (WBBSE Bio) |
 | **Prof. Kritika Rajbhar** | Chemistry (ICSE, CBSE Cl 8–10) & Physical Science (WBBSE Cl 10) | Mon 5–6:30 PM (Cl 9 Chem) · Wed 5–6:30 PM (Cl 8 Chem) · Fri 5–6:30 PM (Cl 10 Chem) · Fri 8–10 PM (Cl 10 WBBSE) |
 
 ---
 
-## 5. Course & Program Brochure Posters
+## 6. Course & Program Brochure Posters
 
 <table>
   <tr>
@@ -139,6 +162,26 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
         <img src="./assets/services/wbbse-class-10.jpg" alt="WBBSE Class 10 Madhyamik Cohort" width="260" />
       </a><br/>
       <strong>WBBSE Class 10 Madhyamik</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://guidemyprep.com/isc/class-12">
+        <img src="./assets/services/isc-class-12.jpg" alt="ISC Class 12 Chemistry by Sarat Bhandary Sir" width="260" />
+      </a><br/>
+      <strong>ISC Cl 11–12 Chemistry (Sarat Sir)</strong>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://guidemyprep.com/cbse/class-12">
+        <img src="./assets/services/cbse-class-12.jpg" alt="CBSE Class 12 Chemistry by Sarat Bhandary Sir" width="260" />
+      </a><br/>
+      <strong>CBSE Cl 11–12 Chemistry (Sarat Sir)</strong>
+    </td>
+    <td width="34%" align="center">
+      <a href="https://guidemyprep.com/wbchse/class-12">
+        <img src="./assets/services/wbchse-class-12.jpg" alt="WBCHSE Class 12 Chemistry by Sarat Bhandary Sir" width="260" />
+      </a><br/>
+      <strong>WBCHSE Cl 11–12 Chemistry (Sarat Sir)</strong>
     </td>
   </tr>
 </table>

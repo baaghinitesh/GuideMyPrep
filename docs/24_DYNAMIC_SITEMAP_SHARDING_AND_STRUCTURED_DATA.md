@@ -11,10 +11,16 @@ graph TD
     Googlebot[Search Engine Crawler / Googlebot] -->|GET /robots.txt| Robots[app/robots.ts]
     Robots -->|References| Index[Sitemap Index /sitemap.xml]
     
-    Index --> Shard0["/sitemaps/0 (Core Marketing & Curriculum Roots)"]
+    Index --> Shard0["/sitemaps/0 (Core Hubs, Mentors, Sarat Sir, Nitesh Jha & Courses)"]
     Index --> Shard1["/sitemaps/1 (Questions 1 – 40,000)"]
-    Index --> Shard2["/sitemaps/2 (Questions 40,001 – 80,000)"]
-    Index --> ShardN["/sitemaps/N (Questions N – M)"]
+    Index --> Shard2["/sitemaps/2 (Theorems & Proofs)"]
+    Index --> Shard3["/sitemaps/3 (CBT Mock Tests)"]
+    Index --> Shard4["/sitemaps/4 (Academic Blogs)"]
+    Index --> Shard5["/sitemaps/5 (Syllabus & Curricula)"]
+    Index --> Shard6["/sitemaps/6 (Search Hubs)"]
+    Index --> Shard7["/sitemaps/7 (529+ Formulas & Curves)"]
+    Index --> Shard8["/sitemaps/8 (Kolkata 177-PIN Local Coaching Hubs)"]
+    Index --> Shard9["/sitemaps/9 (Announcements & Exam Booster pSEO)"]
 ```
 
 ---
@@ -39,8 +45,8 @@ Each shard is generated on demand as a streaming XML payload:
 - Generates compliant XML with `<loc>`, `<lastmod>`, `<changefreq>`, and `<priority>`.
 - Returns `Content-Type: application/xml` with edge cache headers (`stale-while-revalidate`).
 
-### 2.3 Crawler Directives (`next-client/app/robots.ts`)
-Declares allowed paths (`/`, `/learn/`, `/tests/`, `/blog/`, `/admissions/`) while strictly disallowing private administrative portals (`/admin/`, `/faculty/`, `/portal/`, `/api/`). References the master sitemap index.
+### 2.3 Crawler Directives & Agentic GEO Discovery (`app/robots.ts`, `/llms.txt`, `/llms-full.txt`, `/agent-facts.json`)
+Declares allowed paths (`/`, `/sarat-sir`, `/nitesh-jha`, `/mentors`, `/courses`, `/coaching-in`, `/learn`, `/tests`, `/blog`, `/admissions`, `/llms.txt`, `/llms-full.txt`, `/agent-facts.json`, `/api/og`, `/og`) across standard crawlers and AI search bots (`GPTBot`, `OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`), while disallowing private portals (`/admin`, `/faculty`, `/teacher`, `/portal`, `/login`). Also serves `/sitemap.xml` directly as `<urlset>` when total URLs $\le 40,000$ or as `<sitemapindex>` across Shards `0–9`.
 
 ---
 

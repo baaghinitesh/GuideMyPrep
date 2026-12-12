@@ -13,14 +13,15 @@ The **Guide My Prep Dynamic Academic Taxonomy Engine** eliminates rigid academic
 ## 2. Current Active Enrollment vs. Expandable Catalog
 
 ### Active Right-Now Scope (Live in Production)
-- **Active Boards (`isActive: true`):** `ICSE`, `CBSE`, `WBBSE` (West Bengal).
-- **Active Grades (`isActive: true`):** `Class 8`, `Class 9`, `Class 10`.
+- **Active Boards (`isActive: true`):** `ICSE`, `CBSE`, `WBBSE` (West Bengal), `ISC`, `WBCHSE` (West Bengal HS).
+- **Active Grades (`isActive: true`):** `Class 8`, `Class 9`, `Class 10`, `Class 11`, `Class 12`.
 - **Active Board-Mapped Subjects (`meta.boards`):**
-  - **ICSE & CBSE:** `Physics`, `Chemistry`, `Mathematics`, `Biology`, `Computer` ONLY.
-  - **WBBSE:** `Mathematics`, `Physical Science`, `Life Science` ONLY.
+  - **Classes 8–10 (ICSE & CBSE):** `Physics`, `Chemistry`, `Mathematics`, `Biology`, `Computer` ONLY.
+  - **Classes 8–10 (WBBSE):** `Mathematics`, `Physical Science`, `Life Science` ONLY.
+  - **Classes 11–12 (ISC, CBSE & WBCHSE):** **`Chemistry` ONLY** — taught by **The Legendary Sarat Bhandary Sir** (Fixed `₹1,000/student/month`, strictly No Offers; Thursday Evening & Saturday Morning batches).
 
 ### Expandable Upcoming Tracks (`isActive: false` by default)
-Future boards (`ISC`, `WBCHSE`), upcoming grades (`Class 6`, `Class 7`, `Class 11`, `Class 12`, `Dropper / Target`), streams (`Science PCM/PCB/PCMB`, `Commerce`, `Humanities`), competitive exams (`JEE Main`, `JEE Advanced`, `NEET-UG`, `WBJEE`, `Foundation Olympiads`), and additional subjects (`English`, `Commerce & Accounts`, `Economics`) remain seeded in MongoDB with `isActive: false` ready for instant activation.
+Upcoming grades (`Class 6`, `Class 7`, `Dropper / Target`), competitive exams (`JEE Main`, `JEE Advanced`, `NEET-UG`, `WBJEE`, `Foundation Olympiads`), and additional subjects (`English`, `Commerce & Accounts`, `Economics`) remain seeded in MongoDB with `isActive: false` ready for instant activation.
 
 ---
 

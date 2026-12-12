@@ -4,9 +4,9 @@ Welcome to the official engineering, architecture, and operational documentation
 
 ---
 
-## 🧭 Sequential Documentation Map (00–37)
+## 🧭 Sequential Documentation Map (00–38)
 
-All documentation files in this directory follow an exact sequential numbering scheme (`00_` through `37_`). Browse them in sequential order for a complete end-to-end understanding of the platform:
+All documentation files in this directory follow an exact sequential numbering scheme (`00_` through `38_`). Browse them in sequential order for a complete end-to-end understanding of the platform:
 
 | # | Document | Primary Domain | Core Description |
 |---|---|---|---|
@@ -16,7 +16,7 @@ All documentation files in this directory follow an exact sequential numbering s
 | **03** | [03_INSTITUTIONAL_STRATEGY_AND_PLAN.md](./03_INSTITUTIONAL_STRATEGY_AND_PLAN.md) | **Strategy & Economics** | Strategic academic roadmap, fee schedules, batch economics (166-seat target, ₹2.5L monthly revenue), and South Kolkata positioning. |
 | **04** | [04_PLAN2_ENTERPRISE_SYSTEMS_AND_ALGORITHMS.md](./04_PLAN2_ENTERPRISE_SYSTEMS_AND_ALGORITHMS.md) | **Plan 2.0 Algorithmic Suite** | Backtracking CSP Solver, Item Analysis psychometrics ($p_i, D_i, r_{pbis}, \alpha$), ABC Student Risk Model ($R_i$), Multi-Scale Grade Converter, and Responsive UI. |
 | **05** | [05_ADMISSIONS_CRM_AND_APPLICANT_PORTAL.md](./05_ADMISSIONS_CRM_AND_APPLICANT_PORTAL.md) | **Admissions & Sales** | Visual Kanban CRM pipeline, 9 inquiry stages, follow-up calendar, 1-Click Lead-to-Student conversion engine, and candidate status tracker. |
-| **06** | [06_TIMETABLE_MATRIX_AND_CSP_SOLVER.md](./06_TIMETABLE_MATRIX_AND_CSP_SOLVER.md) | **Academic Operations** | Classrooms 1–3 scheduling matrix, slot standardization, real-time double-booking prevention, and smart faculty substitution dispatch. |
+| **06** | [06_TIMETABLE_MATRIX_AND_CSP_SOLVER.md](./06_TIMETABLE_MATRIX_AND_CSP_SOLVER.md) | **Academic Operations** | Room 1 (Main Smart Classroom, expandable by Admin) scheduling matrix, slot standardization, real-time double-booking prevention, and Senior Chemistry slots. |
 | **07** | [07_EXAM_ENGINE_OMR_AND_PSYCHOMETRICS.md](./07_EXAM_ENGINE_OMR_AND_PSYCHOMETRICS.md) | **Testing & Assessment** | OpenCV.js WebAssembly scanner, batch mark entry engine, automated ranking & percentile generator, and Classical Test Theory lab. |
 | **08** | [08_ACADEMIC_STUDY_HUB_AND_DPP.md](./08_ACADEMIC_STUDY_HUB_AND_DPP.md) | **Learning Systems** | Daily Practice Problems (DPP), timed practice quiz player, Academic Learning Vault (`/learn`) 5-tier dynamic hierarchy, KaTeX proofs, and equation solver. |
 | **09** | [09_FEES_AND_BILLING_LEDGER.md](./09_FEES_AND_BILLING_LEDGER.md) | **Finance & Billing** | Mongoose fee ledger schema, automated receipt generation (`RCP-YYYY-XXXX`), defaulter tracking, and printable fee vouchers. |
@@ -29,10 +29,10 @@ All documentation files in this directory follow an exact sequential numbering s
 | **16** | [16_STORAGE_PIPELINES_R2_AND_CLOUDINARY.md](./16_STORAGE_PIPELINES_R2_AND_CLOUDINARY.md) | **Storage & Media** | Cloudflare R2 object storage across 325 academic tiers, strict iLoveAPI PDF compression, Cloudinary asset storage with mandatory client-side lossless WebP compression (`compressImageLossless`). |
 | **17** | [17_REST_API_COMPLETE_REFERENCE.md](./17_REST_API_COMPLETE_REFERENCE.md) | **REST API Catalog** | Complete 24-domain REST endpoint catalog covering all endpoints, methods, authentication scopes, request parameters, and response structures. |
 | **18** | [18_DEVELOPER_QUICK_START.md](./18_DEVELOPER_QUICK_START.md) | **Developer Onboarding** | Step-by-step developer onboarding, environment setup, database seeding (`npm run seed`), local server startup (`npm run dev`), and typed API client helpers (`clientFetch`). |
-| **19** | [19_ENGINEERING_MEMORY_AND_CHANGELOG.md](./19_ENGINEERING_MEMORY_AND_CHANGELOG.md) | **Engineering Memory** | Complete persistent engineering log, architecture decisions, verified milestones (Phases 1–27), test results, and operational maintenance guide. |
+| **19** | [19_ENGINEERING_MEMORY_AND_CHANGELOG.md](./19_ENGINEERING_MEMORY_AND_CHANGELOG.md) | **Engineering Memory** | Complete persistent engineering log, architecture decisions, verified milestones (Phases 1–33), test results, and operational maintenance guide. |
 | **20** | [20_ACADEMIC_BLOG_AND_AUTHORING_SYSTEM.md](./20_ACADEMIC_BLOG_AND_AUTHORING_SYSTEM.md) | **Academic Blog System** | Modular content-block blog system, authoring studio, Cloudinary lossless image pipeline, threaded discussions, SSR & Schema.org SEO. |
 | **21** | [21_MULTI_CLOUD_DISTRIBUTED_SCALE_ARCHITECTURE.md](./21_MULTI_CLOUD_DISTRIBUTED_SCALE_ARCHITECTURE.md) | **Multi-Cloud Distributed Scale** | Multi-tier decoupling across Neon Postgres, Neon Auth, Neon S3, Cloudflare D1/R2, and MongoDB Atlas. |
-| **22** | [22_DYNAMIC_ACADEMIC_TAXONOMY_ENGINE.md](./22_DYNAMIC_ACADEMIC_TAXONOMY_ENGINE.md) | **Academic Taxonomy Engine** | Zero-code Admin expansion, active Classes 8–10 scope (ICSE/CBSE PCMB+Computer & WBBSE 3-subject discipline), `useTaxonomy`, and `/admin/taxonomy`. |
+| **22** | [22_DYNAMIC_ACADEMIC_TAXONOMY_ENGINE.md](./22_DYNAMIC_ACADEMIC_TAXONOMY_ENGINE.md) | **Academic Taxonomy Engine** | Zero-code Admin expansion, active Classes 8–10 (ICSE/CBSE/WBBSE) & Classes 11–12 Senior Chemistry (ISC/CBSE/WBCHSE), `useTaxonomy`, and `/admin/taxonomy`. |
 | **23** | [23_PROGRAMMATIC_SEO_AND_APP_ROUTER_HUBS.md](./23_PROGRAMMATIC_SEO_AND_APP_ROUTER_HUBS.md) | **Programmatic SEO & App Router** | Catch-all routes `/learn/[...segments]`, 5-tier dynamic depth resolution, KaTeX Math delimiter sanitation, and live API synchronization. |
 | **24** | [24_DYNAMIC_SITEMAP_SHARDING_AND_STRUCTURED_DATA.md](./24_DYNAMIC_SITEMAP_SHARDING_AND_STRUCTURED_DATA.md) | **Sitemap Sharding & Schema.org** | 40,000-URL dynamic sitemap partitioning, route streaming, Google Rich Results structured data validation. |
 | **25** | [25_ANTI_CHEAT_EXAM_DELIVERY_AND_OFFLINE_CBT_RUNNER.md](./25_ANTI_CHEAT_EXAM_DELIVERY_AND_OFFLINE_CBT_RUNNER.md) | **Anti-Cheat CBT Exam Engine** | 3-tier publisher, monotonic NTP clock handshake, IndexedDB recovery, NTA color palette, and Neon Postgres ingestion. |
@@ -48,6 +48,7 @@ All documentation files in this directory follow an exact sequential numbering s
 | **35** | [35_PROGRAMMATIC_SEO_SSR_AND_STRUCTURED_DATA.md](./35_PROGRAMMATIC_SEO_SSR_AND_STRUCTURED_DATA.md) | **Programmatic SEO & Structured Data** | Schema.org JSON-LD factory (QAPage, Quiz, Course, FAQPage), dynamic Edge OG image generator (/api/og), and live database sitemap sharding. |
 | **36** | [36_DYNAMIC_COMPONENT_CREATION_ENGINE.md](./36_DYNAMIC_COMPONENT_CREATION_ENGINE.md) | **Dynamic Component Creation Engine** | Metadata-driven DynamicContentBlockRenderer (Formula callouts, step derivations, interactive sliders, concept comparisons, practice widgets). |
 | **37** | [37_MASTER_FORMULA_REPOSITORY_AND_SCIENTIFIC_GRAPHING.md](./37_MASTER_FORMULA_REPOSITORY_AND_SCIENTIFIC_GRAPHING.md) | **Formula Repository & Scientific Graphing** | 529+ formula compendium, scientific Cartesian curve plotter ($y=f(x)$), calculus area shading, advanced formula calculator modal, and standalone creation studios. |
+| **38** | [38_ENTERPRISE_CALCULATORS_CONVERTERS_AND_SIMULATORS_SYSTEM.md](./38_ENTERPRISE_CALCULATORS_CONVERTERS_AND_SIMULATORS_SYSTEM.md) | **Calculators, Converters & Simulators** | Enterprise STEM calculator suite, safe recursive-descent math evaluator, 16 normalized SI unit converters, adaptive SVG diagrams, and SSR pre-evaluation. |
 
 ---
 

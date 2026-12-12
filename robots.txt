@@ -3,6 +3,11 @@ Allow: /
 Allow: /docs/
 Allow: /assets/
 Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /agent-facts.json
+Allow: /FACULTY_AND_MENTORS.md
+Allow: /CATALOG.md
+Allow: /PRICING_AND_BATCHES.md
 
 # Live Production Sitemap on guidemyprep.com
 Sitemap: https://guidemyprep.com/sitemap.xml

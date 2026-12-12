@@ -34,7 +34,9 @@ To eliminate architectural sprawl, fragmented logins, and duplicate codebases, t
 - **Access Level:** Public / Anonymous. No authentication required.
 - **Key Modules:**
   - **Dynamic Hero Section:** Video & banner carousel with institutional value proposition.
-  - **Course & Micro-Batch Explorer (`/courses`):** Filtering by Board (ICSE, CBSE, WBBSE), class (Class 8–12), stream (Science, Commerce), and batch timings.
+  - **Course & Micro-Batch Explorer (`/courses`, `/courses/junior-foundation`, `/courses/senior-chemistry`):** Filtering by Board (ICSE, CBSE, WBBSE, ISC, WBCHSE) and class (Classes 8–10 all core subjects + Classes 11–12 ONLY Chemistry by The Legendary Sarat Bhandary Sir).
+  - **Faculty & Local Entity Hubs (`/mentors`, `/sarat-sir`, `/nitesh-jha`, `/coaching-in`):** Dedicated mentor schedules, Behala Chowrasta & National Gems proximity hubs, and Homepage **Meet The Team** interactive showcase.
+  - **Announcements, Notices & Global Lightbox (`/announcements`):** Exam booster flyers, multi-portal notification bell (`PublicNotificationsBell`), dynamic popup modals, and pan/zoom image lightbox (`GlobalImageLightbox`).
   - **Admissions Lead Capture:** Instant inquiry submission syncing directly into the Admissions CRM.
   - **Results & Toppers Showcase (`/results`):** Verified Board high achievers with roll numbers, percentiles, and testimonials.
   - **Timetable Matrix & Slot Matcher:** Prospective students search compatible batch timings against their school hours.
@@ -44,12 +46,12 @@ To eliminate architectural sprawl, fragmented logins, and duplicate codebases, t
 - **Access Level:** Authenticated Master Admin & Counselor/Staff roles (`admin`, `counselor`, `center_manager`).
 - **Key Modules:**
   - **Admissions CRM Pipeline:** 9-stage visual Kanban board with drag-and-drop, follow-up calendar, and 1-Click Lead-to-Student conversion.
-  - **Timetable Conflict Matrix & CSP Solver:** Automated Constraint Satisfaction timetable generation for Classrooms 1–3, room double-booking prevention, and faculty emergency substitution.
+  - **Timetable Conflict Matrix & CSP Solver:** Automated Constraint Satisfaction timetable generation across Room 1 (Main Smart Classroom, expandable by Admin), room double-booking prevention, and faculty emergency substitution.
   - **Student 360° Management:** Comprehensive longitudinal student dossier, Early Warning System (EWS) for at-risk alerts ($R_i \ge 0.35$), document verification, and parent linkage.
   - **Fee Ledger & Vouchers:** Defaulter tracking, payment registration, and branded receipt printing (`RCP-YYYY-XXXX`).
   - **Faculty HR & Payroll Timesheets:** Teaching workload verification, log approval, and monthly burn rate calculation.
   - **Enterprise Audit Trail:** Immutable log of all administrative updates, deletions, overrides, and role mutations.
-  - **Content Management System (CMS):** Real-time text, banner, floating widget, and social link editing.
+  - **Content Management System (CMS) & Popup Modals Studio:** Real-time section text (`team_section`, `routine_section`), mobile/desktop hero banners (`mobileImageSrc`, `showTextOverlay`), 1-click announcement-to-modal (`PopupModalsCmsEditor`), floating widget, and social link editing.
 
 ### Surface 3: Faculty Academic Console (`/faculty` or `/teacher`)
 - **Access Level:** Authenticated Instructors (`faculty`, `teacher`).

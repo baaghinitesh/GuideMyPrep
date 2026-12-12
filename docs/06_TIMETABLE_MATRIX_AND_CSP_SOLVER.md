@@ -4,18 +4,19 @@
 
 ## 1. Academic Scheduling Matrix
 
-The academic operations of Guide My Prep currently schedule all weekday and weekend Classes 8, 9 & 10 (ICSE, CBSE, WBBSE) cohorts across our active **Room 1 (Main Smart Classroom, Behala Chowrasta)** without overlaps, while supporting Admin-expandable classrooms and Class 11/12 tracks:
+The academic operations of Guide My Prep currently schedule all weekday and weekend Classes 8, 9 & 10 (ICSE, CBSE, WBBSE) cohorts plus **Classes 11 & 12 Senior Secondary ONLY Chemistry** taught by **The Legendary Sarat Bhandary Sir** (ISC, CBSE, WBCHSE) across our active **Room 1 (Main Smart Classroom, Behala Chowrasta)** without overlaps, while supporting Admin-expandable classrooms:
 
 ```text
 Monday–Friday Shifts (Room 1 · Behala Chowrasta):
   7:00–9:00 AM     WBBSE Cl 10 Math (Mon) | Cl 9 Math (Tue) | Cl 8 Math (Wed) | Cl 8 Phy Sci (Thu) | Cl 9 Phy Sci (Fri)
-  5:00–6:30 PM     ICSE+CBSE Cl 9 Chem (Mon) | Cl 9 Math (Tue) | Cl 8 Chem (Wed) | Reserve Sarat Sir (Thu) | Cl 10 Chem (Fri)
-  6:30–8:00 PM     ICSE+CBSE Cl 9 Bio (Mon)  | Cl 9 Phy (Tue)  | Cl 8 Bio (Wed)  | Reserve Sarat Sir (Thu) | Cl 10 Bio (Fri)
-  8:00–10:00 PM    ICSE+CBSE Cl 10 Comp (Mon)| Cl 9 Comp (Tue) | Cl 8 Comp (Wed) | Reserve Sarat Sir (Thu) | WBBSE Cl 10 Phy Sci (Fri)
+  5:00–6:30 PM     ICSE+CBSE Cl 9 Chem (Mon) | Cl 9 Math (Tue) | Cl 8 Chem (Wed) | Cl 11 Chem — The Legendary Sarat Bhandary Sir (Thu) | Cl 10 Chem (Fri)
+  6:30–8:00 PM     ICSE+CBSE Cl 9 Bio (Mon)  | Cl 9 Phy (Tue)  | Cl 8 Bio (Wed)  | Cl 12 Chem — The Legendary Sarat Bhandary Sir (Thu) | Cl 10 Bio (Fri)
+  8:00–10:00 PM    ICSE+CBSE Cl 10 Comp (Mon)| Cl 9 Comp (Tue) | Cl 8 Comp (Wed) | Cl 11 & 12 Chem — The Legendary Sarat Bhandary Sir (Thu) | WBBSE Cl 10 Phy Sci (Fri)
 
 Saturday & Sunday Shifts (Room 1 · Behala Chowrasta):
-  Morning–Afternoon: Test & Extra Class blocks, Reserve (Sarat Sir), Abriti Class
-  Late Afternoon–Eve: Cl 10 ICSE+CBSE Phy/Math, Cl 10 WBBSE Bio, Cl 9/8 WBBSE Bio, Cl 8 ICSE+CBSE Math/Phy
+  Sat Morning (6:30 AM–1:30 PM): Cl 12 Chem (6:30–8 AM) | Cl 11 Chem (8–11 AM) | Cl 12 Chem (11 AM–12 PM) | Cl 11 & 12 Chem (12–1:30 PM) — The Legendary Sarat Bhandary Sir
+  Sun Morning (8:00–11:00 AM):   Test & Extra Class blocks + Reserve (Abriti Class) [Internal]
+  Sat/Sun Afternoon–Eve:         Cl 10 ICSE+CBSE Phy/Math, Cl 10 WBBSE Bio, Cl 9/8 WBBSE Bio, Cl 8 ICSE+CBSE Math/Phy
 ```
 
 ---

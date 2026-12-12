@@ -63,13 +63,13 @@ mobile-cli/
 │   │   ├── Admin/
 │   │   │   ├── AdminHomeScreen.tsx (Executive pulse, KPI cards, revenue metrics)
 │   │   │   ├── AdminCRMLeadScreen.tsx (Kanban admissions lead capture & convert)
-│   │   │   ├── AdminBatchesScreen.tsx (15-student micro-batch capacity limiter)
+│   │   │   ├── AdminBatchesScreen.tsx (Admin-configurable micro-batch capacity, default 25 seats)
 │   │   │   └── AdminDirectoryScreen.tsx (Searchable student & faculty registry)
 │   │   └── Common/
 │   │       ├── ProfileScreen.tsx (Role switcher, user details, institutional links, sign out)
 │   │       ├── NotificationsScreen.tsx (Academic announcements & circulars)
 │   │       ├── AboutUsScreen.tsx (Guide My Prep history, vision & 4 pillars)
-│   │       ├── ContactUsScreen.tsx (Behala Chowrasta & Joka campus phone & email)
+│   │       ├── ContactUsScreen.tsx (Behala Chowrasta campus near National Gems School phone & email)
 │   │       ├── TermsConditionsScreen.tsx (Academic code of conduct)
 │   │       └── HelpScreen.tsx (Parent & student FAQ desk)
 │   ├── services/

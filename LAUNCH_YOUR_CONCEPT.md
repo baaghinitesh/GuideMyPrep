@@ -71,7 +71,7 @@ Beyond **Guide My Prep** and **PrepGuide Lite**, Launch Your Concept builds and 
 
 | Product / Platform | Category | Highlights | Link |
 |---|---|---|---|
-| **Guide My Prep** | Flagship EdTech & Coaching LMS | 4-portal coaching platform (Public, Student/Parent, Faculty, Admin CRM), 550+ Formula Vault, 62 STEM Calculators, OMR scanner, React Native CLI mobile app, Cloudflare D1/R2 + Neon Postgres. | [guidemyprep.com](https://guidemyprep.com) |
+| **Guide My Prep** | Flagship EdTech & Coaching LMS | 4-portal coaching platform (Public, Student/Parent, Faculty, Admin CRM), Classes 8–10 + Cl 11–12 Chemistry (Sarat Bhandary Sir), 529+ Formula Vault, STEM Calculators, OMR scanner, React Native CLI mobile app, Cloudflare D1/R2 + Neon Postgres. | [guidemyprep.com](https://guidemyprep.com) |
 | **PrepGuide Lite** | Free Offline-First Exam PWA | Free public test creator & study portal for Classes 1–12 & 28+ competitive exams powered by `EduTest-data` + Cloudflare Pages CDN. | [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) |
 | **Nexora (Mobile & Desktop)** | Google Play & Microsoft Store | Low-latency wireless remote PC mouse, keyboard, trackpad, and high-speed Wi-Fi file transfer suite. | [Google Play](https://play.google.com/store/apps/details?id=com.nexoracli&hl=en_IN) |
 | **Career Chowk** | Freelancer Marketplace & Job Board | Escrow-backed talent marketplace connecting startups and global businesses with vetted engineers and designers. | [launchyourconcept.com/careerchowk](https://www.launchyourconcept.com/careerchowk) |

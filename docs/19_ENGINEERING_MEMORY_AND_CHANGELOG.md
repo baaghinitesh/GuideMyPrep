@@ -70,7 +70,7 @@
 - Added touch-scrolling containers to slot matrices, CSP modals, and psychometric labs.
 
 ### Phase 11: Security Audit, Git Cleanliness & Documentation Restructuring
-- Reinforced [`.gitignore`](https://guidemyprep.com) to strictly omit `graphify-out/`, `.graphify*/`, `.agents/`, `.cursor/`, `.gemini/`, `.gitattributes`, and `GEMINI.md`.
+- Reinforced `.gitignore` to strictly omit internal tooling, local caches, and private configuration files.
 - Verified password security (`password: { select: false }`, `bcrypt.hash(password, 12)`), Master Admin immunity, and JWT invalidation on password change.
 - Reorganized documentation into a sequentially numbered taxonomy (`00_` to `26_`).
 
@@ -278,7 +278,7 @@
   - `FormulaBankStudioModal.tsx`: Formula revision cheat-sheet creator with similarity detection against existing database entries.
   - `ChapterSyllabusStudioModal.tsx`: Chapter syllabus authoring with interactive learning blocks attached to `AcademicTaxonomy`.
 - **Sidebar Image Aspect Ratio Warning Fix:**
-  - Set true natural dimensions `width={1007}` and `height={473}` for `/guide-my-prep-logo.png` across [FacultySidebar.tsx](https://guidemyprep.com), [AdminSidebar.tsx](https://guidemyprep.com), and [StudentSidebar.tsx](https://guidemyprep.com).
+  - Set true natural dimensions `width={1007}` and `height={473}` for `/guide-my-prep-logo.png` across `FacultySidebar.tsx`, `AdminSidebar.tsx`, and `StudentSidebar.tsx`.
   - Updated `PortalSidebarSharedStyles.tsx` to set `width: auto !important; height: auto !important; max-height: 44px !important; object-fit: contain !important;`, permanently silencing Next.js aspect ratio warnings.
 - **React Key Uniqueness (`NEET`):**
   - Eliminated duplicate `["NEET", "NEET"]` tags in `chemistryCompendiumData.ts` and `AcademicMathKeyboard.tsx`, setting composite keys `key={`${formula.id || formula.slug}-${tag}-${idx}`}`.
@@ -290,5 +290,39 @@
 - **Programmatic Local SEO (`next-client/lib/kolkataLocalities.ts`, `/coaching-in/[locality]`):** Indexed 177 PIN codes within a 25km radius of Behala (`700034`) across Zones 1–4 with SSG/SSR pages, live `/batches` data, and structured JSON-LD.
 - **GEO & Multi-Shard Sitemaps (`llms.txt`, `llms-full.txt`, `robots.ts`, `sitemapGenerator.ts`):** Added LLM specification endpoints, AI crawler permissions, and Shard 8 (`local-coaching`) sitemap generation.
 - **Dedicated Pages, Footer Studio Attribution & `/api/og` (`app/development-company/page.tsx`, `app/prepguide/page.tsx`, `app/api/og/route.tsx`, `Footer.tsx`, `docsDataStudio.ts`):** Integrated transparent studio & product logos (`launch-your-concept-logo-original-backup.png`, `PrepGuide-detailedlogo-croped.png`), high-contrast footer badge, and `sharp`-sized Node.js OG image cards across all public routes.
+
+---
+
+### Phase 29: Classes 11 & 12 Senior Secondary Chemistry Launch — "The Legendary Sarat Bhandary Sir" (December 2026)
+- **Academic Policy & Offer Separation:** Expanded the platform beyond Classes 8–10 to launch **Classes 11 & 12 (ISC, CBSE & WBCHSE)** exclusively for **Chemistry ONLY**, mentored by **The Legendary Sarat Bhandary Sir** (`GuideMyPrep-FACULTY-004`, `sarat.bhandary@guidemyprep.edu.in`) at a strict **fixed tuition of ₹1,000 / student / month (NO combo discount, NO early-bird discount, NO scholarship waiver)**. Classes 8–10 retain their multi-subject tracks & 20%/40% combo/early-bird offers.
+- **Weekly Timetable Integration (`weeklyScheduleController.js`):** Converted the 7 Thursday Evening (`5:00–10:00 PM`) and Saturday Morning (`6:30 AM–1:30 PM`) reserve slots into live public Senior Chemistry batches (`Class 11`, `Class 12`, and joint `Class 11 & 12` clinics).
+- **Brochure Posters & App Router Hubs (`next-client/public/services/`, `/isc`, `/wbchse`, `/cbse/class-11..12`, `/courses/senior-chemistry`):** Generated 8 senior Chemistry brochure posters (`1200×1500 px` JPGs) and launched full dynamic route hubs, admissions calculator guards, pricing studio cards, sitemap entries, `llms.txt`/`llms-full.txt`, and Admin/DB taxonomy synchronization. *(Print assets inside `banners/` intentionally untouched for future physical press iteration.)*
+
+---
+
+### Phase 30: Dynamic Exam Booster Notices, Popup Modals Studio & Global Lightbox (December 2026)
+- **Dynamic Test Announcements & Multi-Portal Notifications:** Built `/announcements`, `/announcements/[slug]`, `/announcements/[slug]/[boardClass]`, `/announcements/category/[category]`, Sitemap Shard 9 (`announcements`), and `PublicNotificationsBell.tsx` across Public Navbar, Student Portal, and Faculty Console.
+- **Admin Popup Modals Studio (`PopupModalsCmsEditor.tsx` & `DynamicAnnouncementPopupModal.tsx`):** Replaced legacy static welcome modal default with configurable multi-slide announcement popups and 1-click `"To Modal"` conversion from any announcement card.
+- **Hydration & Global Lightbox (`GlobalImageLightbox.tsx`):** Resolved Next.js 16 `<Suspense>` hydration mismatch in `AppShell.tsx` and added `1×–4×` pan/zoom image lightbox across non-link content images, flyers, and modal previews.
+
+---
+
+### Phase 31: Print Suite Overhaul & A4/A5 Flyers with Sarat Sir Chemistry Strip (December 2026)
+- **Editorial A4 Posters & Sunpacks (`banners/poster/`, `banners/sunpack/`):** Redesigned 8 editorial A4 posters, 1-color vector line-art logos, 1-color/multi-color square UV Sunpacks, and 12 diamond/kite Sunpack print layouts.
+- **A4 & A5 Flyers (`banners/flyer/A4/`, `banners/flyer/A5/`):** Upgraded front admissions flyers and back Classes 8–12 formula reference sheet, adding the Classes 11 & 12 Chemistry strip by **The Legendary Sarat Bhandary Sir**.
+
+---
+
+### Phase 32: Faculty Studio Cutouts, Meet The Team Showcase & Live Class 11–12 DB Sync (December 2026)
+- **Transparent RMBG-1.4 Faculty Cutouts & Dedicated `/mentors` Showcase:** Added `prof-sarat-bhandary-cutout.png`, `prof-nitesh-jha-cutout.png`, `prof-isika-sukul-cutout.png`, `/mentors`, `/mentors/[slug]`, `CourseTrackHeroShowcase.tsx` (`/courses/junior-foundation` & `/courses/senior-chemistry`), responsive desktop/mobile carousel banners (`banner_hero_sarat_chemistry_desktop/mobile.jpg`, `banner_hero_team_faculty_desktop/mobile.jpg`), and Homepage **MEET THE TEAM** 2-column showcase (`HomeFacultyBanner.tsx`, `team_section` CMS).
+- **Idempotent DB Sync (`syncCoreAcademicRecords.js`):** Auto-activates `ISC`, `WBCHSE`, `Class 11`, `Class 12`, provisions `GuideMyPrep-FACULTY-004` (**The Legendary Sarat Bhandary Sir**), and seeds Senior Chemistry batches & Exam Booster announcement safely once.
+
+---
+
+### Phase 33: Hyper-Local Faculty Entity SEO (`/sarat-sir`, `/nitesh-jha`), Agentic Facts, Safe Math Evaluator & Dedicated Faculty OG Cards (December 2026)
+- **Hyper-Local Faculty SEO & GEO (`facultyLocalSeo.ts`, `agent-facts.json`, `llms.txt`, `llms-full.txt`, `robots.ts`):** Launched `/sarat-sir`, `/sarat-sir/[slug]`, `/nitesh-jha`, `/nitesh-jha/[slug]`, structured JSON agent facts endpoint (`/agent-facts.json`), AI bot crawler permissions, and `Person`/`LocalBusiness` Schema.org graphs.
+- **Safe Recursive-Descent Math Evaluator (`safeMathEvaluator.ts`):** Replaced dynamic expression evaluation in calculators with a zero-`eval()` recursive-descent parser and updated `UnitConverterStudio.tsx` & `InteractiveScientificKeypad.tsx`.
+- **Dedicated Faculty & Team OG Cards (`public/og/sarat-sir.jpg`, `mentors.jpg`, `nitesh-jha.jpg`, `home.jpg` & `/api/og`):** Added Meet The Team screenshots (`gmp-meet-the-team.png`, `gmp-leadership-faculty-banner.jpg`), custom 1200×630 OG preview cards for Sarat Bhandary Sir, Prof. Nitesh Jha, and Mentors, and synchronized both `Guide-My-Prep` and `Guide-My-prep-gh-release` documentation & public SEO repositories.
+
 
 

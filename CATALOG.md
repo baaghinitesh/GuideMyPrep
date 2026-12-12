@@ -17,8 +17,12 @@
 | **Class 8 WBBSE Foundation** | WBBSE (Ganit Prakash & Paribesh o Bigyan) | Mathematics, Physical Science, Life Science | ₹600 / sub (+₹50 notes) | **₹1,440 / mo** | [guidemyprep.com/courses/wbbse/class-8](https://guidemyprep.com/courses/wbbse/class-8) | [Apply](https://guidemyprep.com/admissions?board=WBBSE&grade=8&plan=combo) |
 | **Class 9 WBBSE Foundation** | WBBSE (Parshad + Madhyamik Foundation) | Mathematics, Physical Science, Life Science | ₹700 / sub (+₹50 notes) | **₹1,680 / mo** | [guidemyprep.com/courses/wbbse/class-9](https://guidemyprep.com/courses/wbbse/class-9) | [Apply](https://guidemyprep.com/admissions?board=WBBSE&grade=9&plan=combo) |
 | **Class 10 WBBSE Madhyamik** | WBBSE (Parshad + 10-Yr ABTA/PYQ Drills) | Mathematics, Physical Science, Life Science | ₹700 / sub (+₹50 notes) | **₹1,680 / mo** | [guidemyprep.com/courses/wbbse/class-10](https://guidemyprep.com/courses/wbbse/class-10) | [Apply](https://guidemyprep.com/admissions?board=WBBSE&grade=10&plan=combo) |
+| **Class 11 ISC Chemistry (Sarat Sir)** | ISC (Physical, Organic & Inorganic) | **Chemistry ONLY** | **₹1,000 / student / mo** *(Fixed · No Offers)* | — | [guidemyprep.com/isc/class-11](https://guidemyprep.com/isc/class-11) | [Apply](https://guidemyprep.com/admissions?board=ISC&grade=11) |
+| **Class 12 ISC Chemistry (Sarat Sir)** | ISC (Electrochemistry, GOC & Numericals) | **Chemistry ONLY** | **₹1,000 / student / mo** *(Fixed · No Offers)* | — | [guidemyprep.com/isc/class-12](https://guidemyprep.com/isc/class-12) | [Apply](https://guidemyprep.com/admissions?board=ISC&grade=12) |
+| **Class 11–12 CBSE Chemistry (Sarat Sir)** | CBSE NCERT + PYQs | **Chemistry ONLY** | **₹1,000 / student / mo** *(Fixed · No Offers)* | — | [guidemyprep.com/cbse/class-12](https://guidemyprep.com/cbse/class-12) | [Apply](https://guidemyprep.com/admissions?board=CBSE&grade=12) |
+| **Class 11–12 WBCHSE (HS) Chemistry (Sarat Sir)** | WBCHSE (HS) | **Chemistry ONLY** | **₹1,000 / student / mo** *(Fixed · No Offers)* | — | [guidemyprep.com/wbchse/class-12](https://guidemyprep.com/wbchse/class-12) | [Apply](https://guidemyprep.com/admissions?board=WBCHSE&grade=12) |
 
-> **Expandable Academic Taxonomy:** Senior Secondary (Classes 11–12 ISC / CBSE / WBCHSE), Junior Foundation (Classes 6–7), and Competitive Tracks (JEE, NEET, WBJEE) are pre-built into the Admin Taxonomy Console (`/admin/taxonomy`) for zero-code activation.
+> **Expandable Academic Taxonomy:** Junior Foundation (Classes 6–7), additional Senior Secondary subjects, and Competitive Tracks (JEE, NEET, WBJEE) are pre-built into the Admin Taxonomy Console (`/admin/taxonomy`) for zero-code activation.
 
 ---
 
@@ -38,9 +42,15 @@
 | **Academic Learning Vault** | [guidemyprep.com/learn](https://guidemyprep.com/learn) | Study materials, solved PYQs, DPPs, and chapter notes |
 | **Behala Chowrasta Campus** | [guidemyprep.com/campus](https://guidemyprep.com/campus) | Single offline campus at Behala Chowrasta with AC Smart Classroom Room 1 near National Gems School |
 | **Kolkata 25km Coaching Directory** | [guidemyprep.com/coaching-in](https://guidemyprep.com/coaching-in) | 80+ locality hubs & 177 serviceable PIN codes across South/North Kolkata, Howrah & Hooghly |
+| **The Legendary Sarat Bhandary Sir Hub** | [guidemyprep.com/sarat-sir](https://guidemyprep.com/sarat-sir) | Classes 11 & 12 ONLY Chemistry (ISC, CBSE & WBCHSE · ₹1,000/mo fixed · Behala, Chowrasta & Beside National Gems School hubs) |
+| **Prof. Nitesh Jha (CEO) Hub** | [guidemyprep.com/nitesh-jha](https://guidemyprep.com/nitesh-jha) | CEO & Founder of Guide My Prep & Launch Your Concept — Classes 8–10 Maths, Physics & Computer local Behala hubs |
+| **Mentors & Leadership Directory** | [guidemyprep.com/mentors](https://guidemyprep.com/mentors) | Full profiles & schedules for Sarat Bhandary Sir, Prof. Nitesh Jha, Prof. Isika Sukul & Prof. Kritika Rajbhar |
+| **Classes 11–12 Senior Chemistry Track** | [guidemyprep.com/courses/senior-chemistry](https://guidemyprep.com/courses/senior-chemistry) | Dedicated ISC, CBSE & WBCHSE Class 11 & 12 Chemistry syllabus, Thursday/Saturday timings & fixed ₹1,000/mo fee |
+| **Classes 8–10 Junior Foundation** | [guidemyprep.com/courses/junior-foundation](https://guidemyprep.com/courses/junior-foundation) | ICSE, CBSE & WBBSE Classes 8–10 all core subjects track with 20% Combo & 40% Early-Bird offers |
+| **Announcements & Exam Booster Drives** | [guidemyprep.com/announcements](https://guidemyprep.com/announcements) | Live diagnostic schedules, exam booster circulars & board×class notice hubs |
 | **PrepGuide Free Test & Notes Hub** | [guidemyprep.com/prepguide](https://guidemyprep.com/prepguide) | Free platform with 3,000+ live tests added daily, custom test creator & study notes |
 | **Development Company Profile** | [guidemyprep.com/development-company](https://guidemyprep.com/development-company) | Launch Your Concept studio profile (`UDYAM-WB-18-0198064`) |
-| **AI & Search Discovery Feeds** | [sitemap.xml](https://guidemyprep.com/sitemap.xml) · [llms.txt](https://guidemyprep.com/llms.txt) · [llms-full.txt](https://guidemyprep.com/llms-full.txt) | Programmatic XML sitemaps and LLM knowledge feeds |
+| **AI & Search Discovery Feeds** | [sitemap.xml](https://guidemyprep.com/sitemap.xml) · [llms.txt](https://guidemyprep.com/llms.txt) · [llms-full.txt](https://guidemyprep.com/llms-full.txt) · [agent-facts.json](https://guidemyprep.com/agent-facts.json) | 10-shard XML sitemaps, LLM markdown feeds & structured agentic JSON graph |
 
 ---
 
