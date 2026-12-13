@@ -130,8 +130,8 @@
 
 ## 2. Affordable Pricing, Scholarships & Cl 11–12 Chemistry
 
-> **Zero Compulsory Annual Lock-In · Zero Registration Fee · Transparent Month-to-Month Billing**  
-> Full pricing tables & complete Mon–Sun weekly schedules: **[PRICING_AND_BATCHES.md](./PRICING_AND_BATCHES.md)**
+> **Monthly Pay-As-You-Go Flexibility · Minimal One-Time Seat Booking Fee · ₹0 Fee for Free Diagnostic Tests**  
+> Full pricing tables, **40% Assured AI + Computer Discount** & complete Mon–Sun weekly schedules: **[PRICING_AND_BATCHES.md](./PRICING_AND_BATCHES.md)** · **[guidemyprep.com/computer-ai](https://guidemyprep.com/computer-ai)**
 
 <table>
   <tr>

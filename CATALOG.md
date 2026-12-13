@@ -21,6 +21,7 @@
 | **Class 12 ISC Chemistry (Sarat Sir)** | ISC (Electrochemistry, GOC & Numericals) | **Chemistry ONLY** | **₹1,000 / student / mo** *(Fixed · No Offers)* | — | [guidemyprep.com/isc/class-12](https://guidemyprep.com/isc/class-12) | [Apply](https://guidemyprep.com/admissions?board=ISC&grade=12) |
 | **Class 11–12 CBSE Chemistry (Sarat Sir)** | CBSE NCERT + PYQs | **Chemistry ONLY** | **₹1,000 / student / mo** *(Fixed · No Offers)* | — | [guidemyprep.com/cbse/class-12](https://guidemyprep.com/cbse/class-12) | [Apply](https://guidemyprep.com/admissions?board=CBSE&grade=12) |
 | **Class 11–12 WBCHSE (HS) Chemistry (Sarat Sir)** | WBCHSE (HS) | **Chemistry ONLY** | **₹1,000 / student / mo** *(Fixed · No Offers)* | — | [guidemyprep.com/wbchse/class-12](https://guidemyprep.com/wbchse/class-12) | [Apply](https://guidemyprep.com/admissions?board=WBCHSE&grade=12) |
+| **Computer & AI (Cl 8–10 & 11–12)** | ICSE · ISC · CBSE | **Computer, AI, or Both** *(40% assured discount on Both)* | ₹600–₹1,000 / sub / mo | **₹720–₹1,200 / mo** *(Both AI+Comp)* | [guidemyprep.com/computer-ai](https://guidemyprep.com/computer-ai) | [Apply](https://guidemyprep.com/admissions?board=CBSE&grade=10&subject=Computer) |
 
 > **Expandable Academic Taxonomy:** Junior Foundation (Classes 6–7), additional Senior Secondary subjects, and Competitive Tracks (JEE, NEET, WBJEE) are pre-built into the Admin Taxonomy Console (`/admin/taxonomy`) for zero-code activation.
 
@@ -33,6 +34,7 @@
 | **Home & Institutional Showcase** | [guidemyprep.com](https://guidemyprep.com/) | Behala Chowrasta campus overview, live offers, orbital Q&A, timetable, campus tour, and study ecosystem |
 | **Admissions & Fee Estimator** | [guidemyprep.com/admissions](https://guidemyprep.com/admissions) | Interactive fee calculator, 40% Early-Bird / 20% Combo offers, and live batch seat selection |
 | **Courses & Micro-Batches** | [guidemyprep.com/courses](https://guidemyprep.com/courses) | Board-segregated ICSE, CBSE & WBBSE syllabi, batch capacities (25 seats default, Admin-configurable), and pricing breakdown |
+| **Computer & AI Coaching** | [guidemyprep.com/computer-ai](https://guidemyprep.com/computer-ai) | Classes 8–10 (ICSE Mon 4–5:30 PM, CBSE Wed 4–5:30 PM) & Classes 11–12 (ISC & CBSE Sun 9–11 PM) · 40% assured discount for both AI & Computer |
 | **Weekly Timetable & Slot Matcher** | [guidemyprep.com/timetable](https://guidemyprep.com/timetable) | School-synchronized Mon–Sun routine across Morning, Evening, and Weekend shifts |
 | **Live Batches Directory** | [guidemyprep.com/batches](https://guidemyprep.com/batches) | Real-time seat availability in Room 1 (Main Smart Classroom, expandable by Admin) |
 | **Free 1-Day Demo & Diagnostic** | [guidemyprep.com/trial](https://guidemyprep.com/trial) | Book a ₹0 30-minute diagnostic scholarship test (up to 40% tuition waiver) + 1-day demo class |

@@ -103,13 +103,16 @@
     "juniorFoundation": {
       "grades": ["Class 8", "Class 9", "Class 10"],
       "boards": ["ICSE", "CBSE", "WBBSE"],
-      "subjects": ["Mathematics", "Physics", "Chemistry", "Biology", "Computer", "Physical Science", "Life Science"],
-      "startingFeeInr": 500,
+      "subjects": ["Mathematics", "Physics", "Chemistry", "Biology", "Computer & AI", "Physical Science", "Life Science"],
+      "startingFeeInr": 600,
       "offers": [
-        "2027-28 Early Bird: Flat 40% OFF Tuition",
-        "2026-27 Current Session: Up to 40% OFF Diagnostic Merit Waiver (First 15 students)",
-        "Whole Subject Combo: Flat 20% OFF + FREE Printed & Digital Notes"
+        "2027-28 Pre-Registration Early Bird: Up to 40% OFF Tuition",
+        "2026-27 Current Session: Up to 40% OFF Diagnostic Merit Waiver (₹0 test registration fee)",
+        "Whole Subject Combo: Flat 20% OFF + FREE Printed & Digital Notes",
+        "Computer & AI Both Together: 40% Assured Discount (Cl 8–10 & Cl 11–12)"
       ],
+      "seatBookingPolicy": "Monthly pay-as-you-go flexibility with a minimal one-time seat booking fee for admissions; ₹0 registration fee for Free Diagnostic Tests.",
+      "computerAiUrl": "https://guidemyprep.com/computer-ai",
       "url": "https://guidemyprep.com/courses/junior-foundation"
     },
     "seniorChemistry": {

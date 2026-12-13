@@ -56,12 +56,13 @@
 
 - **Official Profile & Hubs:** [guidemyprep.com/nitesh-jha](https://guidemyprep.com/nitesh-jha) · [Mentor Dossier](https://guidemyprep.com/mentors/prof-nitesh-jha) · [Launch Your Concept Studio](https://guidemyprep.com/development-company)
 - **Credentials:** Computer Science Engineer (`@baaghinitesh`) · CEO & Founder of Guide My Prep · Founder, CEO & Principal Architect of **Launch Your Concept** (`UDYAM-WB-18-0198064`)
-- **Teaching Focus (Classes 8–10):** **Mathematics, Physics & Computer Science** across **ICSE** (Selina, ML Aggarwal, BlueJ Java), **CBSE** (NCERT, Exemplar, Python), and **WBBSE** (Madhyamik Ganit Prakash & Physical Science)
+- **Teaching Focus (Classes 8–10 & 11–12 Computer/AI):** **Mathematics, Physics & Computer & AI** across **ICSE** (Selina, ML Aggarwal, BlueJ Java), **CBSE** (NCERT, Python, AI & Coding), and **ISC Class 11–12 Computer & AI**
 - **Weekly Classroom Schedule:**
-  - **Mon–Wed (`7:00 – 9:00 AM`):** WBBSE Mathematics (Cl 10 Mon, Cl 9 Tue, Cl 8 Wed)
-  - **Tuesday (`5:00 – 8:00 PM`):** ICSE + CBSE Class 9 Mathematics & Physics
-  - **Saturday (`4:30 – 7:30 PM`):** ICSE + CBSE Class 10 Physics, Mathematics & Computer
-  - **Sunday (`6:00 – 9:00 PM`):** ICSE + CBSE Class 8 Mathematics, Physics & Computer
+  - **Monday (`4:00 – 5:30 PM`):** ICSE Classes 8–10 Computer & AI
+  - **Tuesday (`5:00 – 8:00 PM`):** ICSE Class 9 Mathematics & Physics
+  - **Wednesday (`4:00 – 5:30 PM` & `8:30 – 10:00 PM`):** CBSE Classes 8–10 Computer & AI · ICSE Class 10 Physics
+  - **Saturday (`6:00 – 7:30 PM`):** ICSE Class 10 Mathematics
+  - **Sunday (`6:00 – 9:00 PM` & `9:00 – 11:00 PM`):** ICSE Class 8 Mathematics & Physics · Classes 11–12 ISC & CBSE Computer & AI
 
 ---
 
@@ -69,8 +70,8 @@
 
 | Faculty Member | Role | Subjects & Boards | Schedule & Direct Link |
 |---|---|---|---|
-| **Prof. Isika Sukul** | Co-Founder, Guide My Prep · Co-Founder & CCMO, Launch Your Concept | **Biology** (ICSE & CBSE Cl 8–10), **Life Science** (WBBSE Cl 8–10) & **Physical Science** (WBBSE Cl 8–9) | Thu/Fri 7–9 AM · Mon/Wed/Fri 6:30–8 PM · Sat 7:30–9 PM · Sun 3–6 PM · [Profile](https://guidemyprep.com/mentors/prof-isika-sukul) |
-| **Prof. Kritika Rajbhar** | Senior Faculty — Chemistry & Physical Science | **Chemistry** (ICSE & CBSE Cl 8–10) & **Physical Science** (WBBSE Class 10 Madhyamik) | Mon 5–6:30 PM (Cl 9) · Wed 5–6:30 PM (Cl 8) · Fri 5–6:30 PM (Cl 10) · Fri 8–10 PM (WBBSE Cl 10) · [Profile](https://guidemyprep.com/mentors/prof-kritika-rajbhar) |
+| **Prof. Isika Sukul** | Co-Founder, Guide My Prep · Co-Founder & CCMO, Launch Your Concept | **Biology** (ICSE Cl 8–10) | Mon 7–8:30 PM (Cl 9) · Wed 7–8:30 PM (Cl 8) · Fri 7–8:30 PM (Cl 10) · [Profile](https://guidemyprep.com/mentors/prof-isika-sukul) |
+| **Prof. Kritika Rajbhar** | Senior Faculty — Chemistry & Physical Science | **Chemistry** (ICSE Cl 8–10) | Mon 5:30–7 PM (Cl 9) · Wed 5:30–7 PM (Cl 8) · Fri 5:30–7 PM (Cl 10) · [Profile](https://guidemyprep.com/mentors/prof-kritika-rajbhar) |
 
 ---
 

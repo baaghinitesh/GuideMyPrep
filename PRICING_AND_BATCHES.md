@@ -22,7 +22,7 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 
 - **Structured Micro-Batch Cap:** Classrooms default to **25 seats** (Admin-configurable per room or batch) — guaranteeing individual attention without mega-batch crowding.
 - **Board-Segregated Batches:** ICSE, CBSE, and WBBSE students are taught separately to match exact board textbooks (*CISCE Selina Concise & ML Aggarwal*, *NCERT + Exemplar*, *WBBSE Ganit Prakash & Paribesh o Bigyan*).
-- **Month-to-Month Billing:** Zero annual lock-in, zero registration fee, and zero hidden OMR testing fees.
+- **Month-to-Month Billing:** Monthly pay-as-you-go flexibility, minimal one-time seat booking fee for admissions, and zero registration fee for Free Diagnostic Tests.
 - **Live In-Class Doubt Resolution:** Doubts are cleared inside every lecture so students leave with **zero homework backlog**.
 - **Free Digital Ecosystem Included:** Every enrolled student receives full access to the Student & Parent Portal (`/portal`), 550+ Formula Vault (`/learn/formulas`), 62 STEM Calculators (`/calculators`), and PrepGuide Lite mock test analytics.
 
@@ -34,12 +34,12 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 
 | Board & Class | Subjects Covered | Individual Tuition | Printed Notes & Tests | Individual Total | **Whole Combo (20% Off + FREE Notes)** | **Annual Savings vs Individual** | **Early-Bird 2027–28 (40% Off)** |
 |---|---|---:|---:|---:|---:|---:|---:|
-| **ICSE Class 8** | Physics, Chemistry, Math, Biology, Computer (5) | ₹600 / sub | +₹50 / sub | ₹3,250 / mo | **₹2,400 / mo** *(Notes FREE)* | **Save ₹10,200 / yr** | **₹1,440 / mo** *(eff.)* |
-| **ICSE Class 9** | Physics, Chemistry, Math, Biology, Computer (5) | ₹700 / sub | +₹50 / sub | ₹3,750 / mo | **₹2,800 / mo** *(Notes FREE)* | **Save ₹11,400 / yr** | **₹1,680 / mo** *(eff.)* |
-| **ICSE Class 10** | Physics, Chemistry, Math, Biology, Computer (5) | ₹700 / sub | +₹50 / sub | ₹3,750 / mo | **₹2,800 / mo** *(Notes FREE)* | **Save ₹11,400 / yr** | **₹1,680 / mo** *(eff.)* |
-| **CBSE Class 8** | Physics, Chemistry, Math, Biology, Computer (5) | ₹600 / sub | +₹50 / sub | ₹3,250 / mo | **₹2,400 / mo** *(Notes FREE)* | **Save ₹10,200 / yr** | **₹1,440 / mo** *(eff.)* |
-| **CBSE Class 9** | Physics, Chemistry, Math, Biology, Computer (5) | ₹700 / sub | +₹50 / sub | ₹3,750 / mo | **₹2,800 / mo** *(Notes FREE)* | **Save ₹11,400 / yr** | **₹1,680 / mo** *(eff.)* |
-| **CBSE Class 10** | Physics, Chemistry, Math, Biology, Computer (5) | ₹700 / sub | +₹50 / sub | ₹3,750 / mo | **₹2,800 / mo** *(Notes FREE)* | **Save ₹11,400 / yr** | **₹1,680 / mo** *(eff.)* |
+| **ICSE Class 8** | Physics, Chemistry, Math, Biology, Computer & AI (5) | ₹600 / sub | +₹50 / sub | ₹3,250 / mo | **₹2,400 / mo** *(Notes FREE)* | **Save ₹10,200 / yr** | **₹1,440 / mo** *(eff.)* |
+| **ICSE Class 9** | Physics, Chemistry, Math, Biology, Computer & AI (5) | ₹700 / sub | +₹50 / sub | ₹3,750 / mo | **₹2,800 / mo** *(Notes FREE)* | **Save ₹11,400 / yr** | **₹1,680 / mo** *(eff.)* |
+| **ICSE Class 10** | Physics, Chemistry, Math, Biology, Computer & AI (5) | ₹700 / sub | +₹50 / sub | ₹3,750 / mo | **₹2,800 / mo** *(Notes FREE)* | **Save ₹11,400 / yr** | **₹1,680 / mo** *(eff.)* |
+| **CBSE Class 8** | Physics, Chemistry, Math, Biology, Computer & AI (5) | ₹600 / sub | +₹50 / sub | ₹3,250 / mo | **₹2,400 / mo** *(Notes FREE)* | **Save ₹10,200 / yr** | **₹1,440 / mo** *(eff.)* |
+| **CBSE Class 9** | Physics, Chemistry, Math, Biology, Computer & AI (5) | ₹700 / sub | +₹50 / sub | ₹3,750 / mo | **₹2,800 / mo** *(Notes FREE)* | **Save ₹11,400 / yr** | **₹1,680 / mo** *(eff.)* |
+| **CBSE Class 10** | Physics, Chemistry, Math, Biology, Computer & AI (5) | ₹700 / sub | +₹50 / sub | ₹3,750 / mo | **₹2,800 / mo** *(Notes FREE)* | **Save ₹11,400 / yr** | **₹1,680 / mo** *(eff.)* |
 | **WBBSE Class 8** | Mathematics, Physical Science, Life Science (3) | ₹600 / sub | +₹50 / sub | ₹1,950 / mo | **₹1,440 / mo** *(Notes FREE)* | **Save ₹6,120 / yr** | **₹864 / mo** *(eff.)* |
 | **WBBSE Class 9** | Mathematics, Physical Science, Life Science (3) | ₹700 / sub | +₹50 / sub | ₹2,250 / mo | **₹1,680 / mo** *(Notes FREE)* | **Save ₹6,840 / yr** | **₹1,008 / mo** *(eff.)* |
 | **WBBSE Class 10** | Mathematics, Physical Science, Life Science (3) | ₹700 / sub | +₹50 / sub | ₹2,250 / mo | **₹1,680 / mo** *(Notes FREE)* | **Save ₹6,840 / yr** | **₹1,008 / mo** *(eff.)* |
@@ -54,7 +54,7 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 | **CBSE Class 11 & 12** | Physical, Organic & Inorganic Chemistry (**ONLY Chemistry**) | **The Legendary Sarat Bhandary Sir** | **`₹1,000 / student / mo`** | **Fixed Tuition · Strictly No Offers** | [guidemyprep.com/cbse/class-12](https://guidemyprep.com/cbse/class-12) |
 | **WBCHSE (HS) Class 11 & 12** | Physical, Organic & Inorganic Chemistry (**ONLY Chemistry**) | **The Legendary Sarat Bhandary Sir** | **`₹1,000 / student / mo`** | **Fixed Tuition · Strictly No Offers** | [guidemyprep.com/wbchse](https://guidemyprep.com/wbchse) |
 
-*(Note: The 20% Whole Subject Combo, 40% Early-Bird, and 40% Merit Scholarship discounts apply exclusively to Classes 8–10 multi-subject cohorts.)*
+*(Note: For **Computer & AI** ([guidemyprep.com/computer-ai](https://guidemyprep.com/computer-ai)), per-subject pricing matches the class rate — ₹600/mo Cl 8, ₹700/mo Cl 9–10, ₹1,000/mo Cl 11–12 — and students enrolling in **BOTH AI & Computer together receive an assured 40% discount** (`₹720/mo` Cl 8, `₹840/mo` Cl 9–10, `₹1,200/mo` Cl 11–12). The 20% Whole Subject Combo, up to 40% Pre-Registration Early-Bird, and 40% Merit Scholarship discounts apply to Classes 8–10 cohorts.)*
 
 ---
 
@@ -77,39 +77,45 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 
 ## 4. Complete School-Synced Weekly Timetable (Mon–Sun)
 
-### 4.1 ICSE & CBSE Cohorts (5 Sessions / Week)
+### 4.1 ICSE, CBSE & Computer & AI Cohorts
 
 | Class | Day | Time Slot | Subject | Professor | Duration |
 |---|---|---|---|---|---|
-| **Class 8 (ICSE & CBSE)** | Wednesday | 5:00 PM – 6:30 PM | Chemistry | Prof. Kritika Rajbhar | 1.5 hrs |
-| **Class 8 (ICSE & CBSE)** | Wednesday | 6:30 PM – 8:00 PM | Biology | Prof. Isika Sukul | 1.5 hrs |
-| **Class 8 (ICSE & CBSE)** | Wednesday | 8:00 PM – 10:00 PM | Computer Applications | Computer Faculty | 2.0 hrs |
-| **Class 8 (ICSE & CBSE)** | Sunday | 6:00 PM – 7:30 PM | Mathematics | Prof. Nitesh Jha | 1.5 hrs |
-| **Class 8 (ICSE & CBSE)** | Sunday | 7:30 PM – 9:00 PM | Physics | Prof. Nitesh Jha | 1.5 hrs |
-| **Class 9 (ICSE & CBSE)** | Monday | 5:00 PM – 6:30 PM | Chemistry | Prof. Kritika Rajbhar | 1.5 hrs |
-| **Class 9 (ICSE & CBSE)** | Monday | 6:30 PM – 8:00 PM | Biology | Prof. Isika Sukul | 1.5 hrs |
-| **Class 9 (ICSE & CBSE)** | Tuesday | 5:00 PM – 6:30 PM | Mathematics | Prof. Nitesh Jha | 1.5 hrs |
-| **Class 9 (ICSE & CBSE)** | Tuesday | 6:30 PM – 8:00 PM | Physics | Prof. Nitesh Jha | 1.5 hrs |
-| **Class 9 (ICSE & CBSE)** | Tuesday | 8:00 PM – 10:00 PM | Computer Applications | Computer Faculty | 2.0 hrs |
-| **Class 10 (ICSE & CBSE)** | Monday | 8:00 PM – 10:00 PM | Computer Applications | Computer Faculty | 2.0 hrs |
-| **Class 10 (ICSE & CBSE)** | Friday | 5:00 PM – 6:30 PM | Chemistry | Prof. Kritika Rajbhar | 1.5 hrs |
-| **Class 10 (ICSE & CBSE)** | Friday | 6:30 PM – 8:00 PM | Biology | Prof. Isika Sukul | 1.5 hrs |
-| **Class 10 (ICSE & CBSE)** | Saturday | 4:30 PM – 6:00 PM | Physics | Prof. Nitesh Jha | 1.5 hrs |
-| **Class 10 (ICSE & CBSE)** | Saturday | 6:00 PM – 7:30 PM | Mathematics | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 8–10 (ICSE)** | Monday | 4:00 PM – 5:30 PM | **Computer & AI** *(ICSE Batch)* | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 8–10 (CBSE)** | Wednesday | 4:00 PM – 5:30 PM | **Computer & AI** *(AI / Computer / Both)* | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 11 & 12 (ISC & CBSE)** | Sunday | 9:00 PM – 11:00 PM | **Computer & AI** *(Unified Senior Batch)* | Prof. Nitesh Jha | 2.0 hrs |
+| **Class 8 (ICSE)** | Wednesday | 5:30 PM – 7:00 PM | Chemistry | Prof. Kritika Rajbhar | 1.5 hrs |
+| **Class 8 (ICSE)** | Wednesday | 7:00 PM – 8:30 PM | Biology | Prof. Isika Sukul | 1.5 hrs |
+| **Class 8 (ICSE)** | Sunday | 6:00 PM – 7:30 PM | Mathematics | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 8 (ICSE)** | Sunday | 7:30 PM – 9:00 PM | Physics | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 9 (ICSE)** | Monday | 5:30 PM – 7:00 PM | Chemistry | Prof. Kritika Rajbhar | 1.5 hrs |
+| **Class 9 (ICSE)** | Monday | 7:00 PM – 8:30 PM | Biology | Prof. Isika Sukul | 1.5 hrs |
+| **Class 9 (ICSE)** | Tuesday | 5:00 PM – 6:30 PM | Mathematics | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 9 (ICSE)** | Tuesday | 6:30 PM – 8:00 PM | Physics | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 10 (ICSE)** | Wednesday | 8:30 PM – 10:00 PM | Physics | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 10 (ICSE)** | Friday | 5:30 PM – 7:00 PM | Chemistry | Prof. Kritika Rajbhar | 1.5 hrs |
+| **Class 10 (ICSE)** | Friday | 7:00 PM – 8:30 PM | Biology | Prof. Isika Sukul | 1.5 hrs |
+| **Class 10 (ICSE)** | Saturday | 6:00 PM – 7:30 PM | Mathematics | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 8 (CBSE)** | Sunday | 11:00 AM – 1:30 PM | Math & Physics | CBSE Faculty | 2.5 hrs |
+| **Class 8 (CBSE)** | Sunday | 3:00 PM – 4:30 PM | Chemistry | CBSE Faculty | 1.5 hrs |
+| **Class 8 (CBSE)** | Sunday | 4:30 PM – 6:00 PM | Biology | CBSE Faculty | 1.5 hrs |
+| **Class 9 (CBSE)** | Friday | 8:30 PM – 10:00 PM | Biology | CBSE Faculty | 1.5 hrs |
+| **Class 9 (CBSE)** | Saturday | 3:00 PM – 4:30 PM | Chemistry | CBSE Faculty | 1.5 hrs |
+| **Class 9 (CBSE)** | Saturday | 7:30 PM – 11:00 PM | Math & Physics | CBSE Faculty | 3.5 hrs |
+| **Class 10 (CBSE)** | Monday | 8:30 PM – 10:00 PM | Biology | CBSE Faculty | 1.5 hrs |
+| **Class 10 (CBSE)** | Tuesday | 8:00 PM – 10:00 PM | Physics & Math | CBSE Faculty | 2.0 hrs |
+| **Class 10 (CBSE)** | Saturday | 4:30 PM – 6:00 PM | Chemistry | CBSE Faculty | 1.5 hrs |
 
-### 4.2 West Bengal Board (WBBSE) Cohorts (3 Sessions / Week)
+### 4.2 West Bengal Board (WBBSE) Cohorts
 
 | Class | Day | Time Slot | Subject | Professor | Duration |
 |---|---|---|---|---|---|
-| **Class 8 (WBBSE)** | Wednesday | 7:00 AM – 9:00 AM | Mathematics | Prof. Nitesh Jha | 2.0 hrs |
-| **Class 8 (WBBSE)** | Thursday | 7:00 AM – 9:00 AM | Physical Science | Prof. Isika Sukul | 2.0 hrs |
-| **Class 8 (WBBSE)** | Sunday | 4:30 PM – 6:00 PM | Biology / Life Science | Prof. Isika Sukul | 1.5 hrs |
-| **Class 9 (WBBSE)** | Tuesday | 7:00 AM – 9:00 AM | Mathematics | Prof. Nitesh Jha | 2.0 hrs |
-| **Class 9 (WBBSE)** | Friday | 7:00 AM – 9:00 AM | Physical Science | Prof. Isika Sukul | 2.0 hrs |
-| **Class 9 (WBBSE)** | Sunday | 3:00 PM – 4:30 PM | Biology / Life Science | Prof. Isika Sukul | 1.5 hrs |
-| **Class 10 (WBBSE Madhyamik)** | Monday | 7:00 AM – 9:00 AM | Mathematics | Prof. Nitesh Jha | 2.0 hrs |
-| **Class 10 (WBBSE Madhyamik)** | Friday | 8:00 PM – 10:00 PM | Physical Science | Prof. Kritika Rajbhar | 2.0 hrs |
-| **Class 10 (WBBSE Madhyamik)** | Saturday | 7:30 PM – 9:00 PM | Biology / Life Science | Prof. Isika Sukul | 1.5 hrs |
+| **Class 8 (WBBSE)** | Wednesday | 7:00 AM – 9:30 AM | Science | WBBSE Faculty | 2.5 hrs |
+| **Class 8 (WBBSE)** | Saturday | 1:30 PM – 3:00 PM | Mathematics | WBBSE Faculty | 1.5 hrs |
+| **Class 9 (WBBSE)** | Tuesday | 7:00 AM – 9:30 AM | Science | WBBSE Faculty | 2.5 hrs |
+| **Class 9 (WBBSE)** | Friday | 7:00 AM – 9:30 AM | Math | WBBSE Faculty | 2.5 hrs |
+| **Class 10 (WBBSE Madhyamik)** | Monday | 7:00 AM – 9:30 AM | Science | WBBSE Faculty | 2.5 hrs |
+| **Class 10 (WBBSE Madhyamik)** | Thursday | 7:00 AM – 9:30 AM | Math | WBBSE Faculty | 2.5 hrs |
 
 ### 4.3 Classes 11 & 12 ONLY Chemistry — The Legendary Sarat Bhandary Sir (ISC, CBSE & WBCHSE)
 
@@ -123,10 +129,11 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 | **Class 12 (ISC + CBSE + WBCHSE)** | Saturday | 11:00 AM – 12:00 PM | Chemistry (Organic Conversions & Synthesis) | **The Legendary Sarat Bhandary Sir** | 1.0 hr |
 | **Class 11 & 12 (ISC + CBSE + WBCHSE)** | Saturday | 12:00 PM – 1:30 PM | Chemistry Board PYQs & Mechanisms Review | **The Legendary Sarat Bhandary Sir** | 1.5 hrs |
 
-### 4.4 Weekend Test & Extra Class Slots (All Cohorts)
+### 4.4 Scheduled Test Slots (All Cohorts · ₹0 Test Registration)
 
-- **Saturday:** `1:30 – 3:00 PM` & `3:00 – 4:30 PM` — **Test & Extra Class**
-- **Sunday:** `6:30 – 8:00 AM`, `11:00 AM – 12:00 PM`, `12:00 – 1:30 PM`, & `1:30 – 3:00 PM` — **Test & Extra Class**
+- **Tuesday:** `4:00 – 5:00 PM` (1 hr) — **Test**
+- **Thursday & Friday:** `4:00 – 5:30 PM` (1.5 hrs) — **Test**
+- **Sunday:** `1:30 – 3:00 PM` (1.5 hrs) — **Test**
 
 ---
 
@@ -134,10 +141,10 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 
 | Professor | Subjects & Board Coverage | Weekly Teaching Schedule |
 |---|---|---|
-| **The Legendary Sarat Bhandary Sir** | **ONLY Chemistry** (Physical, Organic & Inorganic) — Classes 11 & 12 (**ISC, CBSE & WBCHSE**) | Thursday Evening (5:00–10:00 PM) & Saturday Morning (6:30 AM–1:30 PM) · [Sarat Sir Hub](https://guidemyprep.com/sarat-sir) |
-| **Prof. Nitesh Jha (CEO)** | Mathematics (WBBSE, ICSE, CBSE) & Physics/Computer (ICSE, CBSE) | Mon–Wed 7–9 AM (WBBSE Math) · Tue 5–8 PM (Cl 9) · Sat 4:30–7:30 PM (Cl 10) · Sun 6–9 PM (Cl 8) · [Nitesh Jha Hub](https://guidemyprep.com/nitesh-jha) |
-| **Prof. Isika Sukul** | Biology / Life Science (All Boards) & Physical Science (WBBSE Cl 8–9) | Thu & Fri 7–9 AM (WBBSE Phy Sci) · Mon/Wed/Fri 6:30–8 PM (Bio) · Sat 7:30–9 PM & Sun 3–6 PM (WBBSE Bio) |
-| **Prof. Kritika Rajbhar** | Chemistry (ICSE, CBSE Cl 8–10) & Physical Science (WBBSE Cl 10) | Mon 5–6:30 PM (Cl 9 Chem) · Wed 5–6:30 PM (Cl 8 Chem) · Fri 5–6:30 PM (Cl 10 Chem) · Fri 8–10 PM (Cl 10 WBBSE) |
+| **The Legendary Sarat Bhandary Sir** | **ONLY Chemistry** (Physical, Organic & Inorganic) — Classes 11 & 12 (**ISC, CBSE & WBCHSE**) | Thu Eve & Sat Morning reserved windows · [Sarat Sir Hub](https://guidemyprep.com/sarat-sir) |
+| **Prof. Nitesh Jha (CEO)** | Mathematics, Physics & **Computer & AI** (ICSE Cl 8–10, CBSE Cl 8–10, ISC & CBSE Cl 11–12) | Mon 4–5:30 PM (ICSE Comp & AI) · Wed 4–5:30 PM (CBSE Comp & AI) · Tue 5–8 PM (ICSE Cl 9) · Wed 8:30–10 PM & Sat 6–7:30 PM (ICSE Cl 10) · Sun 6–9 PM (ICSE Cl 8) · Sun 9–11 PM (Cl 11–12 Comp & AI) · [Nitesh Jha Hub](https://guidemyprep.com/nitesh-jha) |
+| **Prof. Isika Sukul** | Biology / Life Science (ICSE Cl 8–10) | Mon 7–8:30 PM (ICSE Cl 9) · Wed 7–8:30 PM (ICSE Cl 8) · Fri 7–8:30 PM (ICSE Cl 10) |
+| **Prof. Kritika Rajbhar** | Chemistry (ICSE Cl 8–10) | Mon 5:30–7 PM (ICSE Cl 9) · Wed 5:30–7 PM (ICSE Cl 8) · Fri 5:30–7 PM (ICSE Cl 10) |
 
 ---
 

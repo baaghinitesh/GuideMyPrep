@@ -1,0 +1,490 @@
+================================================================================
+GUIDE MY PREP — VERIFIED SERVICES DIRECTORY, ROUTES, LINKS, PRICING & TIMETABLES
+================================================================================
+Website        : https://guidemyprep.com
+Online App     : https://prepguide.launchyourconcept.com
+Campus Address : 4/5, Dr. Akshay Kumar Paul Road (Dr. A. K. Paul Road),
+                 Shimultala, Behala (Near National Gems School), Kolkata - 700034
+Phone / Call   : +91 79806 21001 | +91 82748 20374
+WhatsApp Link  : https://wa.me/917980621001
+Email          : guidemyprep.edu@gmail.com
+Operating Hours: Monday – Sunday | 7:00 AM – 10:00 PM
+Batch Cap      : Default 25 Students / Batch (Admin-Configurable)
+Trial Policy   : Free 1-Day Demo Class (/trial) + 14-Day Risk-Free Satisfaction Guarantee (/admissions)
+
+SOCIAL & OFFICIAL CHANNELS (All Verified Live):
+- Instagram: https://www.instagram.com/guidemyprep/
+- YouTube  : https://www.youtube.com/@GuideMyPrep
+- X        : https://x.com/guidemyprep
+- Facebook : https://www.facebook.com/share/18bSB6zFcG/
+
+================================================================================
+IMPORTANT DEPLOYMENT NOTE ABOUT LIVE URLS ON guidemyprep.com
+================================================================================
+Your repository currently has two branches:
+  - main        (currently live on https://guidemyprep.com)
+  - mvp-release (contains all 14 new short routes + /services/*.jpg posters)
+
+1) LIVE RIGHT NOW (HTTP 200 OK on https://guidemyprep.com today):
+   Use the /courses/... links below immediately anywhere (Google Business Profile,
+   WhatsApp, directories, social media) — they already return 200 OK live right now:
+   - ICSE Overview  : https://guidemyprep.com/courses/icse-isc
+   - ICSE Class 8   : https://guidemyprep.com/courses/icse-isc/class-8
+   - ICSE Class 9   : https://guidemyprep.com/courses/icse-isc/class-9
+   - ICSE Class 10  : https://guidemyprep.com/courses/icse-isc/class-10
+   - CBSE Overview  : https://guidemyprep.com/courses/cbse
+   - CBSE Class 8   : https://guidemyprep.com/courses/cbse/class-8
+   - CBSE Class 9   : https://guidemyprep.com/courses/cbse/class-9
+   - CBSE Class 10  : https://guidemyprep.com/courses/cbse/class-10
+   - WBBSE Overview : https://guidemyprep.com/courses/wbbse
+   - WBBSE Class 8  : https://guidemyprep.com/courses/wbbse/class-8
+   - WBBSE Class 9  : https://guidemyprep.com/courses/wbbse/class-9
+   - WBBSE Class 10 : https://guidemyprep.com/courses/wbbse/class-10
+   - All Courses    : https://guidemyprep.com/courses
+   - Admissions     : https://guidemyprep.com/admissions
+   - Weekly Routine : https://guidemyprep.com/timetable
+   - Live Batches   : https://guidemyprep.com/batches
+   - Online Tests   : https://guidemyprep.com/tests
+   - 1-Day Demo     : https://guidemyprep.com/trial
+   - Formula Vault  : https://guidemyprep.com/learn/formulas
+   - Study Material : https://guidemyprep.com/learn/study-materials
+   - Behala Campus  : https://guidemyprep.com/campus
+   - Local Hubs     : https://guidemyprep.com/coaching-in
+
+2) SHORT DEDICATED ROUTES & BROCHURE IMAGES (on branch mvp-release — merge/deploy
+   mvp-release -> main on GitHub/Vercel to make these live at HTTP 200 OK):
+   - Short Board Hubs : https://guidemyprep.com/icse
+                        https://guidemyprep.com/cbse
+                        https://guidemyprep.com/wbbse
+   - Short Class URLs : https://guidemyprep.com/icse/class-8
+                        https://guidemyprep.com/icse/class-9
+                        https://guidemyprep.com/icse/class-10
+                        https://guidemyprep.com/cbse/class-8
+                        https://guidemyprep.com/cbse/class-9
+                        https://guidemyprep.com/cbse/class-10
+                        https://guidemyprep.com/wbbse/class-8
+                        https://guidemyprep.com/wbbse/class-9
+                        https://guidemyprep.com/wbbse/class-10
+   - Senior Chem Hub : https://guidemyprep.com/courses/senior-chemistry
+   - ISC Chemistry  : https://guidemyprep.com/isc
+   - ISC Class 11   : https://guidemyprep.com/isc/class-11
+   - ISC Class 12   : https://guidemyprep.com/isc/class-12
+   - CBSE Class 11  : https://guidemyprep.com/cbse/class-11
+   - CBSE Class 12  : https://guidemyprep.com/cbse/class-12
+   - WBCHSE Chem    : https://guidemyprep.com/wbchse
+   - WBCHSE Class 11: https://guidemyprep.com/wbchse/class-11
+   - WBCHSE Class 12: https://guidemyprep.com/wbchse/class-12
+   - Free Test Page : https://guidemyprep.com/free-test
+   - Study Vault Page : https://guidemyprep.com/free-study-material
+   - Poster JPGs      : next-client/public/services/ (19 JPG files including Cl 11 & 12 Chemistry)
+
+Until mvp-release is merged & deployed to https://guidemyprep.com, always share the
+LIVE NOW URLs (/courses/icse-isc/class-9, etc.) for public links and attach the JPG
+images directly from next-client/public/services/. Once deployed, BOTH link sets work!
+
+================================================================================
+ACTIVE OFFERS ACROSS 2026-27 & 2027-28 COHORTS (CLASSES 8-10 ONLY)
+================================================================================
+IMPORTANT: Classes 11 & 12 offer ONLY Chemistry by The Legendary Sarat Bhandary Sir
+at a fixed fee of ₹1,000 / student / month with STRICTLY NO OFFERS OR DISCOUNTS.
+
+1. NEW 2027-28 SESSION (Early-Bird Seat Lock · Classes 8-10 Only):
+   - Flat 40% OFF Tuition fees when locking early-bird seat for 2027-28.
+2. 2026-27 SESSION (1st 15 Merit Students per Batch · Classes 8-10 Only):
+   - Up to 40% Merit Scholarship Waiver via our Free 30-Minute Diagnostic Test.
+3. WHOLE SUBJECT COMBO BENEFIT (All Subjects Together · Classes 8-10 Only):
+   - Flat 20% OFF total monthly tuition PLUS ₹0 FREE Printed Study Materials
+     (saves ₹250/month for ICSE & CBSE, saves ₹150/month for WBBSE) + Free OMR Tests.
+4. PRINTED MATERIAL FEE RULE:
+   - Individual / Separate Subject Enrollment: ₹50 per subject per month for printed DPPs
+     and chapter booklets.
+   - Whole Subject Combo Enrollment: ₹0 FREE (100% waived).
+
+================================================================================
+SERVICE 1: CLASS 8 ICSE COMPLETE PROGRAM
+================================================================================
+Title              : Class 8 ICSE Tuition, Timetable & Combo Plans
+Tagline            : Strong ICSE Class 8 foundation before senior boards — live in-class doubt solving & chapter DPPs.
+Curriculum         : CISCE Selina Concise Science, ML Aggarwal Mathematics & APC Java BlueJ
+Subjects Covered   : Physics, Chemistry, Mathematics, Biology, Computer (5 Subjects)
+
+Links & Files:
+- Live Page Today  : https://guidemyprep.com/courses/icse-isc/class-8
+- Short Page URL*  : https://guidemyprep.com/icse/class-8
+- Admission Form   : https://guidemyprep.com/admissions?board=ICSE&grade=8
+- Combo Prefill    : https://guidemyprep.com/admissions?board=ICSE&grade=8&plan=combo
+- Brochure Poster  : next-client/public/services/icse-class-8.jpg
+                     (*URL after deploy: https://guidemyprep.com/services/icse-class-8.jpg)
+
+Pricing Details:
+- Individual Subject Tuition : ₹600 / subject / month
+- Printed Material Fee       : + ₹50 / subject / month (= ₹650 / subject / month total individually)
+- Raw 5-Subject Tuition      : ₹3,000 / month (+ ₹250/mo materials = ₹3,250/mo without combo)
+- Whole Subject Combo (20% Off): ₹2,400 / month + ₹0 FREE Materials (Save ₹600 tuition + ₹250 notes = ₹850/mo)
+- Early-Bird 2027-28 (40% Off): ₹1,440 / month effective
+
+Weekly Timetable (5 Sessions / Week):
+- Monday    | 4:00 – 5:30 PM  | Computer & AI (Prof. Nitesh Jha)  | 1.5 hrs
+- Wednesday | 5:30 – 7:00 PM  | Chemistry (Prof. Kritika Rajbhar) | 1.5 hrs
+- Wednesday | 7:00 – 8:30 PM  | Biology (Prof. Isika Sukul)       | 1.5 hrs
+- Sunday    | 6:00 – 7:30 PM  | Mathematics (Prof. Nitesh Jha)    | 1.5 hrs
+- Sunday    | 7:30 – 9:00 PM  | Physics (Prof. Nitesh Jha)        | 1.5 hrs
+
+Copy-Paste Short Ad / GBP Service Description:
+Join Guide My Prep's Class 8 ICSE Complete Program at Behala. Aligned to Selina Concise & ML Aggarwal across Physics, Chemistry, Math, Biology & Computer. ₹600/subject/mo (+₹50 notes) or ₹2,400/mo Whole Combo (20% OFF + FREE printed DPPs & OMR tests). Early-bird 2027-28 seats from ₹1,440/mo eff. Details: https://guidemyprep.com/courses/icse-isc/class-8
+
+================================================================================
+SERVICE 2: CLASS 9 ICSE COMPLETE PROGRAM
+================================================================================
+Title              : Class 9 ICSE Tuition, Timetable & Combo Plans
+Tagline            : High-rigor ICSE Class 9 mastery bridging conceptual depth & competitive numericals.
+Curriculum         : CISCE Selina Concise Science, ML Aggarwal Mathematics & APC Java BlueJ
+Subjects Covered   : Physics, Chemistry, Mathematics, Biology, Computer (5 Subjects)
+
+Links & Files:
+- Live Page Today  : https://guidemyprep.com/courses/icse-isc/class-9
+- Short Page URL*  : https://guidemyprep.com/icse/class-9
+- Admission Form   : https://guidemyprep.com/admissions?board=ICSE&grade=9
+- Combo Prefill    : https://guidemyprep.com/admissions?board=ICSE&grade=9&plan=combo
+- Brochure Poster  : next-client/public/services/icse-class-9.jpg
+                     (*URL after deploy: https://guidemyprep.com/services/icse-class-9.jpg)
+
+Pricing Details:
+- Individual Subject Tuition : ₹700 / subject / month
+- Printed Material Fee       : + ₹50 / subject / month (= ₹750 / subject / month total individually)
+- Raw 5-Subject Tuition      : ₹3,500 / month (+ ₹250/mo materials = ₹3,750/mo without combo)
+- Whole Subject Combo (20% Off): ₹2,800 / month + ₹0 FREE Materials (Save ₹700 tuition + ₹250 notes = ₹950/mo)
+- Early-Bird 2027-28 (40% Off): ₹1,680 / month effective
+
+Weekly Timetable (5 Sessions / Week):
+- Monday  | 4:00 – 5:30 PM  | Computer & AI (Prof. Nitesh Jha)  | 1.5 hrs
+- Monday  | 5:30 – 7:00 PM  | Chemistry (Prof. Kritika Rajbhar) | 1.5 hrs
+- Monday  | 7:00 – 8:30 PM  | Biology (Prof. Isika Sukul)       | 1.5 hrs
+- Tuesday | 5:00 – 6:30 PM  | Mathematics (Prof. Nitesh Jha)    | 1.5 hrs
+- Tuesday | 6:30 – 8:00 PM  | Physics (Prof. Nitesh Jha)        | 1.5 hrs
+
+Copy-Paste Short Ad / GBP Service Description:
+Master ICSE Class 9 Science, Math & Java at Guide My Prep Behala. Weekly Mon/Tue schedule with Selina & ML Aggarwal alignment, live in-class doubt solving & OMR tests. Individual ₹700/subject/mo (+₹50 notes) or Whole Combo ₹2,800/mo with FREE printed materials. Enroll: https://guidemyprep.com/courses/icse-isc/class-9
+
+================================================================================
+SERVICE 3: CLASS 10 ICSE BOARD COHORT
+================================================================================
+Title              : Class 10 ICSE Tuition, Timetable & Combo Plans
+Tagline            : Board examination excellence cohort for ICSE Class 10 with optical OMR full mocks & paper strategy.
+Curriculum         : CISCE Selina Concise Science, ML Aggarwal Mathematics & APC Java BlueJ + 10-Year CISCE PYQs
+Subjects Covered   : Physics, Chemistry, Mathematics, Biology, Computer (5 Subjects)
+
+Links & Files:
+- Live Page Today  : https://guidemyprep.com/courses/icse-isc/class-10
+- Short Page URL*  : https://guidemyprep.com/icse/class-10
+- Admission Form   : https://guidemyprep.com/admissions?board=ICSE&grade=10
+- Combo Prefill    : https://guidemyprep.com/admissions?board=ICSE&grade=10&plan=combo
+- Brochure Poster  : next-client/public/services/icse-class-10.jpg
+                     (*URL after deploy: https://guidemyprep.com/services/icse-class-10.jpg)
+
+Pricing Details:
+- Individual Subject Tuition : ₹700 / subject / month
+- Printed Material Fee       : + ₹50 / subject / month (= ₹750 / subject / month total individually)
+- Raw 5-Subject Tuition      : ₹3,500 / month (+ ₹250/mo materials = ₹3,750/mo without combo)
+- Whole Subject Combo (20% Off): ₹2,800 / month + ₹0 FREE Materials (Save ₹950/mo total)
+- Early-Bird 2027-28 (40% Off): ₹1,680 / month effective
+
+Weekly Timetable (5 Sessions / Week):
+- Monday    | 4:00 – 5:30 PM  | Computer & AI (Prof. Nitesh Jha)  | 1.5 hrs
+- Wednesday | 8:30 – 10:00 PM | Physics (Prof. Nitesh Jha)        | 1.5 hrs
+- Friday    | 5:30 – 7:00 PM  | Chemistry (Prof. Kritika Rajbhar) | 1.5 hrs
+- Friday    | 7:00 – 8:30 PM  | Biology (Prof. Isika Sukul)       | 1.5 hrs
+- Saturday  | 6:00 – 7:30 PM  | Mathematics (Prof. Nitesh Jha)    | 1.5 hrs
+
+Copy-Paste Short Ad / GBP Service Description:
+Target 95%+ in ICSE Class 10 Boards with Guide My Prep's Behala cohort. Complete Physics, Chemistry, Math, Biology & Computer syllabus, 10-year CISCE PYQs, bi-weekly OMR tests & live doubt clearing. ₹700/sub/mo (+₹50 notes) or ₹2,800/mo All-Subject Combo (20% OFF + FREE DPPs). Details: https://guidemyprep.com/courses/icse-isc/class-10
+
+================================================================================
+SERVICE 4: CLASS 8 CBSE COMPLETE PROGRAM
+================================================================================
+Title              : Class 8 CBSE Tuition, Timetable & Combo Plans
+Tagline            : Strong CBSE Class 8 foundation before senior boards — live in-class doubt solving & chapter DPPs.
+Curriculum         : NCERT Complete + NCERT Exemplar + CBSE Competency Sample Bank
+Subjects Covered   : Physics, Chemistry, Mathematics, Biology, Computer / Coding (5 Subjects)
+
+Links & Files:
+- Live Page Today  : https://guidemyprep.com/courses/cbse/class-8
+- Short Page URL*  : https://guidemyprep.com/cbse/class-8
+- Admission Form   : https://guidemyprep.com/admissions?board=CBSE&grade=8
+- Combo Prefill    : https://guidemyprep.com/admissions?board=CBSE&grade=8&plan=combo
+- Brochure Poster  : next-client/public/services/cbse-class-8.jpg
+                     (*URL after deploy: https://guidemyprep.com/services/cbse-class-8.jpg)
+
+Pricing Details:
+- Individual Subject Tuition : ₹600 / subject / month
+- Printed Material Fee       : + ₹50 / subject / month (= ₹650 / subject / month total individually)
+- Raw 5-Subject Tuition      : ₹3,000 / month (+ ₹250/mo materials = ₹3,250/mo without combo)
+- Whole Subject Combo (20% Off): ₹2,400 / month + ₹0 FREE Materials (Save ₹850/mo total)
+- Early-Bird 2027-28 (40% Off): ₹1,440 / month effective
+
+Weekly Timetable (4 Sessions / Week):
+- Wednesday | 4:00 – 5:30 PM     | Computer & AI (Prof. Nitesh Jha) | 1.5 hrs
+- Sunday    | 11:00 AM – 1:30 PM | Math & Physics                   | 2.5 hrs
+- Sunday    | 3:00 – 4:30 PM     | Chemistry                        | 1.5 hrs
+- Sunday    | 4:30 – 6:00 PM     | Biology                          | 1.5 hrs
+
+Copy-Paste Short Ad / GBP Service Description:
+Build a rock-solid NCERT & Exemplar base in Class 8 CBSE at Guide My Prep, Behala. Only 25 students per smart classroom across Physics, Chemistry, Math, Biology & Coding. ₹600/sub/mo (+₹50 notes) or ₹2,400/mo Whole Combo (20% OFF + FREE printed notes). Book seat: https://guidemyprep.com/courses/cbse/class-8
+
+================================================================================
+SERVICE 5: CLASS 9 CBSE COMPLETE PROGRAM
+================================================================================
+Title              : Class 9 CBSE Tuition, Timetable & Combo Plans
+Tagline            : High-rigor CBSE Class 9 mastery bridging conceptual depth & competitive numericals.
+Curriculum         : NCERT Complete + NCERT Exemplar + Assertion-Reason & Case-Based Question Bank
+Subjects Covered   : Physics, Chemistry, Mathematics, Biology, Computer / Coding (5 Subjects)
+
+Links & Files:
+- Live Page Today  : https://guidemyprep.com/courses/cbse/class-9
+- Short Page URL*  : https://guidemyprep.com/cbse/class-9
+- Admission Form   : https://guidemyprep.com/admissions?board=CBSE&grade=9
+- Combo Prefill    : https://guidemyprep.com/admissions?board=CBSE&grade=9&plan=combo
+- Brochure Poster  : next-client/public/services/cbse-class-9.jpg
+                     (*URL after deploy: https://guidemyprep.com/services/cbse-class-9.jpg)
+
+Pricing Details:
+- Individual Subject Tuition : ₹700 / subject / month
+- Printed Material Fee       : + ₹50 / subject / month (= ₹750 / subject / month total individually)
+- Raw 5-Subject Tuition      : ₹3,500 / month (+ ₹250/mo materials = ₹3,750/mo without combo)
+- Whole Subject Combo (20% Off): ₹2,800 / month + ₹0 FREE Materials (Save ₹950/mo total)
+- Early-Bird 2027-28 (40% Off): ₹1,680 / month effective
+
+Weekly Timetable (4 Sessions / Week):
+- Wednesday | 4:00 – 5:30 PM  | Computer & AI (Prof. Nitesh Jha) | 1.5 hrs
+- Friday    | 8:30 – 10:00 PM | Biology                          | 1.5 hrs
+- Saturday  | 3:00 – 4:30 PM  | Chemistry                        | 1.5 hrs
+- Saturday  | 7:30 – 11:00 PM | Math & Physics                   | 3.5 hrs
+
+Copy-Paste Short Ad / GBP Service Description:
+Conquer Class 9 CBSE NCERT + Exemplar before Class 10 Boards. Small 15-student Behala batches covering PCB, Math & Coding with live doubt resolution and OMR diagnostics. ₹700/sub/mo (+₹50 notes) or ₹2,800/mo Whole Combo (20% OFF + FREE materials). View schedule: https://guidemyprep.com/courses/cbse/class-9
+
+================================================================================
+SERVICE 6: CLASS 10 CBSE BOARD COHORT
+================================================================================
+Title              : Class 10 CBSE Tuition, Timetable & Combo Plans
+Tagline            : Board examination excellence cohort for CBSE Class 10 with optical OMR full mocks & paper strategy.
+Curriculum         : NCERT Line-by-Line + NCERT Exemplar + CBSE Official Sample Paper Drills
+Subjects Covered   : Physics, Chemistry, Mathematics, Biology, Computer / Coding (5 Subjects)
+
+Links & Files:
+- Live Page Today  : https://guidemyprep.com/courses/cbse/class-10
+- Short Page URL*  : https://guidemyprep.com/cbse/class-10
+- Admission Form   : https://guidemyprep.com/admissions?board=CBSE&grade=10
+- Combo Prefill    : https://guidemyprep.com/admissions?board=CBSE&grade=10&plan=combo
+- Brochure Poster  : next-client/public/services/cbse-class-10.jpg
+                     (*URL after deploy: https://guidemyprep.com/services/cbse-class-10.jpg)
+
+Pricing Details:
+- Individual Subject Tuition : ₹700 / subject / month
+- Printed Material Fee       : + ₹50 / subject / month (= ₹750 / subject / month total individually)
+- Raw 5-Subject Tuition      : ₹3,500 / month (+ ₹250/mo materials = ₹3,750/mo without combo)
+- Whole Subject Combo (20% Off): ₹2,800 / month + ₹0 FREE Materials (Save ₹950/mo total)
+- Early-Bird 2027-28 (40% Off): ₹1,680 / month effective
+
+Weekly Timetable (4 Sessions / Week):
+- Monday    | 8:30 – 10:00 PM | Biology                          | 1.5 hrs
+- Tuesday   | 8:00 – 10:00 PM | Physics & Math                   | 2 hrs
+- Wednesday | 4:00 – 5:30 PM  | Computer & AI (Prof. Nitesh Jha) | 1.5 hrs
+- Saturday  | 4:30 – 6:00 PM  | Chemistry                        | 1.5 hrs
+
+Copy-Paste Short Ad / GBP Service Description:
+Score 95%+ in Class 10 CBSE Board Exams with Guide My Prep Behala. Competency-based MCQ + Case-Study drills, checked daily DPPs, and OMR full-syllabus tests. ₹700/sub/mo (+₹50 notes) or ₹2,800/mo All 5 Subjects Combo (FREE printed DPPs). See timetable: https://guidemyprep.com/courses/cbse/class-10
+
+================================================================================
+SERVICE 7: CLASS 8 WBBSE (WEST BENGAL BOARD) PROGRAM
+================================================================================
+Title              : Class 8 WBBSE Tuition, Timetable & Combo Plans
+Tagline            : Strong WBBSE Class 8 foundation before senior boards — live in-class doubt solving & chapter DPPs.
+Curriculum         : WBBSE Parshad Textbooks (Ganit Prakash & Paribesh o Bigyan)
+Subjects Covered   : Mathematics, Physical Science, Life Science (3 Subjects)
+
+Links & Files:
+- Live Page Today  : https://guidemyprep.com/courses/wbbse/class-8
+- Short Page URL*  : https://guidemyprep.com/wbbse/class-8
+- Admission Form   : https://guidemyprep.com/admissions?board=WBBSE&grade=8
+- Combo Prefill    : https://guidemyprep.com/admissions?board=WBBSE&grade=8&plan=combo
+- Brochure Poster  : next-client/public/services/wbbse-class-8.jpg
+                     (*URL after deploy: https://guidemyprep.com/services/wbbse-class-8.jpg)
+
+Pricing Details:
+- Individual Subject Tuition : ₹600 / subject / month
+- Printed Material Fee       : + ₹50 / subject / month (= ₹650 / subject / month total individually)
+- Raw 3-Subject Tuition      : ₹1,800 / month (+ ₹150/mo materials = ₹1,950/mo without combo)
+- Whole Subject Combo (20% Off): ₹1,440 / month + ₹0 FREE Materials (Save ₹360 tuition + ₹150 notes = ₹510/mo)
+- Early-Bird 2027-28 (40% Off): ₹864 / month effective
+
+Weekly Timetable (2 Sessions / Week):
+- Wednesday | 7:00 – 9:30 AM | Science     | 2.5 hrs
+- Saturday  | 1:30 – 3:00 PM | Mathematics | 1.5 hrs
+
+Copy-Paste Short Ad / GBP Service Description:
+Dedicated Class 8 West Bengal Board (WBBSE) coaching in Behala for Mathematics, Physical Science & Life Science. Bilingual concept clarity, ₹600/sub/mo (+₹50 notes) or ₹1,440/mo Whole Combo (20% OFF + FREE DPPs). Schedule: https://guidemyprep.com/courses/wbbse/class-8
+
+================================================================================
+SERVICE 8: CLASS 9 WBBSE (WEST BENGAL BOARD) PROGRAM
+================================================================================
+Title              : Class 9 WBBSE Tuition, Timetable & Combo Plans
+Tagline            : High-rigor WBBSE Class 9 mastery bridging conceptual depth & competitive numericals.
+Curriculum         : WBBSE Parshad Textbooks + Madhyamik Ranker Foundation Practice Bank
+Subjects Covered   : Mathematics, Physical Science, Life Science (3 Subjects)
+
+Links & Files:
+- Live Page Today  : https://guidemyprep.com/courses/wbbse/class-9
+- Short Page URL*  : https://guidemyprep.com/wbbse/class-9
+- Admission Form   : https://guidemyprep.com/admissions?board=WBBSE&grade=9
+- Combo Prefill    : https://guidemyprep.com/admissions?board=WBBSE&grade=9&plan=combo
+- Brochure Poster  : next-client/public/services/wbbse-class-9.jpg
+                     (*URL after deploy: https://guidemyprep.com/services/wbbse-class-9.jpg)
+
+Pricing Details:
+- Individual Subject Tuition : ₹700 / subject / month
+- Printed Material Fee       : + ₹50 / subject / month (= ₹750 / subject / month total individually)
+- Raw 3-Subject Tuition      : ₹2,100 / month (+ ₹150/mo materials = ₹2,250/mo without combo)
+- Whole Subject Combo (20% Off): ₹1,680 / month + ₹0 FREE Materials (Save ₹420 tuition + ₹150 notes = ₹570/mo)
+- Early-Bird 2027-28 (40% Off): ₹1,008 / month effective
+
+Weekly Timetable (2 Sessions / Week):
+- Tuesday | 7:00 – 9:30 AM | Science | 2.5 hrs
+- Friday  | 7:00 – 9:30 AM | Math    | 2.5 hrs
+
+Copy-Paste Short Ad / GBP Service Description:
+Class 9 WBBSE morning & weekend batches at Behala Flagship covering Ganit Prakash, Bhouto Bigyan & Jiban Bigyan. Strict 15-student batch cap & live doubt clearance. ₹700/sub/mo (+₹50 notes) or ₹1,680/mo All 3 Subjects Combo (FREE printed DPPs). Enroll: https://guidemyprep.com/courses/wbbse/class-9
+
+================================================================================
+SERVICE 9: CLASS 10 WBBSE (MADHYAMIK RANKER COHORT)
+================================================================================
+Title              : Class 10 WBBSE Tuition, Timetable & Combo Plans
+Tagline            : Board examination excellence cohort for WBBSE Class 10 with optical OMR full mocks & paper strategy.
+Curriculum         : WBBSE Parshad Textbooks + 10-Year Madhyamik ABTA / Test Paper Solved Drills
+Subjects Covered   : Mathematics, Physical Science, Life Science (3 Subjects)
+
+Links & Files:
+- Live Page Today  : https://guidemyprep.com/courses/wbbse/class-10
+- Short Page URL*  : https://guidemyprep.com/wbbse/class-10
+- Admission Form   : https://guidemyprep.com/admissions?board=WBBSE&grade=10
+- Combo Prefill    : https://guidemyprep.com/admissions?board=WBBSE&grade=10&plan=combo
+- Brochure Poster  : next-client/public/services/wbbse-class-10.jpg
+                     (*URL after deploy: https://guidemyprep.com/services/wbbse-class-10.jpg)
+
+Pricing Details:
+- Individual Subject Tuition : ₹700 / subject / month
+- Printed Material Fee       : + ₹50 / subject / month (= ₹750 / subject / month total individually)
+- Raw 3-Subject Tuition      : ₹2,100 / month (+ ₹150/mo materials = ₹2,250/mo without combo)
+- Whole Subject Combo (20% Off): ₹1,680 / month + ₹0 FREE Materials (Save ₹570/mo total)
+- Early-Bird 2027-28 (40% Off): ₹1,008 / month effective
+
+Weekly Timetable (2 Sessions / Week):
+- Monday   | 7:00 – 9:30 AM | Science | 2.5 hrs
+- Thursday | 7:00 – 9:30 AM | Math    | 2.5 hrs
+
+Copy-Paste Short Ad / GBP Service Description:
+Madhyamik Ranker Class 10 WBBSE batch in Behala, Kolkata! Complete Ganit, Physical Science & Life Science coaching synced with morning/evening school hours + 10-year Madhyamik paper drills. ₹700/sub/mo (+₹50 notes) or ₹1,680/mo Whole Combo (20% OFF + FREE DPPs). View details: https://guidemyprep.com/courses/wbbse/class-10
+
+================================================================================
+SERVICE 10: FREE DIAGNOSTIC & SCHOLARSHIP TEST (CLASSES 8, 9 & 10)
+================================================================================
+Title              : Free Diagnostic & Scholarship Test (ICSE · CBSE · WBBSE)
+Tagline            : Zero-fee 30-minute academic baseline diagnostic for Classes 8, 9 & 10 — earn up to 40% tuition waiver on 2026-27 batches.
+Test Mode & Format : Online CBT (https://guidemyprep.com/tests) OR Offline Behala Assessment (4:30 PM – 8:00 PM)
+Registration Fee   : ₹0 (100% Free, Zero Hidden Charge)
+Duration           : 30 Minutes | 20 Questions | Zero Negative Marking
+
+Links & Files:
+- Live Page Today  : https://guidemyprep.com/trial (1-Day Free Classroom Trial & 30-min Concept Diagnostic)
+- Online CBT Page  : https://guidemyprep.com/tests (Live CBT Mock & Practice Tests)
+- Admission Inquiry: https://guidemyprep.com/admissions
+- Short Page URL*  : https://guidemyprep.com/free-test
+- Brochure Poster  : next-client/public/services/free-diagnostic-test.jpg
+                     (*URL after deploy: https://guidemyprep.com/services/free-diagnostic-test.jpg)
+
+Scholarship Merit Slabs (2026-27 · First 15 Qualifying Students):
+- 90% – 100% Diagnostic Score : 40% Tuition Waiver
+- 80% – 89% Diagnostic Score  : 30% Tuition Waiver
+- 70% – 79% Diagnostic Score  : 20% Tuition Waiver
+- All Qualifying Students     : Free 1-Day Demo Class + Chapter Weakness Report + Starter DPP
+
+Copy-Paste Short Ad / GBP Service Description:
+Book a FREE 30-Minute Diagnostic & Scholarship Test + 1-Day Free Demo Class for Classes 8, 9 & 10 (ICSE, CBSE, WBBSE) at Guide My Prep Behala. Get a chapter-by-chapter readiness scorecard and win up to 40% tuition waiver on 2026-27 batches! Book ₹0 slot: https://guidemyprep.com/trial
+
+================================================================================
+SERVICE 11: FREE STUDY MATERIALS & 550+ FORMULA VAULT
+================================================================================
+Title              : Free Study Materials, DPPs & 550+ Formula Vault
+Tagline            : Open academic resource library for ICSE, CBSE & WBBSE (Classes 8–10) with interactive KaTeX formulas, sample DPPs & board PYQ solutions.
+
+Links & Files:
+- Live Study Hub   : https://guidemyprep.com/learn/study-materials
+- Live Formulas    : https://guidemyprep.com/learn/formulas
+- Admission Form   : https://guidemyprep.com/admissions
+- Short Page URL*  : https://guidemyprep.com/free-study-material
+- Brochure Poster  : next-client/public/services/free-study-materials.jpg
+                     (*URL after deploy: https://guidemyprep.com/services/free-study-materials.jpg)
+
+Included Resources & Material Fee Structure:
+- 550+ KaTeX Interactive Formula Sheets (Physics, Chemistry, Math, Bio, Coding) : ₹0 FREE Online
+- Specimen Chapter Daily Practice Problems (DPPs) & Sample Papers              : ₹0 FREE Sample
+- 10-Year Solved Board PYQ Banks (CISCE / CBSE / Madhyamik)                      : Included FREE in Whole Combo
+- Hardcopy Campus Printed Workbooks (Individual Subject Enrollment)              : ₹50 / subject / month
+- Hardcopy Campus Printed Workbooks (Whole Subject Combo Enrollment)             : ₹0 FREE (Save ₹150–₹250/mo)
+
+Copy-Paste Short Ad / GBP Service Description:
+Access free KaTeX science & math formula sheets, chapter DPPs, and board-aligned study guides for Classes 8, 9 & 10 (ICSE, CBSE, WBBSE) at Guide My Prep! Printed classroom booklets are ₹50/subject/mo or 100% FREE with any Whole Subject Combo batch. Browse free vault: https://guidemyprep.com/learn/study-materials
+
+================================================================================
+SERVICE 12: CLASS 11 & 12 ONLY CHEMISTRY — THE LEGENDARY SARAT BHANDARY SIR
+================================================================================
+Boards Covered     : ISC (CISCE), CBSE (NCERT), WBCHSE (West Bengal HS)
+Subject Policy     : ONLY Chemistry offered for Classes 11 & 12 at Guide My Prep
+Faculty Mentor     : The Legendary Sarat Bhandary Sir
+Monthly Fee        : FIXED ₹1,000 / student / month (STRICTLY NO OFFERS OR DISCOUNTS)
+
+Weekly Timetable (Thursday Evening & Saturday Morning):
+- Thursday | 5:00 – 6:30 PM     | Class 11 Chemistry | 1.5 hrs
+- Thursday | 6:30 – 8:00 PM     | Class 12 Chemistry | 1.5 hrs
+- Thursday | 8:00 – 10:00 PM    | Class 11 & 12 Chemistry Clinic | 2 hrs
+- Saturday | 6:30 – 8:00 AM     | Class 12 Chemistry | 1.5 hrs
+- Saturday | 8:00 – 11:00 AM    | Class 11 Chemistry | 3 hrs
+- Saturday | 11:00 AM – 12:00 PM| Class 12 Chemistry | 1 hr
+- Saturday | 12:00 – 1:30 PM    | Class 11 & 12 Chemistry Clinic | 1.5 hrs
+
+Routes & Poster Assets (next-client/public/services/):
+- Senior Chemistry Overview : https://guidemyprep.com/courses/senior-chemistry
+- Class 11 Chemistry Poster : next-client/public/services/chemistry-class-11.jpg
+- Class 12 Chemistry Poster : next-client/public/services/chemistry-class-12.jpg
+- ISC (Class 11 & 12)       : /isc/class-11, /isc/class-12 (isc-class-11.jpg, isc-class-12.jpg)
+- CBSE (Class 11 & 12)      : /cbse/class-11, /cbse/class-12 (cbse-class-11.jpg, cbse-class-12.jpg)
+- WBCHSE (Class 11 & 12)    : /wbchse/class-11, /wbchse/class-12 (wbchse-class-11.jpg, wbchse-class-12.jpg)
+
+================================================================================
+SERVICE 13: COMPUTER & AI (CLASSES 8–10 & 11–12 · ICSE / ISC & CBSE)
+================================================================================
+Route              : https://guidemyprep.com/computer-ai
+Faculty Mentor     : Prof. Nitesh Jha (Computer Science Engineer & Founder)
+Eligibility        : ICSE (Computer) · CBSE (AI only, Computer only, or BOTH AI & Computer)
+                     Classes 11 & 12 ISC & CBSE unified Sunday batch
+Weekly Schedule    :
+- Monday    | 4:00 – 5:30 PM  | Class 8–10 ICSE (Computer & AI)          | 1.5 hrs
+- Wednesday | 4:00 – 5:30 PM  | Class 8–10 CBSE (Computer & AI)          | 1.5 hrs
+- Sunday    | 9:00 – 11:00 PM | Class 11 & 12 ISC & CBSE (Computer & AI) | 2 hrs
+Pricing & Policy   : Same monthly fee as other subjects (₹600 Cl 8, ₹700 Cl 9–10, ₹1,000 Cl 11–12)
+                     40% ASSURED DISCOUNT when taking BOTH AI & Computer together
+                     Monthly pay-as-you-go flexibility + minimal one-time seat booking fee
+Posters            : next-client/public/services/computer-ai-class-8-10.jpg
+                     next-client/public/services/computer-ai-class-11-12.jpg
+
+================================================================================
+QUICK DEPLOYMENT CHECKLIST TO MAKE ALL SHORT ROUTES (*) LIVE ON guidemyprep.com
+================================================================================
+1. Merge branch `mvp-release` (commit `b889dd5` + updates) into `main`, OR change
+   Vercel Project Settings -> Production Branch to `mvp-release`.
+2. After Vercel finishes building, EVERY short URL marked with (*) above
+   (/icse, /cbse, /wbbse, /icse/class-8, /icse/class-9, /icse/class-10,
+   /cbse/class-8, /cbse/class-9, /cbse/class-10, /wbbse/class-8, /wbbse/class-9,
+   /wbbse/class-10, /free-test, /free-study-material, and /services/*.jpg) will
+   return HTTP 200 OK on https://guidemyprep.com cleanly.
+================================================================================
