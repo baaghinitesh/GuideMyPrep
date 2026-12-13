@@ -94,7 +94,8 @@
       • <strong>Campus Address:</strong> 4/5, Dr. Akshay Kumar Paul Road (Dr. A. K. Paul Road), Shimultala, Behala Chowrasta (Beside National Gems Higher Secondary School), Kolkata – 700034<br/>
       • <strong>Junior Foundation (Classes 8, 9 &amp; 10):</strong> <strong>ICSE &amp; CBSE</strong> (Physics, Chemistry, Mathematics, Biology &amp; Computer) · <strong>WBBSE</strong> (Mathematics, Physical Science &amp; Life Science)<br/>
       • <strong>Senior Secondary (Classes 11 &amp; 12 ONLY Chemistry):</strong> <strong>ISC, CBSE &amp; WBCHSE (HS)</strong> taught by <strong>The Legendary Sarat Bhandary Sir</strong> (Physical, Organic &amp; Inorganic Chemistry · Fixed <code>₹1,000/mo</code> · Thu Eve &amp; Sat AM)<br/>
-      • <strong>Dedicated Leadership &amp; Faculty:</strong> <strong>The Legendary Sarat Bhandary Sir</strong> (Cl 11–12 Chemistry Expert) · <strong>Prof. Nitesh Jha</strong> (CEO &amp; Founder · Maths, Physics &amp; Computer) · <strong>Prof. Isika Sukul</strong> (Co-Founder &amp; CCMO · Biology, Life Science &amp; WBBSE Physical Science) · <strong>Prof. Kritika Rajbhar</strong> (Chemistry &amp; WBBSE Cl 10 Physical Science)<br/>
+      • <strong>Dedicated Leadership &amp; Faculty:</strong> <strong>The Legendary Sarat Bhandary Sir</strong> (Cl 11–12 Chemistry Expert) · <strong>Mentor Nitesh Jha</strong> (CEO &amp; Founder · Maths &amp; Physics) · <strong>Mentor Shyam Jha</strong> (Computer &amp; AI Mentor · Cl 8–12 ICSE, CBSE &amp; ISC) · <strong>Mentor Isika Sukul</strong> (Co-Founder &amp; CCMO · Biology, Life Science &amp; WBBSE Physical Science) · <strong>Mentor Kritika Rajbhar</strong> (Chemistry &amp; WBBSE Cl 10 Physical Science)<br/>
+      • <strong>WBBSE Separate Media:</strong> Dedicated <a href="https://guidemyprep.com/wbbse/bengali-medium">Bengali Medium (বাংলা মাধ্যম)</a> &amp; <a href="https://guidemyprep.com/wbbse/english-medium">English Medium</a> hubs via <a href="https://guidemyprep.com/west-bengal-board">guidemyprep.com/west-bengal-board</a><br/>
       • <strong>Hours:</strong> Monday – Sunday, 7:00 AM – 10:00 PM (Morning WBBSE + Evening/Weekend ICSE &amp; CBSE + Thu Eve &amp; Sat AM Cl 11–12 Chemistry)<br/>
       • <strong>Phone / WhatsApp:</strong> <a href="tel:+917980621001">+91 79806 21001</a> · <a href="tel:+918274820374">+91 82748 20374</a> · <strong>Email:</strong> <a href="mailto:guidemyprep.edu@gmail.com">guidemyprep.edu@gmail.com</a>
     </td>
@@ -107,11 +108,11 @@
 
 <div align="center">
   <a href="https://guidemyprep.com/mentors">
-    <img src="./assets/app-screenshots/gmp-meet-the-team.png" alt="Guide My Prep Meet The Team — The Legendary Sarat Bhandary Sir, Prof. Nitesh Jha CEO, Prof. Isika Sukul Co-Founder" width="840" />
+    <img src="./assets/app-screenshots/gmp-meet-the-team.png" alt="Guide My Prep Meet The Team — The Legendary Sarat Bhandary Sir, Mentor Nitesh Jha CEO, Mentor Isika Sukul Co-Founder" width="840" />
   </a>
   <br/><br/>
   <a href="https://guidemyprep.com/sarat-sir">
-    <img src="./assets/app-screenshots/gmp-leadership-faculty-banner.jpg" alt="The Legendary Sarat Bhandary Sir, Prof. Nitesh Jha & Prof. Isika Sukul — Guide My Prep Behala Chowrasta" width="760" />
+    <img src="./assets/app-screenshots/gmp-leadership-faculty-banner.jpg" alt="The Legendary Sarat Bhandary Sir, Mentor Nitesh Jha & Mentor Isika Sukul — Guide My Prep Behala Chowrasta" width="760" />
   </a>
   <br/><br/>
   <a href="https://guidemyprep.com/sarat-sir">
@@ -122,9 +123,9 @@
 | Faculty / Leader | Role & Credentials | Subjects & Board Coverage | Live Profile & Hubs |
 |---|---|---|---|
 | **The Legendary Sarat Bhandary Sir** | Expert in Chemistry (Classes 11 & 12 Only) | Physical, Organic & Inorganic Chemistry (**ISC, CBSE & WBCHSE HS**) · Fixed `₹1,000/mo` · Thu Eve & Sat AM | [guidemyprep.com/sarat-sir](https://guidemyprep.com/sarat-sir) · [Behala](https://guidemyprep.com/sarat-sir/behala) · [Beside National Gems](https://guidemyprep.com/sarat-sir/beside-national-gems-school) · [Profile](https://guidemyprep.com/mentors/sarat-bhandary-sir) |
-| **Prof. Nitesh Jha** | CEO & Founder, Guide My Prep · CS Engineer & CEO, Launch Your Concept | **Classes 8–10** Mathematics, Physics & Computer (ICSE BlueJ Java, CBSE Python, WBBSE) | [guidemyprep.com/nitesh-jha](https://guidemyprep.com/nitesh-jha) · [CEO Hub](https://guidemyprep.com/nitesh-jha/ceo-guide-my-prep) · [Profile](https://guidemyprep.com/mentors/prof-nitesh-jha) |
-| **Prof. Isika Sukul** | Co-Founder, Guide My Prep · Co-Founder & CCMO, Launch Your Concept | **Classes 8–10** Biology (ICSE/CBSE), Life Science (WBBSE 8–10) & Physical Science (WBBSE 8–9) | [guidemyprep.com/mentors/prof-isika-sukul](https://guidemyprep.com/mentors/prof-isika-sukul) |
-| **Prof. Kritika Rajbhar** | Senior Faculty — Chemistry & Physical Science | **Classes 8–10** Chemistry (ICSE/CBSE) & Physical Science (WBBSE Class 10) | [guidemyprep.com/mentors/prof-kritika-rajbhar](https://guidemyprep.com/mentors/prof-kritika-rajbhar) |
+| **Mentor Nitesh Jha** | CEO & Founder, Guide My Prep · CS Engineer & CEO, Launch Your Concept | **Classes 8–10** Mathematics, Physics & Computer (ICSE BlueJ Java, CBSE Python, WBBSE) | [guidemyprep.com/nitesh-jha](https://guidemyprep.com/nitesh-jha) · [CEO Hub](https://guidemyprep.com/nitesh-jha/ceo-guide-my-prep) · [Profile](https://guidemyprep.com/mentors/prof-nitesh-jha) |
+| **Mentor Isika Sukul** | Co-Founder, Guide My Prep · Co-Founder & CCMO, Launch Your Concept | **Classes 8–10** Biology (ICSE/CBSE), Life Science (WBBSE 8–10) & Physical Science (WBBSE 8–9) | [guidemyprep.com/mentors/prof-isika-sukul](https://guidemyprep.com/mentors/prof-isika-sukul) |
+| **Mentor Kritika Rajbhar** | Senior Faculty — Chemistry & Physical Science | **Classes 8–10** Chemistry (ICSE/CBSE) & Physical Science (WBBSE Class 10) | [guidemyprep.com/mentors/prof-kritika-rajbhar](https://guidemyprep.com/mentors/prof-kritika-rajbhar) |
 
 ---
 
@@ -455,7 +456,7 @@ flowchart LR
 
 ### SEO, GEO & AI Search Highlights
 - **Programmatic App Router Hubs:** Dynamic `/learn/[...segments]`, `/calculators/[category]/[slug]`, `/courses/[board]/[grade]`, `/sarat-sir/[slug]`, `/nitesh-jha/[slug]`, `/mentors/[slug]`, `/announcements/[slug]/[boardClass]`, and `/coaching-in/[locality]` across **177 serviceable PIN codes**.
-- **Schema.org Rich Results:** Automated JSON-LD factories emitting `EducationalOrganization`, `LocalBusiness`, `Person` (The Legendary Sarat Bhandary Sir & Prof. Nitesh Jha), `Course`, `EducationEvent`, `Quiz`, `MathSolver`, `FAQPage`, `SoftwareApplication`, and `BreadcrumbList`.
+- **Schema.org Rich Results:** Automated JSON-LD factories emitting `EducationalOrganization`, `LocalBusiness`, `Person` (The Legendary Sarat Bhandary Sir & Mentor Nitesh Jha), `Course`, `EducationEvent`, `Quiz`, `MathSolver`, `FAQPage`, `SoftwareApplication`, and `BreadcrumbList`.
 - **Dynamic OG Cards, Sitemaps & Agentic Feeds:** 23 static 1200×630 OG banners ([assets/og/](./assets/og/), including `sarat-sir.jpg`, `mentors.jpg`, `nitesh-jha.jpg`, `home.jpg`) + Edge `/api/og` + 10-shard `/sitemap.xml` + AI discovery feeds ([llms.txt](./llms.txt), [llms-full.txt](./llms-full.txt), [agent-facts.json](./agent-facts.json), [guidemyprep.com/llms-full.txt](https://guidemyprep.com/llms-full.txt)).
 
 ---
@@ -465,7 +466,7 @@ flowchart LR
 ### Primary Guides
 | Document | Purpose |
 |---|---|
-| **[FACULTY_AND_MENTORS.md](./FACULTY_AND_MENTORS.md)** | Dedicated faculty & leadership showcase — **The Legendary Sarat Bhandary Sir (Cl 11–12 Chemistry)**, **Prof. Nitesh Jha (CEO)**, **Prof. Isika Sukul**, **Prof. Kritika Rajbhar** |
+| **[FACULTY_AND_MENTORS.md](./FACULTY_AND_MENTORS.md)** | Dedicated faculty & leadership showcase — **The Legendary Sarat Bhandary Sir (Cl 11–12 Chemistry)**, **Mentor Nitesh Jha (CEO)**, **Mentor Isika Sukul**, **Mentor Kritika Rajbhar** |
 | **[CATALOG.md](./CATALOG.md)** | Complete index of Classes 8–12 Board Programs, STEM Calculators, 529+ Formulas, Faculty Hubs & 177 Kolkata PIN Codes |
 | **[PRICING_AND_BATCHES.md](./PRICING_AND_BATCHES.md)** | Full fee schedules (including Cl 11–12 Chemistry fixed `₹1,000/mo`), 20% Combo Off, 40% Early-Bird, Merit Scholarship & Mon–Sun Routine |
 | **[PREPGUIDE_ECOSYSTEM.md](./PREPGUIDE_ECOSYSTEM.md)** | Deep-dive into PrepGuide Lite PWA, EduTest-data 4× daily AI pipeline & hybrid Cloudflare CDN |
@@ -477,7 +478,7 @@ flowchart LR
 ```text
 Guide-My-Prep-Public/
 ├── README.md                          # Master Public Showcase, Meet The Team, Screenshots, Pricing & Architecture
-├── FACULTY_AND_MENTORS.md             # Sarat Bhandary Sir (Cl 11–12 Chemistry), Prof. Nitesh Jha & Faculty Hubs
+├── FACULTY_AND_MENTORS.md             # Sarat Bhandary Sir (Cl 11–12 Chemistry), Mentor Nitesh Jha & Faculty Hubs
 ├── CATALOG.md                         # Complete SEO Catalog (Cl 8–12 Courses, Calculators, 529+ Formulas, 177 PINs)
 ├── PRICING_AND_BATCHES.md             # Transparent Pricing Tables, Cl 11–12 Fixed Fee & Weekly Timetable
 ├── PREPGUIDE_ECOSYSTEM.md             # PrepGuide Lite + EduTest-data Open CDN Architecture
@@ -491,7 +492,7 @@ Guide-My-Prep-Public/
 └── assets/
     ├── logos/                         # Guide My Prep, PrepGuide & Launch Your Concept Logos & Icons
     ├── app-screenshots/               # Live Production Screenshots (incl. gmp-meet-the-team.png & faculty banner)
-    ├── faculty/                       # Studio Faculty Cutouts (Sarat Bhandary Sir, Prof. Nitesh Jha, Prof. Isika Sukul)
+    ├── faculty/                       # Studio Faculty Cutouts (Sarat Bhandary Sir, Mentor Nitesh Jha, Mentor Isika Sukul)
     ├── campus/                        # Real Behala Campus, Classrooms 1–3 & Toppers Photography
     ├── services/                      # 19 Course & Diagnostic Brochure Posters (incl. Cl 11–12 ISC/CBSE/WBCHSE Chemistry)
     ├── og/                            # 23 Custom 1200×630 Open Graph Preview Cards (incl. sarat-sir.jpg, mentors.jpg, nitesh-jha.jpg)

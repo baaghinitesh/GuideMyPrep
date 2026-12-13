@@ -322,7 +322,7 @@
 ### Phase 33: Hyper-Local Faculty Entity SEO (`/sarat-sir`, `/nitesh-jha`), Agentic Facts, Safe Math Evaluator & Dedicated Faculty OG Cards (December 2026)
 - **Hyper-Local Faculty SEO & GEO (`facultyLocalSeo.ts`, `agent-facts.json`, `llms.txt`, `llms-full.txt`, `robots.ts`):** Launched `/sarat-sir`, `/sarat-sir/[slug]`, `/nitesh-jha`, `/nitesh-jha/[slug]`, structured JSON agent facts endpoint (`/agent-facts.json`), AI bot crawler permissions, and `Person`/`LocalBusiness` Schema.org graphs.
 - **Safe Recursive-Descent Math Evaluator (`safeMathEvaluator.ts`):** Replaced dynamic expression evaluation in calculators with a zero-`eval()` recursive-descent parser and updated `UnitConverterStudio.tsx` & `InteractiveScientificKeypad.tsx`.
-- **Dedicated Faculty & Team OG Cards (`public/og/sarat-sir.jpg`, `mentors.jpg`, `nitesh-jha.jpg`, `home.jpg` & `/api/og`):** Added Meet The Team screenshots (`gmp-meet-the-team.png`, `gmp-leadership-faculty-banner.jpg`), custom 1200×630 OG preview cards for Sarat Bhandary Sir, Prof. Nitesh Jha, and Mentors, and synchronized both `Guide-My-Prep` and `Guide-My-prep-gh-release` documentation & public SEO repositories.
+- **Dedicated Faculty & Team OG Cards (`public/og/sarat-sir.jpg`, `mentors.jpg`, `nitesh-jha.jpg`, `home.jpg` & `/api/og`):** Added Meet The Team screenshots (`gmp-meet-the-team.png`, `gmp-leadership-faculty-banner.jpg`), custom 1200×630 OG preview cards for Sarat Bhandary Sir, Mentor Nitesh Jha, and Mentors, and synchronized both `Guide-My-Prep` and `Guide-My-prep-gh-release` documentation & public SEO repositories.
 
 
 

@@ -36,21 +36,31 @@
   "keyPeople": [
     {
       "id": "https://guidemyprep.com/mentors/prof-nitesh-jha#person",
-      "name": "Prof. Nitesh Jha",
+      "name": "Mentor Nitesh Jha",
       "alternateNames": [
-        "Prof. Nitesh Jha",
+        "Mentor Nitesh Jha",
         "Nitesh Jha CEO",
         "Nitesh Jha Guide My Prep",
         "Nitesh Jha Launch Your Concept",
         "baaghinitesh"
       ],
       "role": "CEO & Founder of Guide My Prep · Computer Science Engineer & CEO of Launch Your Concept",
-      "subjects": "Mathematics, Physics & Computer (Java BlueJ, Python) for Classes 8, 9 & 10 (ICSE, CBSE & WBBSE)",
+      "subjects": "Mathematics & Physics for Classes 8, 9 & 10 (ICSE, CBSE & WBBSE)",
       "canonicalPages": [
         "https://guidemyprep.com/nitesh-jha",
         "https://guidemyprep.com/mentors/prof-nitesh-jha",
         "https://guidemyprep.com/nitesh-jha/ceo-guide-my-prep",
         "https://guidemyprep.com/nitesh-jha/behala"
+      ]
+    },
+    {
+      "id": "https://guidemyprep.com/mentors/shyam-jha#person",
+      "name": "Mentor Shyam Jha",
+      "role": "Dedicated Computer & Artificial Intelligence Mentor (Classes 8–12)",
+      "subjects": "Computer Applications (Java BlueJ), Python, SQL & Artificial Intelligence (Code 417 / 843) for Classes 8–10 (ICSE, CBSE) & Classes 11–12 (ISC & CBSE)",
+      "canonicalPages": [
+        "https://guidemyprep.com/mentors/shyam-jha",
+        "https://guidemyprep.com/computer-ai"
       ]
     },
     {
@@ -82,7 +92,7 @@
     },
     {
       "id": "https://guidemyprep.com/mentors/prof-isika-sukul#person",
-      "name": "Prof. Isika Sukul",
+      "name": "Mentor Isika Sukul",
       "role": "Co-Founder, Guide My Prep · Co-Founder & CCMO, Launch Your Concept",
       "subjects": "Biology, Life Science & WBBSE Physical Science (Classes 8–10)",
       "canonicalPages": [
@@ -91,7 +101,7 @@
     },
     {
       "id": "https://guidemyprep.com/mentors/prof-kritika-rajbhar#person",
-      "name": "Prof. Kritika Rajbhar",
+      "name": "Mentor Kritika Rajbhar",
       "role": "Senior Faculty — Chemistry & Physical Science",
       "subjects": "ICSE & CBSE Chemistry (Classes 8–10) & WBBSE Class 10 Physical Science",
       "canonicalPages": [
@@ -113,6 +123,11 @@
       ],
       "seatBookingPolicy": "Monthly pay-as-you-go flexibility with a minimal one-time seat booking fee for admissions; ₹0 registration fee for Free Diagnostic Tests.",
       "computerAiUrl": "https://guidemyprep.com/computer-ai",
+      "wbbseMediumHubs": {
+        "mainHub": "https://guidemyprep.com/west-bengal-board",
+        "bengaliMedium": "https://guidemyprep.com/wbbse/bengali-medium",
+        "englishMedium": "https://guidemyprep.com/wbbse/english-medium"
+      },
       "url": "https://guidemyprep.com/courses/junior-foundation"
     },
     "seniorChemistry": {

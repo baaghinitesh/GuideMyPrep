@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="./assets/app-screenshots/gmp-meet-the-team.png" alt="Guide My Prep Meet The Team — The Legendary Sarat Bhandary Sir, Prof. Nitesh Jha CEO, Prof. Isika Sukul Co-Founder" width="840" />
+<img src="./assets/app-screenshots/gmp-meet-the-team.png" alt="Guide My Prep Meet The Team — The Legendary Sarat Bhandary Sir, Mentor Nitesh Jha CEO, Mentor Isika Sukul Co-Founder" width="840" />
 
 <br/><br/>
 
-<img src="./assets/app-screenshots/gmp-leadership-faculty-banner.jpg" alt="The Legendary Sarat Bhandary Sir, Prof. Nitesh Jha & Prof. Isika Sukul — Guide My Prep Behala Chowrasta" width="760" />
+<img src="./assets/app-screenshots/gmp-leadership-faculty-banner.jpg" alt="The Legendary Sarat Bhandary Sir, Mentor Nitesh Jha & Mentor Isika Sukul — Guide My Prep Behala Chowrasta" width="760" />
 
 <h3>Guided by Founders, Senior Chemistry Experts &amp; Dedicated Board Faculty</h3>
 
@@ -14,7 +14,7 @@
   <strong>Campus:</strong> 4/5, Dr. Akshay Kumar Paul Road (Shimultala), Behala Chowrasta (Beside National Gems Higher Secondary School), Kolkata – 700034<br/>
   <strong>Mentors Directory:</strong> <a href="https://guidemyprep.com/mentors">guidemyprep.com/mentors</a> ·
   <strong>Sarat Sir Hub:</strong> <a href="https://guidemyprep.com/sarat-sir">guidemyprep.com/sarat-sir</a> ·
-  <strong>Prof. Nitesh Jha Hub:</strong> <a href="https://guidemyprep.com/nitesh-jha">guidemyprep.com/nitesh-jha</a>
+  <strong>Mentor Nitesh Jha Hub:</strong> <a href="https://guidemyprep.com/nitesh-jha">guidemyprep.com/nitesh-jha</a>
 </p>
 
 </div>
@@ -52,30 +52,40 @@
 
 ---
 
-## 2. Prof. Nitesh Jha — CEO & Founder (Guide My Prep & Launch Your Concept)
+## 2. Mentor Nitesh Jha — CEO & Founder (Guide My Prep & Launch Your Concept)
 
 - **Official Profile & Hubs:** [guidemyprep.com/nitesh-jha](https://guidemyprep.com/nitesh-jha) · [Mentor Dossier](https://guidemyprep.com/mentors/prof-nitesh-jha) · [Launch Your Concept Studio](https://guidemyprep.com/development-company)
 - **Credentials:** Computer Science Engineer (`@baaghinitesh`) · CEO & Founder of Guide My Prep · Founder, CEO & Principal Architect of **Launch Your Concept** (`UDYAM-WB-18-0198064`)
-- **Teaching Focus (Classes 8–10 & 11–12 Computer/AI):** **Mathematics, Physics & Computer & AI** across **ICSE** (Selina, ML Aggarwal, BlueJ Java), **CBSE** (NCERT, Python, AI & Coding), and **ISC Class 11–12 Computer & AI**
+- **Teaching Focus (Classes 8–10):** **Mathematics & Physics** across **ICSE** (Selina & ML Aggarwal), **CBSE** (NCERT) & **WBBSE** (Ganit Prakash)
 - **Weekly Classroom Schedule:**
-  - **Monday (`4:00 – 5:30 PM`):** ICSE Classes 8–10 Computer & AI
   - **Tuesday (`5:00 – 8:00 PM`):** ICSE Class 9 Mathematics & Physics
-  - **Wednesday (`4:00 – 5:30 PM` & `8:30 – 10:00 PM`):** CBSE Classes 8–10 Computer & AI · ICSE Class 10 Physics
+  - **Wednesday (`8:30 – 10:00 PM`):** ICSE Class 10 Physics
   - **Saturday (`6:00 – 7:30 PM`):** ICSE Class 10 Mathematics
-  - **Sunday (`6:00 – 9:00 PM` & `9:00 – 11:00 PM`):** ICSE Class 8 Mathematics & Physics · Classes 11–12 ISC & CBSE Computer & AI
+  - **Sunday (`6:00 – 9:00 PM`):** ICSE Class 8 Mathematics & Physics
 
 ---
 
-## 3. Core Board Mentors (Classes 8, 9 & 10)
+## 3. Mentor Shyam Jha — Dedicated Computer & AI Mentor (Classes 8–12)
+
+- **Official Profile & Hub:** [guidemyprep.com/mentors/shyam-jha](https://guidemyprep.com/mentors/shyam-jha) · [Computer & AI Track](https://guidemyprep.com/computer-ai)
+- **Subjects & Scope:** **Computer Applications (Java BlueJ)**, **Python**, **SQL** & **Artificial Intelligence (CBSE Code 417 / 843)** across Classes 8–10 (ICSE & CBSE) and Classes 11–12 (ISC & CBSE)
+- **Weekly Classroom Schedule:**
+  - **Monday (`4:00 – 5:30 PM`):** ICSE Classes 8–10 Computer & AI
+  - **Wednesday (`4:00 – 5:30 PM`):** CBSE Classes 8–10 Computer & AI (AI only, Comp only, or both)
+  - **Sunday (`9:00 – 11:00 PM`):** ISC & CBSE Classes 11–12 Computer & AI (Unified Batch)
+
+---
+
+## 4. Core Board Mentors (Classes 8, 9 & 10)
 
 | Faculty Member | Role | Subjects & Boards | Schedule & Direct Link |
 |---|---|---|---|
-| **Prof. Isika Sukul** | Co-Founder, Guide My Prep · Co-Founder & CCMO, Launch Your Concept | **Biology** (ICSE Cl 8–10) | Mon 7–8:30 PM (Cl 9) · Wed 7–8:30 PM (Cl 8) · Fri 7–8:30 PM (Cl 10) · [Profile](https://guidemyprep.com/mentors/prof-isika-sukul) |
-| **Prof. Kritika Rajbhar** | Senior Faculty — Chemistry & Physical Science | **Chemistry** (ICSE Cl 8–10) | Mon 5:30–7 PM (Cl 9) · Wed 5:30–7 PM (Cl 8) · Fri 5:30–7 PM (Cl 10) · [Profile](https://guidemyprep.com/mentors/prof-kritika-rajbhar) |
+| **Mentor Isika Sukul** | Co-Founder, Guide My Prep · Co-Founder & CCMO, Launch Your Concept | **Biology** (ICSE Cl 8–10) | Mon 7–8:30 PM (Cl 9) · Wed 7–8:30 PM (Cl 8) · Fri 7–8:30 PM (Cl 10) · [Profile](https://guidemyprep.com/mentors/prof-isika-sukul) |
+| **Mentor Kritika Rajbhar** | Senior Faculty — Chemistry & Physical Science | **Chemistry** (ICSE Cl 8–10) | Mon 5:30–7 PM (Cl 9) · Wed 5:30–7 PM (Cl 8) · Fri 5:30–7 PM (Cl 10) · [Profile](https://guidemyprep.com/mentors/prof-kritika-rajbhar) |
 
 ---
 
-## 4. Open Graph & Social Preview Cards
+## 5. Open Graph & Social Preview Cards
 
 <div align="center">
   <a href="https://guidemyprep.com/sarat-sir">

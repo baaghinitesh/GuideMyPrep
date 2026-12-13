@@ -6,7 +6,7 @@
 
 Guide My Prep systematically indexes tens of thousands of high-intent educational landing pages using Next.js 16 App Router catch-all dynamic routes (`[...segments]`):
 - `/sarat-sir` & `/sarat-sir/[slug]` (The Legendary Sarat Bhandary Sir — Class 11–12 Chemistry hyper-local Behala hubs)
-- `/nitesh-jha` & `/nitesh-jha/[slug]` (Prof. Nitesh Jha CEO & Founder hyper-local & studio entity hubs)
+- `/nitesh-jha` & `/nitesh-jha/[slug]` (Mentor Nitesh Jha CEO & Founder hyper-local & studio entity hubs)
 - `/mentors` & `/mentors/[slug]` (Faculty dossiers & weekly schedule pages)
 - `/coaching-in/[locality]` (177 serviceable PIN codes across 0–25 km South Kolkata, Howrah & Hooghly)
 - `/announcements/[slug]/[boardClass]` (Exam booster & circular pSEO matrix)
@@ -36,7 +36,7 @@ Every dynamic template automatically injects validated JSON-LD microdata into th
 ## 3. Static & Dynamic Edge OG Image Generation (`/og/*.jpg` & `/api/og`)
 
 Social media platforms (WhatsApp, X/Twitter, LinkedIn, Facebook) render custom 1200x630px social preview cards served from pre-rendered static cards (`public/og/*.jpg` including `home.jpg`, `sarat-sir.jpg`, `nitesh-jha.jpg`, `mentors.jpg`) and on-demand Edge generation via `app/api/og/route.tsx` (`sharp` + `ImageResponse`):
-- **Faculty & Team Cards:** Dedicated portrait & team preview cards for **The Legendary Sarat Bhandary Sir**, **Prof. Nitesh Jha (CEO)**, and **Meet The Team**.
+- **Faculty & Team Cards:** Dedicated portrait & team preview cards for **The Legendary Sarat Bhandary Sir**, **Mentor Nitesh Jha (CEO)**, and **Meet The Team**.
 - **Subject & Board Accents:** CBSE Gold, ICSE Emerald, WBBSE Sapphire, ISC & WBCHSE Senior Chemistry.
 - **Mathematical Formula Preview:** Renders formatted mathematical equations directly on the social image.
 - **Branding:** Official Guide My Prep seal, Launch Your Concept studio mark, and Behala Chowrasta address.

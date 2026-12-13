@@ -79,23 +79,23 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 
 ### 4.1 ICSE, CBSE & Computer & AI Cohorts
 
-| Class | Day | Time Slot | Subject | Professor | Duration |
+| Class | Day | Time Slot | Subject | Mentor | Duration |
 |---|---|---|---|---|---|
-| **Class 8–10 (ICSE)** | Monday | 4:00 PM – 5:30 PM | **Computer & AI** *(ICSE Batch)* | Prof. Nitesh Jha | 1.5 hrs |
-| **Class 8–10 (CBSE)** | Wednesday | 4:00 PM – 5:30 PM | **Computer & AI** *(AI / Computer / Both)* | Prof. Nitesh Jha | 1.5 hrs |
-| **Class 11 & 12 (ISC & CBSE)** | Sunday | 9:00 PM – 11:00 PM | **Computer & AI** *(Unified Senior Batch)* | Prof. Nitesh Jha | 2.0 hrs |
-| **Class 8 (ICSE)** | Wednesday | 5:30 PM – 7:00 PM | Chemistry | Prof. Kritika Rajbhar | 1.5 hrs |
-| **Class 8 (ICSE)** | Wednesday | 7:00 PM – 8:30 PM | Biology | Prof. Isika Sukul | 1.5 hrs |
-| **Class 8 (ICSE)** | Sunday | 6:00 PM – 7:30 PM | Mathematics | Prof. Nitesh Jha | 1.5 hrs |
-| **Class 8 (ICSE)** | Sunday | 7:30 PM – 9:00 PM | Physics | Prof. Nitesh Jha | 1.5 hrs |
-| **Class 9 (ICSE)** | Monday | 5:30 PM – 7:00 PM | Chemistry | Prof. Kritika Rajbhar | 1.5 hrs |
-| **Class 9 (ICSE)** | Monday | 7:00 PM – 8:30 PM | Biology | Prof. Isika Sukul | 1.5 hrs |
-| **Class 9 (ICSE)** | Tuesday | 5:00 PM – 6:30 PM | Mathematics | Prof. Nitesh Jha | 1.5 hrs |
-| **Class 9 (ICSE)** | Tuesday | 6:30 PM – 8:00 PM | Physics | Prof. Nitesh Jha | 1.5 hrs |
-| **Class 10 (ICSE)** | Wednesday | 8:30 PM – 10:00 PM | Physics | Prof. Nitesh Jha | 1.5 hrs |
-| **Class 10 (ICSE)** | Friday | 5:30 PM – 7:00 PM | Chemistry | Prof. Kritika Rajbhar | 1.5 hrs |
-| **Class 10 (ICSE)** | Friday | 7:00 PM – 8:30 PM | Biology | Prof. Isika Sukul | 1.5 hrs |
-| **Class 10 (ICSE)** | Saturday | 6:00 PM – 7:30 PM | Mathematics | Prof. Nitesh Jha | 1.5 hrs |
+| **Class 8–10 (ICSE)** | Monday | 4:00 PM – 5:30 PM | **Computer & AI** *(ICSE Batch)* | Mentor Shyam Jha | 1.5 hrs |
+| **Class 8–10 (CBSE)** | Wednesday | 4:00 PM – 5:30 PM | **Computer & AI** *(AI / Computer / Both)* | Mentor Shyam Jha | 1.5 hrs |
+| **Class 11 & 12 (ISC & CBSE)** | Sunday | 9:00 PM – 11:00 PM | **Computer & AI** *(Unified Senior Batch)* | Mentor Shyam Jha | 2.0 hrs |
+| **Class 8 (ICSE)** | Wednesday | 5:30 PM – 7:00 PM | Chemistry | Mentor Kritika Rajbhar | 1.5 hrs |
+| **Class 8 (ICSE)** | Wednesday | 7:00 PM – 8:30 PM | Biology | Mentor Isika Sukul | 1.5 hrs |
+| **Class 8 (ICSE)** | Sunday | 6:00 PM – 7:30 PM | Mathematics | Mentor Nitesh Jha | 1.5 hrs |
+| **Class 8 (ICSE)** | Sunday | 7:30 PM – 9:00 PM | Physics | Mentor Nitesh Jha | 1.5 hrs |
+| **Class 9 (ICSE)** | Monday | 5:30 PM – 7:00 PM | Chemistry | Mentor Kritika Rajbhar | 1.5 hrs |
+| **Class 9 (ICSE)** | Monday | 7:00 PM – 8:30 PM | Biology | Mentor Isika Sukul | 1.5 hrs |
+| **Class 9 (ICSE)** | Tuesday | 5:00 PM – 6:30 PM | Mathematics | Mentor Nitesh Jha | 1.5 hrs |
+| **Class 9 (ICSE)** | Tuesday | 6:30 PM – 8:00 PM | Physics | Mentor Nitesh Jha | 1.5 hrs |
+| **Class 10 (ICSE)** | Wednesday | 8:30 PM – 10:00 PM | Physics | Mentor Nitesh Jha | 1.5 hrs |
+| **Class 10 (ICSE)** | Friday | 5:30 PM – 7:00 PM | Chemistry | Mentor Kritika Rajbhar | 1.5 hrs |
+| **Class 10 (ICSE)** | Friday | 7:00 PM – 8:30 PM | Biology | Mentor Isika Sukul | 1.5 hrs |
+| **Class 10 (ICSE)** | Saturday | 6:00 PM – 7:30 PM | Mathematics | Mentor Nitesh Jha | 1.5 hrs |
 | **Class 8 (CBSE)** | Sunday | 11:00 AM – 1:30 PM | Math & Physics | CBSE Faculty | 2.5 hrs |
 | **Class 8 (CBSE)** | Sunday | 3:00 PM – 4:30 PM | Chemistry | CBSE Faculty | 1.5 hrs |
 | **Class 8 (CBSE)** | Sunday | 4:30 PM – 6:00 PM | Biology | CBSE Faculty | 1.5 hrs |
@@ -108,7 +108,7 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 
 ### 4.2 West Bengal Board (WBBSE) Cohorts
 
-| Class | Day | Time Slot | Subject | Professor | Duration |
+| Class | Day | Time Slot | Subject | Mentor | Duration |
 |---|---|---|---|---|---|
 | **Class 8 (WBBSE)** | Wednesday | 7:00 AM – 9:30 AM | Science | WBBSE Faculty | 2.5 hrs |
 | **Class 8 (WBBSE)** | Saturday | 1:30 PM – 3:00 PM | Mathematics | WBBSE Faculty | 1.5 hrs |
@@ -119,7 +119,7 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 
 ### 4.3 Classes 11 & 12 ONLY Chemistry — The Legendary Sarat Bhandary Sir (ISC, CBSE & WBCHSE)
 
-| Class | Day | Time Slot | Subject Focus | Professor | Duration |
+| Class | Day | Time Slot | Subject Focus | Mentor | Duration |
 |---|---|---|---|---|---|
 | **Class 11 (ISC + CBSE + WBCHSE)** | Thursday | 5:00 PM – 6:30 PM | Chemistry (Physical & Core Foundations) | **The Legendary Sarat Bhandary Sir** | 1.5 hrs |
 | **Class 12 (ISC + CBSE + WBCHSE)** | Thursday | 6:30 PM – 8:00 PM | Chemistry (Electrochemistry & Solutions) | **The Legendary Sarat Bhandary Sir** | 1.5 hrs |
@@ -139,12 +139,13 @@ Traditional Kolkata coaching centers crowd 60–100+ students into a room, deman
 
 ## 5. Dedicated Faculty Team
 
-| Professor | Subjects & Board Coverage | Weekly Teaching Schedule |
+| Mentor | Subjects & Board Coverage | Weekly Teaching Schedule |
 |---|---|---|
 | **The Legendary Sarat Bhandary Sir** | **ONLY Chemistry** (Physical, Organic & Inorganic) — Classes 11 & 12 (**ISC, CBSE & WBCHSE**) | Thu Eve & Sat Morning reserved windows · [Sarat Sir Hub](https://guidemyprep.com/sarat-sir) |
-| **Prof. Nitesh Jha (CEO)** | Mathematics, Physics & **Computer & AI** (ICSE Cl 8–10, CBSE Cl 8–10, ISC & CBSE Cl 11–12) | Mon 4–5:30 PM (ICSE Comp & AI) · Wed 4–5:30 PM (CBSE Comp & AI) · Tue 5–8 PM (ICSE Cl 9) · Wed 8:30–10 PM & Sat 6–7:30 PM (ICSE Cl 10) · Sun 6–9 PM (ICSE Cl 8) · Sun 9–11 PM (Cl 11–12 Comp & AI) · [Nitesh Jha Hub](https://guidemyprep.com/nitesh-jha) |
-| **Prof. Isika Sukul** | Biology / Life Science (ICSE Cl 8–10) | Mon 7–8:30 PM (ICSE Cl 9) · Wed 7–8:30 PM (ICSE Cl 8) · Fri 7–8:30 PM (ICSE Cl 10) |
-| **Prof. Kritika Rajbhar** | Chemistry (ICSE Cl 8–10) | Mon 5:30–7 PM (ICSE Cl 9) · Wed 5:30–7 PM (ICSE Cl 8) · Fri 5:30–7 PM (ICSE Cl 10) |
+| **Mentor Nitesh Jha (CEO)** | Mathematics & Physics (ICSE, CBSE & WBBSE Classes 8–10) | Tue 5–8 PM (ICSE Cl 9) · Wed 8:30–10 PM & Sat 6–7:30 PM (ICSE Cl 10) · Sun 6–9 PM (ICSE Cl 8) · [Nitesh Jha Hub](https://guidemyprep.com/nitesh-jha) |
+| **Mentor Shyam Jha** | **Computer & AI** (ICSE Cl 8–10 Java BlueJ, CBSE Cl 8–10 AI 417 & Comp, ISC/CBSE Cl 11–12) | Mon 4–5:30 PM (ICSE Cl 8–10) · Wed 4–5:30 PM (CBSE Cl 8–10) · Sun 9–11 PM (Cl 11–12 ISC & CBSE) · [Mentor Profile](https://guidemyprep.com/mentors/shyam-jha) |
+| **Mentor Isika Sukul** | Biology / Life Science (ICSE Cl 8–10) | Mon 7–8:30 PM (ICSE Cl 9) · Wed 7–8:30 PM (ICSE Cl 8) · Fri 7–8:30 PM (ICSE Cl 10) |
+| **Mentor Kritika Rajbhar** | Chemistry (ICSE Cl 8–10) | Mon 5:30–7 PM (ICSE Cl 9) · Wed 5:30–7 PM (ICSE Cl 8) · Fri 5:30–7 PM (ICSE Cl 10) |
 
 ---
 
