@@ -12,6 +12,7 @@
   <link rel="alternate" type="text/markdown" href="https://guidemyprep.com/llms-full.txt" title="Guide My Prep Full Agentic Knowledge Base" />
   <link rel="alternate" type="application/json" href="https://guidemyprep.com/agent-facts.json" title="Guide My Prep Agent Facts JSON" />
   <link rel="sitemap" type="application/xml" href="https://guidemyprep.com/sitemap.xml" />
+  <link rel="icon" href="./assets/logos/guide-my-prep-icon.png" type="image/png" />
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
@@ -34,7 +35,7 @@
   <meta name="twitter:description" content="Classes 8–10 (ICSE, CBSE, WBBSE), Computer &amp; AI (Cl 8–12) &amp; Class 11–12 Chemistry at Behala Chowrasta, Kolkata 700034." />
   <meta name="twitter:image" content="https://guidemyprep.com/og/home.jpg" />
 
-  <!-- Schema.org Structured Data -->
+  <!-- Schema.org Structured Data (Linked 1:1 with guidemyprep.com) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -75,7 +76,8 @@
           "https://x.com/guidemyprep",
           "https://www.facebook.com/share/18bSB6zFcG/",
           "https://prepguide.launchyourconcept.com/",
-          "https://www.launchyourconcept.com/"
+          "https://www.launchyourconcept.com/",
+          "https://github.com/baaghinitesh/GuideMyPrep"
         ]
       },
       {
@@ -146,100 +148,401 @@
   }
   </script>
   <style>
-    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 0; background: #EEF2F6; color: #0F224A; line-height: 1.6; }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 32px 20px 64px; }
-    .card { background: #FFFFFF; border: 1px solid #DCE4F0; border-radius: 16px; padding: 28px; margin-bottom: 24px; box-shadow: 0 8px 24px rgba(15,34,74,0.06); }
-    .btn { display: inline-block; padding: 11px 18px; border-radius: 7px; text-decoration: none; font-weight: 700; margin: 6px 8px 6px 0; font-size: 14px; }
-    .btn-primary { background: #0685AE; color: #FFFFFF; }
-    .btn-gold { background: #D97706; color: #FFFFFF; }
-    .btn-dark { background: #0F224A; color: #FFFFFF; }
-    .btn-emerald { background: #059669; color: #FFFFFF; }
-    img { max-width: 100%; height: auto; border-radius: 12px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
-    .pill { display: inline-block; background: #E0F2FE; color: #0369A1; font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; text-transform: uppercase; letter-spacing: 0.04em; }
+    :root {
+      --navy: #071936;
+      --navy-mid: #0C2B54;
+      --teal: #0685AE;
+      --teal-dark: #055E80;
+      --gold: #FCC222;
+      --amber: #D97706;
+      --emerald: #059669;
+      --bg: #F1F5F9;
+      --card: #FFFFFF;
+      --text: #0F172A;
+      --muted: #475569;
+      --border: #DCE4F0;
+    }
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+    a { color: #0369A1; font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Friendly Redirect Notice Bar for Visitors Landing by Mistake */
+    .app-redirect-bar {
+      background: linear-gradient(90deg, #071936 0%, #064E6E 55%, #0685AE 100%);
+      color: #FFFFFF;
+      padding: 12px 20px;
+      border-bottom: 3px solid var(--gold);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: 0 6px 20px rgba(7, 25, 54, 0.22);
+    }
+    .app-redirect-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .app-redirect-msg { display: flex; align-items: center; gap: 10px; font-size: 14px; flex-wrap: wrap; }
+    .app-redirect-pill {
+      background: rgba(252, 194, 34, 0.18);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .app-redirect-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 10px 16px; border-radius: 7px; text-decoration: none !important;
+      font-weight: 800; font-size: 13.5px; transition: transform 0.15s ease, opacity 0.15s ease;
+      cursor: pointer; border: 1px solid transparent;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.95; }
+    .btn-gold { background: var(--gold); color: var(--navy); }
+    .btn-primary { background: var(--teal); color: #FFFFFF; }
+    .btn-dark { background: var(--navy); color: #FFFFFF; }
+    .btn-emerald { background: var(--emerald); color: #FFFFFF; }
+    .btn-ghost { background: rgba(255,255,255,0.12); color: #FFFFFF; border-color: rgba(255,255,255,0.28); }
+    .btn-outline { background: #F8FAFC; color: var(--navy); border-color: var(--border); }
+
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 26px 20px 64px; }
+
+    /* Hero Section */
+    .hero-card {
+      background: linear-gradient(135deg, #071936 0%, #0C2B54 58%, #065E80 100%);
+      color: #FFFFFF;
+      border-radius: 20px;
+      padding: 32px;
+      margin-bottom: 24px;
+      border: 1px solid rgba(252, 194, 34, 0.35);
+      box-shadow: 0 16px 36px rgba(7, 25, 54, 0.18);
+    }
+    .hero-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; margin-bottom: 18px; }
+    .hero-logo-box { background: #FFFFFF; padding: 8px 14px; border-radius: 12px; display: inline-flex; align-items: center; }
+    .hero-badge {
+      background: rgba(252, 194, 34, 0.16); border: 1px solid var(--gold); color: var(--gold);
+      font-size: 12px; font-weight: 800; padding: 5px 12px; border-radius: 999px; letter-spacing: 0.04em;
+    }
+    .hero-card h1 { font-size: clamp(1.65rem, 3vw, 2.35rem); line-height: 1.18; margin: 0 0 12px; font-weight: 900; }
+    .hero-card p { color: rgba(255, 255, 255, 0.9); max-width: 860px; margin: 0 0 14px; }
+    .hero-notice-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin: 16px 0 20px;
+      font-size: 14px;
+    }
+    .hero-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-top: 22px; }
+    .hero-stat { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); border-radius: 12px; padding: 12px 14px; }
+    .hero-stat strong { display: block; font-size: 16px; color: var(--gold); }
+    .hero-stat span { font-size: 12.5px; color: rgba(255,255,255,0.85); }
+
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 26px; margin-bottom: 22px; box-shadow: 0 6px 18px rgba(15,23,42,0.05); }
+    .card h2 { margin: 0 0 10px; font-size: 1.35rem; color: var(--navy); }
+    .muted { color: var(--muted); font-size: 14px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 18px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+
+    .highlight-box { background: #F8FAFC; border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+    .highlight-box h3 { margin: 0 0 8px; font-size: 1.05rem; color: var(--navy); }
+    .tag { display: inline-block; font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px; margin-bottom: 8px; text-transform: uppercase; }
+    .tag-blue { background: #E0F2FE; color: #0369A1; }
+    .tag-gold { background: #FEF3C7; color: #B45309; }
+    .tag-green { background: #D1FAE5; color: #065F46; }
+    .tag-purple { background: #EDE9FE; color: #5B21B6; }
+
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; }
+    th, td { padding: 11px 12px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { background: #F8FAFC; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .table-wrap { overflow-x: auto; }
+
+    .poster-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-top: 14px; }
+    .poster-card { background: #F8FAFC; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+    .poster-card img { width: 100%; height: auto; display: block; }
+    .poster-meta { padding: 12px 14px; font-size: 13px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+
     ul { padding-left: 18px; margin: 10px 0 0; }
-    li { margin-bottom: 7px; }
-    a { color: #0369A1; font-weight: 600; }
-    .muted { color: #475569; font-size: 14px; }
+    li { margin-bottom: 7px; font-size: 14.5px; }
+
+    .footer { background: var(--navy); color: #E2E8F0; border-radius: 18px; padding: 24px 28px; margin-top: 12px; border-top: 4px solid var(--gold); }
+    .footer a { color: var(--gold); }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <!-- Primary Guide My Prep Hero -->
-    <section class="card">
-      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
-        <img src="./assets/logos/guide-my-prep-logo.png" alt="Guide My Prep Official Logo" width="210" />
-        <span class="pill">Official Coaching Portal · Behala, Kolkata (700034)</span>
+  <!-- Sticky Redirect / Welcome Banner for Visitors -->
+  <div class="app-redirect-bar" role="region" aria-label="Official Website Redirect">
+    <div class="app-redirect-inner">
+      <div class="app-redirect-msg">
+        <span class="app-redirect-pill">Public Docs &amp; GitHub Showcase</span>
+        <span>Looking for the main <strong>Guide My Prep</strong> live app, admissions, or student portal?</span>
       </div>
-      <h1>Guide My Prep — Official Website &amp; Behala Study Ecosystem</h1>
-      <p><strong>4/5, Dr. Akshay Kumar Paul Road (Shimultala), beside National Gems Higher Secondary School, Behala Chowrasta, Kolkata – 700034</strong></p>
+      <div class="app-redirect-actions">
+        <a class="btn btn-gold" href="https://guidemyprep.com/">Open Official App (guidemyprep.com) →</a>
+        <a class="btn btn-ghost" href="https://guidemyprep.com/portal">Student Portal</a>
+        <a class="btn btn-ghost" href="https://prepguide.launchyourconcept.com/">Free Tests App</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <!-- Primary Hero -->
+    <section class="hero-card">
+      <div class="hero-top">
+        <div class="hero-logo-box">
+          <img src="./assets/logos/guide-my-prep-logo.png" alt="Guide My Prep Official Logo" width="185" />
+        </div>
+        <span class="hero-badge">Behala Chowrasta · Kolkata – 700034 · Classes 8–12</span>
+      </div>
+
+      <h1>Guide My Prep — Official Coaching App &amp; Behala Study Ecosystem</h1>
       <p>
-        Board-segregated coaching for <strong>Classes 8, 9 &amp; 10</strong> (<strong>ICSE · CBSE · WBBSE</strong> from ₹600/subject/month · flat 20% off combined subjects + up to 40% off pre-registration),
-        <strong>Computer &amp; AI</strong> for Classes 8–10 &amp; 11–12 (<strong>40% assured discount</strong> for both AI &amp; Computer), and
-        <strong>Classes 11 &amp; 12 Chemistry</strong> by <strong>The Legendary Sarat Bhandary Sir</strong> (₹1,000/student/month).
+        <strong>Campus:</strong> 4/5, Dr. Akshay Kumar Paul Road (Shimultala), beside National Gems Higher Secondary School, Behala Chowrasta, Kolkata – 700034.<br />
+        Board-segregated classroom batches for <strong>Classes 8, 9 &amp; 10</strong> (<strong>ICSE · CBSE · WBBSE</strong>),
+        dedicated <strong>Computer &amp; AI</strong> batches for <strong>Classes 8–12</strong>, and <strong>Classes 11 &amp; 12 Chemistry</strong> by <strong>The Legendary Sarat Bhandary Sir</strong>.
       </p>
-      <p class="muted">
-        <strong>Fee Policy:</strong> Monthly pay-as-you-go flexibility with a minimal one-time seat booking fee for batch admissions · <strong>₹0 registration fee for Free Diagnostic Tests</strong>.
-      </p>
-      <p>
-        <a class="btn btn-primary" href="https://guidemyprep.com/">Visit Main Website (guidemyprep.com)</a>
-        <a class="btn btn-gold" href="https://guidemyprep.com/computer-ai">Computer &amp; AI (40% Off Both)</a>
-        <a class="btn btn-dark" href="https://guidemyprep.com/timetable">Live Weekly Timetable</a>
-        <a class="btn btn-dark" href="https://guidemyprep.com/admissions">Admissions &amp; Fee Calculator</a>
+
+      <div class="hero-notice-box">
+        <strong>Landed here from GitHub or search?</strong> This page is the open GitHub Pages overview of <strong>Guide My Prep</strong>.
+        For live seat availability, online admissions, fee calculator, student/parent portal, and CBT mock tests, jump straight to our main web app at
+        <a href="https://guidemyprep.com/" style="color:#FCC222;text-decoration:underline;">https://guidemyprep.com/</a>.
+      </div>
+
+      <div>
+        <a class="btn btn-gold" href="https://guidemyprep.com/">Go to Main App (guidemyprep.com) →</a>
+        <a class="btn btn-primary" href="https://guidemyprep.com/admissions">Admissions (Up to 40% Off Pre-Reg)</a>
         <a class="btn btn-emerald" href="https://guidemyprep.com/free-test">Free Diagnostic Test (₹0 Fee)</a>
-      </p>
-      <img src="./assets/app-screenshots/gmp-meet-the-team.png" alt="Guide My Prep Leadership — Sarat Bhandary Sir, Prof. Nitesh Jha &amp; Prof. Isika Sukul" />
+        <a class="btn btn-ghost" href="https://guidemyprep.com/computer-ai">Computer &amp; AI (40% Off Both)</a>
+        <a class="btn btn-ghost" href="https://guidemyprep.com/timetable">Weekly Timetable</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong>Classes 8–10 Combos</strong>
+          <span>Flat 20% OFF + FREE Printed Notes · Up to 40% OFF Pre-Registration</span>
+        </div>
+        <div class="hero-stat">
+          <strong>Computer &amp; AI (Cl 8–12)</strong>
+          <span>40% Assured Discount when enrolled in BOTH AI &amp; Computer</span>
+        </div>
+        <div class="hero-stat">
+          <strong>Pay-As-You-Go Billing</strong>
+          <span>Monthly flexibility + minimal seat booking fee · ₹0 fee for Free Tests</span>
+        </div>
+        <div class="hero-stat">
+          <strong>Free Digital Ecosystem</strong>
+          <span>3,000+ PrepGuide Tests · 550+ Formulas · 62 STEM Calculators</span>
+        </div>
+      </div>
     </section>
 
-    <!-- Core Board Tracks & Faculty Backlinks -->
-    <section class="card grid">
-      <div>
-        <h2>Board Tracks &amp; Class Hubs</h2>
-        <ul>
-          <li><a href="https://guidemyprep.com/icse">ICSE Board (Classes 8–10)</a> — Physics, Chemistry, Math, Biology &amp; Computer/AI</li>
-          <li><a href="https://guidemyprep.com/cbse">CBSE Board (Classes 8–12)</a> — Cl 8–10 All Subjects + Cl 11–12 Chemistry &amp; Computer/AI</li>
-          <li><a href="https://guidemyprep.com/wbbse">WBBSE Madhyamik (Classes 8–10)</a> — Morning &amp; Weekend Science &amp; Mathematics</li>
-          <li><a href="https://guidemyprep.com/isc">ISC Senior Secondary (Cl 11–12)</a> &amp; <a href="https://guidemyprep.com/wbchse">WBCHSE HS Chemistry</a></li>
-          <li><a href="https://guidemyprep.com/computer-ai">Computer &amp; AI (Classes 8–12)</a> — ICSE (Mon 4–5:30 PM), CBSE (Wed 4–5:30 PM), Cl 11–12 (Sun 9–11 PM)</li>
-          <li><a href="https://guidemyprep.com/courses">All Courses &amp; Syllabi</a> · <a href="https://guidemyprep.com/batches">Live Micro-Batches</a></li>
-        </ul>
+    <!-- Main Programs & Pricing Summary -->
+    <section class="card">
+      <h2>Programs, Pricing &amp; Offers (Classes 8–12)</h2>
+      <p class="muted">
+        <strong>Admission Fee Policy:</strong> Monthly pay-as-you-go flexibility with a minimal one-time seat booking fee for batch enrollment.
+        <strong>Free Diagnostic &amp; Scholarship Tests:</strong> Strictly <strong>₹0 registration fee</strong>.
+      </p>
+      <div class="grid-3" style="margin-top:16px;">
+        <div class="highlight-box">
+          <span class="tag tag-blue">Classes 8–10 · ICSE, CBSE &amp; WBBSE</span>
+          <h3>Board Mastery &amp; Combos</h3>
+          <p class="muted">Class 8: ₹600/sub/mo (+₹50 notes) · Classes 9–10: ₹700/sub/mo (+₹50 notes).</p>
+          <ul>
+            <li><strong>Combined Subjects:</strong> Flat <strong>20% OFF</strong> + ₹0 FREE printed notes</li>
+            <li><strong>Pre-Registration 2027–28:</strong> Up to <strong>40% OFF</strong> tuition</li>
+            <li><strong>Merit Test (2026–27):</strong> Up to <strong>40% OFF</strong> via ₹0 Diagnostic Test</li>
+          </ul>
+          <p style="margin-top:12px;"><a href="https://guidemyprep.com/courses">Explore Courses &amp; Combos →</a></p>
+        </div>
+
+        <div class="highlight-box">
+          <span class="tag tag-purple">Classes 8–10 &amp; 11–12 · ICSE/ISC &amp; CBSE</span>
+          <h3>Computer &amp; AI Program</h3>
+          <p class="muted">Same monthly fee as core subjects (₹600 Cl 8 · ₹700 Cl 9–10 · ₹1,000 Cl 11–12).</p>
+          <ul>
+            <li><strong>ICSE (Cl 8–10):</strong> Mon 4:00–5:30 PM (Computer &amp; Java)</li>
+            <li><strong>CBSE (Cl 8–10):</strong> Wed 4:00–5:30 PM (AI only, Comp only, or both)</li>
+            <li><strong>Cl 11–12 (ISC &amp; CBSE):</strong> Sun 9:00–11:00 PM unified batch</li>
+            <li><strong>Both AI + Computer:</strong> <strong>40% Assured Discount!</strong></li>
+          </ul>
+          <p style="margin-top:12px;"><a href="https://guidemyprep.com/computer-ai">View Computer &amp; AI Details →</a></p>
+        </div>
+
+        <div class="highlight-box">
+          <span class="tag tag-gold">Classes 11 &amp; 12 · ISC, CBSE &amp; WBCHSE</span>
+          <h3>Senior Secondary Chemistry</h3>
+          <p class="muted">Mentored by <strong>The Legendary Sarat Bhandary Sir</strong> at Behala Flagship.</p>
+          <ul>
+            <li>Physical, Organic &amp; Inorganic Chemistry</li>
+            <li><strong>Fee:</strong> ₹1,000 / student / month</li>
+            <li>Thursday Evening &amp; Saturday Morning dedicated windows</li>
+          </ul>
+          <p style="margin-top:12px;"><a href="https://guidemyprep.com/sarat-sir">Visit Sarat Sir Hub →</a></p>
+        </div>
       </div>
+    </section>
+
+    <!-- Live Weekly Timetable Matrix -->
+    <section class="card">
+      <h2>Updated Weekly Timetable (Monday – Sunday)</h2>
+      <p class="muted">Full interactive board &amp; class filter live on <a href="https://guidemyprep.com/timetable">guidemyprep.com/timetable</a>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Morning (7:00–9:30 AM)</th>
+              <th>4:00–5:30 PM</th>
+              <th>5:30–7:00 PM</th>
+              <th>7:00–8:30 PM</th>
+              <th>8:30–10:00 PM / Late</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Monday</strong></td>
+              <td>Cl 10 WBBSE Science</td>
+              <td><strong>Computer &amp; AI (Cl 8–10 ICSE)</strong></td>
+              <td>Cl 9 ICSE Chemistry</td>
+              <td>Cl 9 ICSE Biology</td>
+              <td>Cl 10 CBSE Biology</td>
+            </tr>
+            <tr>
+              <td><strong>Tuesday</strong></td>
+              <td>Cl 9 WBBSE Science</td>
+              <td>Test (4:00–5:00 PM · 1 hr)</td>
+              <td>Cl 9 ICSE Math (5:00–6:30 PM)</td>
+              <td>Cl 9 ICSE Physics (6:30–8:00 PM)</td>
+              <td>Cl 10 CBSE Physics &amp; Math (8:00–10:00 PM)</td>
+            </tr>
+            <tr>
+              <td><strong>Wednesday</strong></td>
+              <td>Cl 8 WBBSE Science</td>
+              <td><strong>Computer &amp; AI (Cl 8–10 CBSE)</strong></td>
+              <td>Cl 8 ICSE Chemistry</td>
+              <td>Cl 8 ICSE Biology</td>
+              <td>Cl 10 ICSE Physics</td>
+            </tr>
+            <tr>
+              <td><strong>Thursday</strong></td>
+              <td>Cl 10 WBBSE Math</td>
+              <td>Test</td>
+              <td colspan="3">Senior Chemistry Reserve Window (Sarat Sir)</td>
+            </tr>
+            <tr>
+              <td><strong>Friday</strong></td>
+              <td>Cl 9 WBBSE Math</td>
+              <td>TEST</td>
+              <td>Cl 10 ICSE Chemistry</td>
+              <td>Cl 10 ICSE Biology</td>
+              <td>Cl 9 CBSE Biology</td>
+            </tr>
+            <tr>
+              <td><strong>Saturday</strong></td>
+              <td colspan="2">Senior Chemistry Reserve Window (6:30 AM–1:30 PM) · 1:30–3 PM Cl 8 WBBSE Math · 3–4:30 PM Cl 9 CBSE Chem</td>
+              <td>Cl 10 CBSE Chemistry (4:30–6:00 PM)</td>
+              <td>Cl 10 ICSE Math (6:00–7:30 PM)</td>
+              <td>Cl 9 CBSE Math &amp; Physics (7:30–11:00 PM)</td>
+            </tr>
+            <tr>
+              <td><strong>Sunday</strong></td>
+              <td colspan="2">11:00 AM–1:30 PM Cl 8 CBSE Math &amp; Phy · 1:30–3:00 PM Test · 3–6 PM Cl 8 CBSE Chem &amp; Bio</td>
+              <td>Cl 8 ICSE Math (6:00–7:30 PM)</td>
+              <td>Cl 8 ICSE Physics (7:30–9:00 PM)</td>
+              <td><strong>Computer &amp; AI Cl 11–12 (9:00–11:00 PM · ISC &amp; CBSE)</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Service Posters Preview -->
+    <section class="card">
+      <h2>Official Service Brochures &amp; Posters</h2>
+      <p class="muted">Updated posters hosted cleanly for every board, class, Computer &amp; AI, and Free Diagnostic Test:</p>
+      <div class="poster-grid">
+        <div class="poster-card">
+          <a href="https://guidemyprep.com/icse/class-10"><img src="./assets/services/icse-class-10.jpg" alt="ICSE Class 10 Brochure Poster" loading="lazy" /></a>
+          <div class="poster-meta"><strong>ICSE Class 10</strong><a href="https://guidemyprep.com/icse/class-10">Open →</a></div>
+        </div>
+        <div class="poster-card">
+          <a href="https://guidemyprep.com/cbse/class-10"><img src="./assets/services/cbse-class-10.jpg" alt="CBSE Class 10 Brochure Poster" loading="lazy" /></a>
+          <div class="poster-meta"><strong>CBSE Class 10</strong><a href="https://guidemyprep.com/cbse/class-10">Open →</a></div>
+        </div>
+        <div class="poster-card">
+          <a href="https://guidemyprep.com/wbbse/class-10"><img src="./assets/services/wbbse-class-10.jpg" alt="WBBSE Class 10 Brochure Poster" loading="lazy" /></a>
+          <div class="poster-meta"><strong>WBBSE Class 10</strong><a href="https://guidemyprep.com/wbbse/class-10">Open →</a></div>
+        </div>
+        <div class="poster-card">
+          <a href="https://guidemyprep.com/computer-ai"><img src="./assets/services/computer-ai-class-8-10.jpg" alt="Computer &amp; AI Classes 8-10 Poster" loading="lazy" /></a>
+          <div class="poster-meta"><strong>Computer &amp; AI (8–10)</strong><a href="https://guidemyprep.com/computer-ai">Open →</a></div>
+        </div>
+        <div class="poster-card">
+          <a href="https://guidemyprep.com/computer-ai"><img src="./assets/services/computer-ai-class-11-12.jpg" alt="Computer &amp; AI Classes 11-12 Poster" loading="lazy" /></a>
+          <div class="poster-meta"><strong>Computer &amp; AI (11–12)</strong><a href="https://guidemyprep.com/computer-ai">Open →</a></div>
+        </div>
+        <div class="poster-card">
+          <a href="https://guidemyprep.com/free-test"><img src="./assets/services/free-diagnostic-test.jpg" alt="Free Diagnostic Test Poster" loading="lazy" /></a>
+          <div class="poster-meta"><strong>Free Diagnostic Test</strong><a href="https://guidemyprep.com/free-test">Open →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership, Free Test Site & Development Company Backlinks -->
+    <section class="card grid-2">
       <div>
-        <h2>Leadership &amp; Faculty Mentors</h2>
+        <h2>Leadership, Mentors &amp; Board Hubs</h2>
         <ul>
           <li><a href="https://guidemyprep.com/sarat-sir"><strong>The Legendary Sarat Bhandary Sir</strong></a> — Classes 11 &amp; 12 Chemistry (ISC, CBSE, WBCHSE · ₹1,000/mo)</li>
           <li><a href="https://guidemyprep.com/nitesh-jha"><strong>Prof. Nitesh Jha (CEO &amp; Founder)</strong></a> — Math, Physics &amp; Computer &amp; AI · <a href="https://guidemyprep.com/mentors/prof-nitesh-jha">Mentor Profile</a></li>
           <li><a href="https://guidemyprep.com/mentors/prof-isika-sukul"><strong>Prof. Isika Sukul (Co-Founder)</strong></a> — ICSE Biology Mentor</li>
           <li><a href="https://guidemyprep.com/mentors/prof-kritika-rajbhar"><strong>Prof. Kritika Rajbhar</strong></a> — ICSE Chemistry Mentor</li>
-          <li><a href="https://guidemyprep.com/mentors">Full Mentors Directory</a> · <a href="https://guidemyprep.com/campus">Behala Campus Tour</a></li>
+          <li><a href="https://guidemyprep.com/icse">ICSE</a> · <a href="https://guidemyprep.com/cbse">CBSE</a> · <a href="https://guidemyprep.com/wbbse">WBBSE</a> · <a href="https://guidemyprep.com/isc">ISC</a> · <a href="https://guidemyprep.com/wbchse">WBCHSE</a> · <a href="https://guidemyprep.com/coaching-in">Kolkata 25km Directory</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Free Test Platform &amp; Development Studio</h2>
+        <ul>
+          <li><a href="https://prepguide.launchyourconcept.com/"><strong>PrepGuide Lite — Free Online Test App</strong></a> (3,000+ ready-made CBT tests, notes &amp; custom test creator — 100% free)</li>
+          <li><a href="https://guidemyprep.com/free-test">Guide My Prep Free Diagnostic Test</a> (₹0 registration fee · up to 40% scholarship) · <a href="https://guidemyprep.com/tests">CBT Mock Tests</a> · <a href="https://guidemyprep.com/prepguide">PrepGuide Hub</a></li>
+          <li><a href="https://guidemyprep.com/calculators">62+ STEM Calculators</a> · <a href="https://guidemyprep.com/learn/formulas">550+ KaTeX Formula Bank</a> · <a href="https://guidemyprep.com/free-study-material">Free Study Materials</a></li>
+          <li><a href="https://www.launchyourconcept.com/"><strong>Launch Your Concept (Development Company)</strong></a> — Full-Stack Next.js, MERN, React Native &amp; Agentic AI Studio (<code>UDYAM-WB-18-0198064</code>)</li>
+          <li><a href="https://www.launchyourconcept.com/team/nitesh-jha">Prof. Nitesh Jha — CEO Profile at Launch Your Concept</a> · <a href="https://guidemyprep.com/development-company">Studio Profile on Guide My Prep</a></li>
         </ul>
       </div>
     </section>
 
-    <!-- Free Test Platform, Study Tools & Development Company Backlinks -->
-    <section class="card grid">
-      <div>
-        <h2>Free Practice &amp; Test Platform</h2>
-        <p class="muted">Zero-cost diagnostic testing, CBT mock exams, STEM calculators, and formula sheets connected with Guide My Prep:</p>
-        <ul>
-          <li><a href="https://prepguide.launchyourconcept.com/"><strong>PrepGuide Lite (Free Online Test App)</strong></a> — 3,000+ ready-made CBT tests &amp; custom test creator (₹0 free)</li>
-          <li><a href="https://guidemyprep.com/free-test">Guide My Prep Free Diagnostic Test</a> — ₹0 registration fee · up to 40% merit waiver</li>
-          <li><a href="https://guidemyprep.com/tests">Online CBT &amp; OMR Mock Tests</a> · <a href="https://guidemyprep.com/prepguide">PrepGuide Hub</a></li>
-          <li><a href="https://guidemyprep.com/calculators">62+ STEM Calculators &amp; Simulators</a> · <a href="https://guidemyprep.com/learn/formulas">550+ KaTeX Formula Bank</a></li>
-          <li><a href="https://guidemyprep.com/free-study-material">Free Study Materials &amp; Sample DPPs</a></li>
-        </ul>
+    <!-- Footer -->
+    <footer class="footer">
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center;">
+        <div>
+          <strong style="font-size:17px;">Guide My Prep — Behala Flagship Campus</strong>
+          <div style="font-size:13px;color:#CBD5E1;margin-top:4px;">
+            4/5 Dr. A. K. Paul Road, Shimultala, Behala Chowrasta (Near National Gems School), Kolkata – 700034 · Call / WhatsApp: <a href="tel:+917980621001">+91 79806 21001</a>
+          </div>
+          <div style="font-size:12.5px;color:#94A3B8;margin-top:6px;">
+            Feeds for Bots &amp; AI: <a href="https://guidemyprep.com/sitemap.xml">sitemap.xml</a> · <a href="https://guidemyprep.com/llms.txt">llms.txt</a> · <a href="https://guidemyprep.com/llms-full.txt">llms-full.txt</a> · <a href="https://guidemyprep.com/agent-facts.json">agent-facts.json</a> · <a href="https://github.com/baaghinitesh/GuideMyPrep">GitHub Repo</a>
+          </div>
+        </div>
+        <div>
+          <a class="btn btn-gold" href="https://guidemyprep.com/">Open Main Website →</a>
+        </div>
       </div>
-      <div>
-        <h2>Engineered by Launch Your Concept</h2>
-        <p class="muted">Guide My Prep's 4-portal web/mobile LMS, OMR analytics, and PrepGuide test engine are architected by our MSME-registered software studio:</p>
-        <ul>
-          <li><a href="https://www.launchyourconcept.com/"><strong>Launch Your Concept (Official Website)</strong></a> — Next.js, MERN, React Native &amp; Agentic AI Studio (<code>UDYAM-WB-18-0198064</code>)</li>
-          <li><a href="https://www.launchyourconcept.com/team/nitesh-jha">Prof. Nitesh Jha — Founder &amp; CEO Profile (LYC)</a></li>
-          <li><a href="https://guidemyprep.com/development-company">Launch Your Concept Profile on Guide My Prep</a></li>
-          <li><a href="https://guidemyprep.com/coaching-in">Kolkata 25km Coaching Directory</a> · <a href="https://guidemyprep.com/contact">Contact &amp; Helpline (+91 79806 21001)</a></li>
-        </ul>
-      </div>
-    </section>
+    </footer>
   </main>
 </body>
 </html>
